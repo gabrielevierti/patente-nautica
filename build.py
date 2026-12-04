@@ -59,6 +59,16 @@ TAGLINE = "Il corso gratuito per la patente nautica entro 12 miglia e senza limi
 THEMES = [("scafo", "Teoria dello scafo", 1), ("motore", "Motore", 1), ("sicurezza", "Sicurezza", 3), ("manovre", "Manovre e condotta", 4),
           ("colreg", "Colreg e segnalamento", 2), ("meteo", "Meteorologia", 2), ("navigazione", "Navigazione", 4), ("normativa", "Normativa", 3),
           ("vela", "Vela", 0), ("carteggio", "Carteggio", 0)]
+PRIVACY = """<article><p class="crumb">App e sito</p><h1>Privacy</h1>
+<p>L'app Patente Nautica e questo sito non raccolgono dati personali.</p>
+<p>Non ci sono account, pubblicità, statistiche o tracciamento.</p>
+<p>I progressi (capitoli letti, risposte, simulazioni, flashcard) restano salvati solo sul tuo dispositivo e non vengono inviati a nessuno.</p>
+<p>I promemoria di studio sono notifiche locali, create dal telefono stesso: puoi spegnerli quando vuoi dalle impostazioni dell'app.</p>
+<p>Se apri un link esterno (per esempio un sito istituzionale), quel sito ha le sue regole sulla privacy.</p>
+<h2>Contatti</h2>
+<p>Per domande o segnalazioni scrivi a <a href="mailto:gabriele.vierti@gmail.com">gabriele.vierti@gmail.com</a>.</p>
+<p>Ultimo aggiornamento: dicembre 2026.</p></article>"""
+
 PAGES = [
     ("percorso", "Percorso e PDF", "Il piano di studio settimana per settimana, i tuoi progressi e il corso completo da scaricare in PDF."),
     ("quiz", "Quiz per argomento", "Allenati su un tema alla volta. Ogni domanda ha tre risposte e una sola è giusta, come all'esame. Dopo ogni risposta trovi la spiegazione."),
@@ -388,6 +398,8 @@ def build(pdf=False):
             index_json = json.dumps(index(), ensure_ascii=False).replace("</", "<\\/")
             DIST.mkdir(exist_ok=True)
             (DIST / f"{SITE}.html").write_text(shell("Patente nautica a costo zero", "", "", "home", "".join(t)), encoding="utf-8")
+            course = dict(chapters=[dict(g=c["slug"], t=c["title"], c=c["sec"]["title"]) for c in chapters], quiz=len(bank), cards=len(cards))
+            (DIST / "course.json").write_text(json.dumps(course, ensure_ascii=False), encoding="utf-8")   # read by the iOS app
         else:
             keep = (OUT / PDF).read_bytes() if (OUT / PDF).exists() else None
             if OUT.exists():
@@ -411,6 +423,7 @@ def build(pdf=False):
             write("home", "Patente nautica a costo zero: il corso gratuito", home_body)
             for p in PAGES:
                 write(p[0], f"{p[1]} · {SITE}", lambda root, p=p: page_body(p, root))
+            (OUT / "privacy.html").write_text(shell(f"Privacy · {SITE}", PRIVACY, "", "privacy"), encoding="utf-8")   # linked from the App Store
             (OUT / "assets" / "search-index.js").write_text("window.PN_INDEX=" + json.dumps(index(), ensure_ascii=False) + ";", encoding="utf-8")
 
     words = sum(len(c["text"].split()) for c in chapters)
