@@ -8788,7 +8788,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
     return g;
   }
   D.iala = function (h) {
-    var W = 640, H = 330, t = 0;
+    var W = 640, H = 352, t = 0;
     h.select("m", "Segnale", MARKS.map(function (m, n) { return [n, m[0]]; }), "4");
     h.check("night", "Luce accesa", true);
     h.caption("Il sistema IALA regione A, quello usato in Italia e in Europa. Scegli un segnale: colori e miraglio lo riconosci di giorno, il ritmo della luce di notte.");
@@ -8797,7 +8797,8 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
       g += buoy(m, 150, 240, 1.7, s.night, t);
       g += pth("M40 240 q15 -7 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0", s.night ? "#12324f" : "#2f6f9f", 2);
       var ink = s.night ? K : "#10222f", sub = s.night ? DIM : "#33506b";
-      g += tx(300, 50, m[0], "start", ink, 21, 750) + tx(300, 76, "Luce: " + m[6], "start", s.night ? O : "#a84a06", 13.5, 600);
+      g += tx(300, 46, m[0], "start", ink, 21, 750);
+      wrap("Luce: " + m[6], 40).slice(0, 2).forEach(function (l, i) { g += tx(300, 68 + i * 15, l, "start", s.night ? O : "#a84a06", 13, 600); });   // long lights on two lines
       if (m[4] !== "alt") g += strip(RH[m[5]], 300, 96, 300, 20, m[4] === WHITE ? "#fff6d6" : m[4], t);
       var n = +s.m;
       if (n >= 4 && n <= 7) {                      // the four cardinals around their danger
@@ -8806,7 +8807,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
         [[0, -62, 4, "N"], [62, 0, 5, "E"], [0, 62, 6, "S"], [-62, 0, 7, "O"]].forEach(function (c) {
           g += '<g opacity="' + (c[2] === n ? 1 : 0.45) + '">' + buoy(MARKS[c[2]], cx + c[0], cy + c[1] + 22, 0.42, false, 0) + "</g>" + tx(cx + c[0] * 1.42, cy + c[1] * 1.3 + 5, c[3], "middle", c[2] === n ? O : sub, 13, 700);
         });
-        g += tx(cx, 148, "il pericolo è al centro: passa dal lato della boa", "middle", sub, 11);
+        g += tx(cx, 344, "il pericolo è al centro: passa dal lato della boa", "middle", sub, 11);
       } else if (n < 4) {                          // a channel seen from above, entering from the sea
         var x0 = 330;
         g += tx(x0, 150, "entrando dal mare", "start", sub, 11) + arrow(x0, 232, x0 + 250, 232, s.night ? "#35506e" : "#2f6f9f", 2);
@@ -8827,6 +8828,11 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
     ["Q", "Sc.", "Scintillante", "Lampi brevissimi e continui, circa uno al secondo."], ["VQ", "Sc.r.", "Scintillante rapida", "Come la scintillante ma al doppio del ritmo, circa due al secondo."],
     ["MoA", "Mo.(A)", "Morse A", "Punto e linea: la lettera A in codice Morse."]
   ];
+  function wrap(text, max) {                       // splits a sentence into lines of at most max characters
+    var out = [""];
+    text.split(" ").forEach(function (w) { var l = out[out.length - 1]; if (l && (l + " " + w).length > max) out.push(w); else out[out.length - 1] = l ? l + " " + w : w; });
+    return out;
+  }
   D.luci = function (h) {
     var W = 640, H = 250, t = 0;
     h.select("c", "Caratteristica", CHARS.map(function (c) { return [c[0], c[2] + " · " + c[1]]; }), "Fl3");
@@ -8836,7 +8842,8 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
       var c = CHARS.filter(function (x) { return x[0] === s.c; })[0], r = RH[s.c], g = rect(0, 0, W, H, "#061322") + rect(0, 196, W, H - 196, "#0a2036");
       g += pth("M96 196 L104 96 L136 96 L144 196Z", "#28405c", 1.5, "#132a40") + rect(98, 76, 44, 22, "#1a3350", "#28405c", 3) + pth("M100 76 L120 58 L140 76Z", "none", 0, "#28405c");
       if (lit(r, t)) g += glow(120, 86, s.col, 7) + pth("M134 86 L330 46 L330 126Z", "none", 0, s.col).replace("/>", ' opacity="0.13"/>');
-      g += tx(200, 150, c[1] + " " + num(period(r), period(r) % 1 ? 1 : 0) + "s", "start", K, 24, 750) + tx(200, 172, c[2] + ". " + c[3], "start", DIM, 12.5);
+      g += tx(200, 128, c[1] + " " + num(period(r), period(r) % 1 ? 1 : 0) + "s", "start", K, 24, 750);
+      wrap(c[2] + ". " + c[3], 52).forEach(function (l, i) { g += tx(200, 152 + i * 17, l, "start", DIM, 12.5); });   // long descriptions go on two lines
       g += strip(r, 200, 196, 400, 20, s.col, t);
       h.svg(W, H, g, "Un faro con luce " + c[2]);
       h.readout("Sulla carta italiana una luce si legge così: <b>Lam.(3) 15s 52m 24M</b> = tre lampi ogni 15 secondi, luce a 52 metri sul livello del mare, portata nominale 24 miglia. Se non è indicato il colore, la luce è bianca.");
@@ -9203,9 +9210,9 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
       var p = P(s.lat, s.lon);
       g += glow(p[0], p[1], "#fff", 4.5);
       g += tx(390, 60, "equatore", "start", O, 13, 700) + tx(390, 82, "meridiano di Greenwich", "start", GREEN, 13, 700) + tx(390, 122, "latitudine", "start", YELLOW, 13, 700) +
-        tx(390, 142, Math.abs(s.lat) + "° " + (s.lat >= 0 ? "N" : "S"), "start", K, 24, 800) + tx(390, 182, "longitudine", "start", BLUE, 13, 700) +
-        tx(390, 202, ("00" + Math.abs(s.lon)).slice(-3) + "° " + (s.lon >= 0 ? "E" : "W"), "start", K, 24, 800);
-      g += tx(390, 250, "Dall'equatore a qui: " + Math.abs(s.lat) + "° × 60 = " + Math.abs(s.lat) * 60 + " miglia", "start", DIM, 12) + tx(390, 270, "1° di latitudine = 60 primi = 60 miglia", "start", DIM, 12);
+        tx(390, 150, Math.abs(s.lat) + "° " + (s.lat >= 0 ? "N" : "S"), "start", K, 24, 800) + tx(390, 190, "longitudine", "start", BLUE, 13, 700) +
+        tx(390, 218, ("00" + Math.abs(s.lon)).slice(-3) + "° " + (s.lon >= 0 ? "E" : "W"), "start", K, 24, 800);
+      g += tx(390, 258, "Dall'equatore a qui: " + Math.abs(s.lat) + "° × 60 = " + Math.abs(s.lat) * 60 + " miglia", "start", DIM, 12) + tx(390, 278, "1° di latitudine = 60 primi = 60 miglia", "start", DIM, 12);
       h.svg(W, H, g, "La Terra con equatore, meridiano di Greenwich e un punto");
       h.readout("Si scrive prima la latitudine, poi la longitudine: <b>" + Math.abs(s.lat) + "° " + (s.lat >= 0 ? "N" : "S") + " · " + ("00" + Math.abs(s.lon)).slice(-3) + "° " + (s.lon >= 0 ? "E" : "W") +
         "</b>. Sulle carte si usano gradi, primi e decimi di primo: 42° 31',4 N.");
@@ -9226,18 +9233,18 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
     });
   };
   D.bussola = function (h) {
-    var W = 640, H = 340, cx = 190, cy = 175;
+    var W = 640, H = 370, cx = 190, cy = 200;
     h.select("dir", "Calcolo", [["c", "Correzione: dalla bussola alla carta"], ["v", "Conversione: dalla carta alla bussola"]], "c");
     h.slider("p", "Prora di partenza", 0, 359, 1, 100, function (v) { return d3(v); });
     h.slider("d", "Declinazione", -12, 12, 0.5, 2.5, function (v) { return num(Math.abs(v)) + "° " + (v >= 0 ? "E" : "W"); });
     h.slider("e", "Deviazione", -8, 8, 0.5, -3, function (v) { return num(Math.abs(v)) + "° " + (v >= 0 ? "E" : "W"); });
     h.caption("Tre nord diversi: il nord vero della carta (Nv), il nord magnetico (Nm), spostato della declinazione, e il nord bussola (Nb), spostato ancora della deviazione dovuta ai ferri di bordo. Est è positivo, ovest negativo.");
     h.onDraw(function (s) {
-      var corr = s.dir === "c", pb = corr ? s.p : s.p - s.d - s.e, pm = pb + s.e, pv = pm + s.d, g = rect(0, 0, W, H, "#081828"), R = 128;
+      var corr = s.dir === "c", pb = corr ? s.p : s.p - s.d - s.e, pm = pb + s.e, pv = pm + s.d, g = rect(0, 0, W, H, "#081828"), R = 118;
       g += circ(cx, cy, R, "#0c2238", "#3a5e84", 1.5);
       for (var a = 0; a < 360; a += 10) { var p0 = pol(R, a), p1 = pol(R - (a % 30 ? 6 : 12), a); g += ln(cx + p0[0], cy + p0[1], cx + p1[0], cy + p1[1], "#3a5e84", 1); }
       function ray(deg, col, label, len) { var p = vec(cx, cy, len || R + 14, deg), q = vec(cx, cy, (len || R + 14) + 15, deg); return ln(cx, cy, p[0], p[1], col, 2.2) + tx(q[0], q[1] + 4, label, "middle", col, 13, 750); }
-      g += ray(0, "#fff", "Nv") + ray(s.d, YELLOW, "Nm") + ray(s.d + s.e, RED, "Nb");
+      g += ray(0, "#fff", "Nv", R + 4) + ray(s.d, YELLOW, "Nm", R + 22) + ray(s.d + s.e, RED, "Nb", R + 40);   // three lengths: the labels never pile up
       g += arc(cx, cy, 58, 0, pv, "#fff", 2) + arc(cx, cy, 74, s.d, pv, YELLOW, 2) + arc(cx, cy, 90, s.d + s.e, pv, RED, 2);
       var b = vec(cx, cy, R - 4, pv);
       g += arrow(cx, cy, b[0], b[1], O, 3.5) + boat(cx, cy, pv, 46, O, "#fff");
@@ -9271,10 +9278,16 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
       var r = ground(s.pv, s.vp, s.wf, s.lee, s.dc, s.vc), k = 190 / Math.max(8, s.vp + s.vc), g = rect(0, 0, W, H, SEA);
       var a = vec(cx, cy, s.vp * k, s.pv), b = vec(cx, cy, s.vp * k, r.rs), c = vec(b[0], b[1], s.vc * k, s.dc), w0 = vec(cx, cy, 150, s.wf), w1 = vec(cx, cy, 96, s.wf);
       g += arrow(w0[0], w0[1], w1[0], w1[1], BLUE, 3) + tx(w0[0], w0[1] - 8, "vento", "middle", BLUE, 12);
-      g += ln(cx, cy, a[0], a[1], "#fff", 1.6, "6 6") + tx(a[0] + 8, a[1], "Pv " + d3(s.pv), "start", "#fff", 12.5, 700);
-      if (r.lsc) g += arrow(cx, cy, b[0], b[1], YELLOW, 2.4) + tx(b[0] + 8, b[1] + 16, "rotta di superficie " + d3(r.rs), "start", YELLOW, 12);
-      if (s.vc > 0) g += arrow(b[0], b[1], c[0], c[1], GREEN, 2.4) + tx((b[0] + c[0]) / 2 + 8, (b[1] + c[1]) / 2 - 6, "corrente", "start", GREEN, 12);
-      g += arrow(cx, cy, c[0], c[1], O, 3.6) + tx(c[0] + 8, c[1] - 10, "Rv " + d3(r.rv), "start", O, 13.5, 800) + boat(cx, cy, s.pv, 40, "#28405c", "#fff");
+      var labels = [[a[0] + 8, a[1], "Pv " + d3(s.pv), "#fff", 12.5, 700]];
+      g += ln(cx, cy, a[0], a[1], "#fff", 1.6, "6 6");
+      if (r.lsc) { g += arrow(cx, cy, b[0], b[1], YELLOW, 2.4); labels.push([b[0] + 8, b[1] + 16, "rotta di superficie " + d3(r.rs), YELLOW, 12, 600]); }
+      if (s.vc > 0) { g += arrow(b[0], b[1], c[0], c[1], GREEN, 2.4); labels.push([(b[0] + c[0]) / 2 + 8, (b[1] + c[1]) / 2 - 6, "corrente", GREEN, 12, 600]); }
+      g += arrow(cx, cy, c[0], c[1], O, 3.6) + boat(cx, cy, s.pv, 40, "#28405c", "#fff");
+      labels.push([c[0] + 8, c[1] - 10, "Rv " + d3(r.rv), O, 13.5, 800]);
+      labels.forEach(function (l, i) {             // a legend on the right: the arrow tips are often too close for labels
+        var y = 172 + i * 24;
+        g += ln(430, y - 4, 456, y - 4, l[3], 3, i === 0 ? "6 4" : null) + tx(466, y, l[2], "start", l[3], 12.5, 700);
+      });
       g += tx(430, 40, "Velocità effettiva", "start", DIM, 12.5) + tx(430, 68, num(r.ve) + " kn", "start", K, 24, 800) + tx(430, 100, "Rotta vera", "start", DIM, 12.5) + tx(430, 128, d3(r.rv), "start", O, 24, 800);
       h.svg(W, H, g, "Prora, scarroccio, deriva e rotta vera");
       var side = r.lsc > 0 ? "a dritta (segno +)" : r.lsc < 0 ? "a sinistra (segno −)" : "";
@@ -9334,9 +9347,9 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
     h.caption("Il rilevamento polare (ρ) è l'angolo tra la prua e un oggetto. Quando un faro passa da 45° a 90° dalla prua, la strada che hai fatto nel frattempo è uguale alla tua distanza dal faro al traverso.");
     h.onDraw(function (s) {
       var off = s.d * k, y = fy + off, bx = fx + s.x * off, p45 = fx - off, rho = Math.atan2(off, fx - bx) / RAD, g = rect(0, 0, W, H, SEA);
-      g += ln(20, y, W - 20, y, "#3a5e84", 1.5, "6 6") + glow(fx, fy, WHITE, 5) + tx(fx + 12, fy + 4, "faro", "start", K, 12.5, 700);
+      g += ln(20, y, W - 20, y, "#3a5e84", 1.5, "6 6") + glow(fx, fy, WHITE, 5) + tx(fx - 12, fy + 4, "faro", "end", K, 12.5, 700);
       g += ln(p45, y, fx, fy, YELLOW, 1.4, "4 5") + ln(fx, y, fx, fy, YELLOW, 1.4, "4 5") + circ(p45, y, 4, YELLOW) + circ(fx, y, 4, YELLOW);
-      g += tx(p45, y + 24, "ρ = 45°", "middle", YELLOW, 12) + tx(fx, y + 24, "ρ = 90° (traverso)", "middle", YELLOW, 12);
+      g += (off < 120 ? tx(p45 - 8, y - 10, "ρ = 45°", "end", YELLOW, 12) : tx(p45, y + 24, "ρ = 45°", "middle", YELLOW, 12)) + tx(fx, y + 24, "ρ = 90° (traverso)", "middle", YELLOW, 12);   // close together: one label above
       g += ln(p45, y + 36, fx, y + 36, O, 3) + tx((p45 + fx) / 2, y + 54, "strada fatta = " + num(s.d) + " M", "middle", O, 12.5, 700) + ln(fx + 8, fy + 8, fx + 8, y - 8, O, 3) + tx(fx + 16, (fy + y) / 2, "distanza = " + num(s.d) + " M", "start", O, 12.5, 700);
       g += ln(bx, y, fx, fy, "#fff", 1.6) + boat(bx, y, 90, 38, O, "#fff");
       h.svg(W, H, g, "Metodo del 45 e 90 gradi");
@@ -9367,7 +9380,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
       for (i = 0; i < H; i += 40) g += ln(0, i, W, i, "#e6dfc6", 1);
       g += ln(ax, ay, far[0], far[1], "#b3261e", 1.2, "6 5") + arrow(ax, ay, C[0], C[1], "#1f7a3d", 2.6) + arrow(C[0], C[1], B[0], B[1], "#1f5fa8", 2.6) + arrow(ax, ay, B[0], B[1], "#b3261e", 3.4);
       if (s.k === "2") g += circ(C[0], C[1], s.vp * k, "none", "#1f5fa8", 0.8).replace("/>", ' stroke-dasharray="3 5"/>');
-      g += circ(ax, ay, 5, "#111") + tx(ax - 12, ay + 18, "A", "end", "#111", 14, 800) + tx(C[0] + 8, C[1] + 16, "corrente " + d3(s.dc) + " · " + num(s.vc) + " kn", "start", "#1f7a3d", 12, 700) +
+      g += circ(ax, ay, 5, "#111") + tx(ax - 12, ay + 18, "A", "end", "#111", 14, 800) + tx(C[0] > W - 190 ? Math.min(C[0] - 8, W - 8) : Math.max(C[0] + 8, 8), clamp(C[1] > H - 30 ? C[1] - 10 : C[1] + 16, 16, H - 8), "corrente " + d3(s.dc) + " · " + num(s.vc) + " kn", C[0] > W - 190 ? "end" : "start", "#1f7a3d", 12, 700) +
         tx((C[0] + B[0]) / 2 + 10, (C[1] + B[1]) / 2, "Pv " + d3(pv) + " · " + num(s.vp) + " kn", "start", "#1f5fa8", 12, 700) + tx(B[0] + 8, B[1] - 8, "Rv " + d3(rv) + " · Ve " + num(ve) + " kn", "start", "#b3261e", 12.5, 800);
       h.svg(W, H, g, "Triangolo delle correnti");
       h.readout(!ok ? '<span class="bad">La corrente è più forte della barca: con questa velocità non puoi restare sulla rotta.</span>' : s.k === "1"
@@ -9776,7 +9789,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
     [145, "Lasco", "Vento dal giardinetto, vele ben lascate. È l'andatura più veloce per molte barche."], [170, "Gran lasco", "Vento quasi da poppa: il fiocco comincia a essere coperto dalla randa."],
     [181, "Poppa", "Vento esattamente da poppa (fil di ruota): randa tutta fuori, fiocco a farfalla sul lato opposto. Attenzione alla strambata involontaria."]];
   D.andature = function (h) {
-    var W = 640, H = 360, cx = 250, cy = 195, cont = -60, target = null;
+    var W = 640, H = 384, cx = 250, cy = 198, cont = -60, target = null;
     var sl = h.slider("a", "Angolo con il vento", -180, 180, 1, cont, function (v) { return Math.abs(v) + "°"; });
     h.el.querySelector('input[type="range"]').addEventListener("input", function () { target = null; cont = h.state.a; });
     function side() { return h.state.a < 0 ? -1 : 1; }
@@ -9789,7 +9802,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
     h.onDraw(function (s) {
       var v = ((s.a + 540) % 360) - 180, m = Math.abs(v), g = rect(0, 0, W, H, SEA) + waves(W, H), pt = POINTS.filter(function (p) { return m < p[0]; })[0];
       g += sector(cx, cy, 150, -40, 40, RED, 0.16) + tx(cx, cy - 158, "angolo morto", "middle", "#ff9d9f", 11.5);
-      [[45, "bolina"], [90, "traverso"], [135, "lasco"], [180, "poppa"]].forEach(function (p) { [1, -1].forEach(function (sg) { if (p[0] === 180 && sg < 0) return; var q = vec(cx, cy, 166, p[0] * sg); g += tx(q[0], q[1] + 4, p[1], "middle", DIM, 11); var r0 = vec(cx, cy, 140, p[0] * sg), r1 = vec(cx, cy, 150, p[0] * sg); g += ln(r0[0], r0[1], r1[0], r1[1], "#35506e", 1.5); }); });
+      [[45, "bolina"], [90, "traverso"], [135, "lasco"], [180, "poppa"]].forEach(function (p) { [1, -1].forEach(function (sg) { if (p[0] === 180 && sg < 0) return; var q = vec(cx, cy, 166 + 26 * Math.abs(Math.sin(p[0] * RAD)), p[0] * sg); g += tx(q[0], q[1] + 4, p[1], "middle", DIM, 11); var r0 = vec(cx, cy, 140, p[0] * sg), r1 = vec(cx, cy, 150, p[0] * sg); g += ln(r0[0], r0[1], r1[0], r1[1], "#35506e", 1.5); }); });
       g += circ(cx, cy, 150, "none", "#1f3550", 1.2);
       for (var i = -2; i <= 2; i++) g += arrow(cx + i * 70, 4, cx + i * 70, 30, BLUE, 2.4);
       var boom = m < 40 ? 4 : clamp((m - 20) / 2, 12, 84), side = v >= 0 ? 1 : -1, flap = m < 40 ? Math.sin(Date.now() / 90) * 10 : 0;
@@ -9818,9 +9831,10 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
     h.onDraw(function (s) {
       var k = 5.2, g = rect(0, 0, W, H, SEA), tr = pol(s.tw * k, s.ta), ax = tr[0], ay = tr[1] - s.bs * k, aws = Math.hypot(s.tw * Math.sin(s.ta * RAD), s.tw * Math.cos(s.ta * RAD) + s.bs), awa = Math.atan2(s.tw * Math.sin(s.ta * RAD), s.tw * Math.cos(s.ta * RAD) + s.bs) / RAD;
       g += boat(cx, cy, 0, 70, "#28405c", "#fff") + arrow(cx, cy, cx, cy - s.bs * k - 2, "#fff", 2) + tx(cx - 10, cy - s.bs * k / 2, "moto", "end", "#fff", 11.5);
-      g += arrow(cx + tr[0], cy + tr[1], cx, cy, BLUE, 3) + tx(cx + tr[0] + 8, cy + tr[1] - 6, "vento reale " + s.tw + " kn", "start", BLUE, 12, 700);
-      if (s.bs > 0) g += arrow(cx + ax, cy + ay, cx + tr[0], cy + tr[1], YELLOW, 2.2) + tx(cx + (ax + tr[0]) / 2 + 8, cy + (ay + tr[1]) / 2, "vento di avanzamento", "start", YELLOW, 11.5);
+      g += arrow(cx + tr[0], cy + tr[1], cx, cy, BLUE, 3) + "";
+      if (s.bs > 0) g += arrow(cx + ax, cy + ay, cx + tr[0], cy + tr[1], YELLOW, 2.2) + "";
       g += arrow(cx + ax, cy + ay, cx, cy, O, 3.6) + tx(440, 60, "Vento apparente", "start", DIM, 12.5) + tx(440, 90, num(aws) + " kn", "start", O, 26, 800) + tx(440, 118, "a " + Math.round(awa) + "° dalla prua", "start", K, 14, 700);
+      g += [["vento reale " + s.tw + " kn", BLUE], ["vento di avanzamento", YELLOW], ["vento apparente", O]].map(function (l, i) { var y = 172 + i * 24; return ln(440, y - 4, 466, y - 4, l[1], 3) + tx(476, y, l[0], "start", l[1], 12.5, 700); }).join("");
       h.svg(W, H, g, "Vento reale e vento apparente");
       h.readout("Il vento apparente arriva sempre <b>più da prua</b> di quello reale: qui " + Math.round(awa) + "° invece di " + s.ta + "°. " + (s.ta < 90 ? "Di bolina è anche più forte del reale: per questo la barca sbanda e sembra che il vento sia aumentato." : s.ta > 150 ? "Con il vento in poppa è più debole del reale: sembra una giornata tranquilla, ma appena orzi ti accorgi di quanto vento c'è davvero." : "Più la barca accelera, più il vento apparente gira verso prua: bisogna cazzare le vele."));
     });
@@ -9839,7 +9853,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
       var cl = [292, 262], off = ce[0] - cl[0];
       g += ln(ce[0], ce[1], ce[0], 308, O, 1.4, "4 4") + ln(cl[0], cl[1], cl[0], 308, "#fff", 1.4, "4 4") + circ(ce[0], ce[1], 8, O, "#fff", 2) + tx(ce[0] + 12, ce[1] - 8, "centro velico", "start", "#9c3d0c", 12.5, 800) + circ(cl[0], cl[1], 8, "#13293d", "#fff", 2) + tx(cl[0] + 14, cl[1] + 22, "centro di deriva", "start", "#fff", 12.5, 800);
       var word = off < -12 ? "orziera" : off > 12 ? "poggiera" : "equilibrata";
-      g += tx(500, 60, word, "start", "#13293d", 26, 800) + tx(500, 84, off < -12 ? "la prua va verso il vento" : off > 12 ? "la prua si allontana dal vento" : "tiene la rotta da sola", "start", "#17324a", 12.5);
+      g += tx(500, 60, word, "start", "#13293d", 26, 800) + tx(500, 84, off < -12 ? "la prua va" : off > 12 ? "la prua si allontana" : "tiene la rotta", "start", "#17324a", 12.5) + tx(500, 100, off < -12 ? "verso il vento" : off > 12 ? "dal vento" : "da sola", "start", "#17324a", 12.5);
       h.svg(W, H, g, "Centro velico e centro di deriva");
       h.readout(off < -12 ? "Il centro velico è <b>a poppavia</b> del centro di deriva: la spinta sulle vele fa ruotare la poppa sottovento e la prua verso il vento. La barca è <b>orziera</b>. Un po' orziera va bene: se molli il timone si ferma da sola con la prua al vento."
         : off > 12 ? "Il centro velico è <b>a proravia</b> del centro di deriva: la prua viene spinta sottovento. La barca è <b>poggiera</b>, una tendenza pericolosa: lasciata a sé si mette di traverso al vento e continua a correre."
@@ -10036,7 +10050,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
       L = narrow ? { W: 420, cols: 4, tw: 100, th: 112 } : { W: 700, cols: 9, tw: 75.5, th: 84 };
       var b = +s.b, W = L.W, H = 104 + Math.ceil(items0 / L.cols) * L.th + 6, g = R(0, 0, W, H, "#0a1826"), marks = [0, 1, 2, 3, 4, 5, 6], step = (W - 80) / 6;
       g += A.scene(W, 92, 40, "day", 0, { nosun: true }) + A.coast(0, 56, 40, 26, "#5d7a6a") + R(0, 38, 56, 4, "#d9c690");
-      marks.forEach(function (m) { var x = 70 + m * step; g += P("M" + x + " 44 L" + x + " 90", "none", "#fff", 1, ' stroke-dasharray="3 4" opacity="' + (m <= b ? 0.8 : 0.3) + '"') + T(x, 86, ["300 m", "1 M", "3 M", "6 M", "12 M", "50 M", "oltre"][m], 10.5, "#fff", "middle", m === b ? 800 : 500); });
+      marks.forEach(function (m) { var x = 70 + m * step; g += P("M" + x + " 44 L" + x + " 90", "none", "#fff", 1, ' stroke-dasharray="3 4" opacity="' + (m <= b ? 0.8 : 0.3) + '"') + T(m === 6 ? x - 2 : x, 86, ["300 m", "1 M", "3 M", "6 M", "12 M", "50 M", "oltre"][m], 10.5, "#fff", m === 6 ? "end" : "middle", m === b ? 800 : 500); });
       g += A.motorboat(70 + b * step - 10, 64, 0.38, { wake: true });
       var items = GEAR.map(function (gr, i) { return { icon: GEAR_ICON[i], v: gr[b + 1], name: gr[0] }; });
       if (s.sail) items.push({ icon: ["harness", "Imbragatura"], v: b >= 4 ? (b === 4 ? 1 : 2) : "", name: "Imbragatura di sicurezza con cordone (unità a vela oltre le 6 miglia)" });
@@ -10570,7 +10584,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
     var t = 0;
     h.onDraw(function (s) {
       tau = s.tau / 100; btn.textContent = play ? "Pausa" : "Riparti";
-      var W = 700, H = 340, HY = 190, off = 450 + tau * 1030, g = A.scene(W, 240, HY, tau > 0.15 && tau < 0.8 ? "storm" : "day", t, { nosun: tau > 0.1 && tau < 0.85 });
+      var W = 700, H = 356, HY = 190, off = 450 + tau * 1030, g = A.scene(W, 240, HY, tau > 0.15 && tau < 0.8 ? "storm" : "day", t, { nosun: tau > 0.1 && tau < 0.85 });
       function wx(x) { return x + off - 260; }
       g += P("M" + wx(-400) + " " + (HY - 20) + " L" + wx(60) + " 40 L" + wx(60) + " " + HY + "Z", "#9aa6b3", null, 0, ' opacity="0.35"');
       g += P("M" + wx(-560) + " " + HY + " L" + wx(-530) + " 30 L" + wx(-480) + " 40 L" + wx(-470) + " " + HY + "Z", "#4a525c", null, 0, ' opacity="0.8"');
@@ -10584,7 +10598,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
       var pts = []; for (var q = 0; q <= tau; q += 0.005) pts.push([20 + q * 400, 330 - (pres(q) - 998) * 3.6]);
       g += R(20, 268, 400, 66, "#0f2233", 6) + (pts.length > 1 ? P(poly(pts), "none", O, 2.5) : "") + T(430, 300, Math.round(pres(tau)) + " hPa", 18, "#fff", "start", 800) + T(430, 320, tau < 0.6 ? "in discesa" : tau < 0.66 ? "minimo" : "in risalita", 12, tau < 0.6 ? "#ffb4ae" : "#bfe8cf", "start", 700);
       var wv = X.vec(630, 296, 30, wdir), wt = X.vec(630, 296, -30, wdir);
-      g += C(630, 296, 36, "#0f2233", LINE, 1) + arrow(wv[0], wv[1], wt[0], wt[1], BLUE, 3) + T(630, 254, "vento " + Math.round(wkn) + " kn", 12, K, "middle", 700) + T(630, 342, "da " + X.windName(wdir), 11, DIM, "middle");
+      g += C(630, 296, 36, "#0f2233", LINE, 1) + arrow(wv[0], wv[1], wt[0], wt[1], BLUE, 3) + T(630, 254, "vento " + Math.round(wkn) + " kn", 12, K, "middle", 700) + T(630, 348, "da " + X.windName(wdir), 11, DIM, "middle");
       h.svg(W, H, g, "Passaggio di una perturbazione");
       h.readout(tau < 0.15 ? "Cirri che avanzano da ovest e si infittiscono: il barometro comincia a scendere piano. Il fronte caldo è ancora a centinaia di chilometri." :
         tau < 0.42 ? "Il cielo si chiude, le nubi si abbassano, comincia una pioggia fine e continua. Il vento rinforza da sud-est e da sud, il barometro scende con regolarità." :
@@ -10777,7 +10791,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
       });
       g += T(L, 250, "Declinazione sulla carta: 1°50' E nel 2016, +7' all'anno → " + num(decl) + "° E oggi", 12, K, "start", 650);
       g += T(L, 276, compass ? "Dalla bussola alla carta si somma: Pv = Pb + δ + d" : "Dalla carta alla bussola si sottrae: Pb = Pv − d − δ", 13, O, "start", 800);
-      g += T(L, 300, compass ? "La deviazione si prende in tabella con la prora bussola." : "Qui si entra in tabella con la prora magnetica, perché la bussola è quella che cerchi.", 12, DIM, "start");
+      g += T(L, 300, compass ? "La deviazione si prende in tabella con la prora bussola." : "Qui si entra in tabella con la prora magnetica:", 12, DIM, "start") + (compass ? "" : T(L, 316, "la prora bussola è proprio quella che cerchi.", 12, DIM, "start"));
       h.svg(W, H, g, "Tabella delle deviazioni e correzione della bussola");
       h.readout("");
     });
@@ -10942,7 +10956,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
         g += C(fx, fy, 9, O) + R(fx - 1, fy - 34, 2.4, 30, "#ddd") + P("M" + (fx + 1) + " " + (fy - 34) + " L" + (fx + 26) + " " + (fy - 34) + " L" + (fx + 26) + " " + (fy - 16) + " L" + (fx + 1) + " " + (fy - 16) + "Z", "#e0453a") + P("M" + (fx + 1) + " " + (fy - 34) + " L" + (fx + 26) + " " + (fy - 16), "none", "#fff", 3.4);
         var dvx = fx + Math.cos(t * 0.4) * 30 * m, dvy = fy + Math.sin(t * 0.4) * 22 * m;
         for (var i = 0; i < 4; i++) g += C(dvx + Math.sin(t * 3 + i) * 3, dvy - i * 6, 2 + i * 0.6, "#fff").replace("/>", ' opacity="0.6"/>');
-        g += T(fx, fy + 50 * m + 16, "il subacqueo può essere fino a 50 m dal pallone", 11.5, "#ffe9a8", "middle", 700) + T(fx, fy - 100 * m - 6, "100 m", 12, "#ffb4ae", "middle", 800);
+        g += T(fx, fy + 50 * m + 16, "il subacqueo può essere fino a 50 m dal pallone", 11.5, "#ffe9a8", "middle", 700) + T(fx, Math.max(16, fy - 100 * m - 6), "100 m", 12, "#ffb4ae", "middle", 800);
         ok = dist >= 100; title = ok ? "A " + Math.round(dist) + " m: va bene" : "A " + Math.round(dist) + " m: troppo vicino"; sub = ok ? "Passa comunque piano e guarda bene." : "Allontanati: là sotto c'è una persona che non ti vede e non ti sente arrivare.";
         g += X.boat(bx, by, 300, 34, ok ? "#f5f7fa" : "#ffb4ae", "#33465a");
       } else {
@@ -11148,7 +11162,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
       var W = 700, H = 340, g = "<defs>" + A.grad("gbsea", [[0, "#1d4f7a"], [1, "#0d2b47"]]) + "</defs>" + R(0, 0, W, H, "url(#gbsea)") + A.waves(0, W, 0, H, t, "day", true);
       for (var i = 0; i < 4; i++) g += arrow(40 + i * 30, 20, 40 + i * 30, 54, "#cfe3f2", 2.4);
       g += T(85, 72, "vento", 11, "#cfe3f2", "middle", 700);
-      g += C(350, 50, 9, "#ffd24a", "#8a6d12", 2) + T(366, 46, "boa", 12, "#ffe9a8", "start", 800) + C(300, 300, 7, O) + C(400, 300, 7, O) + T(350, 320, "arrivo", 11, "#ffd6b0", "middle", 800);
+      g += C(350, 50, 9, "#ffd24a", "#8a6d12", 2) + T(366, 46, "boa", 12, "#ffe9a8", "start", 800) + C(300, 300, 7, O) + C(400, 300, 7, O) + T(350, 286, "arrivo", 11, "#ffd6b0", "middle", 800);
       if (trail.length > 1) g += P("M" + trail.map(function (p) { return p[0].toFixed(1) + " " + p[1].toFixed(1); }).join(" L"), "none", "#fff", 1.2, ' opacity="0.45" stroke-dasharray="3 4"');
       var a = rel(S.hd), boom = (a >= 0 ? -1 : 1) * clamp(Math.abs(a) * 0.5, 8, 80);
       g += X.boat(S.x, S.y, S.hd, 34, "#f5f7fa", "#33465a") + P("M" + S.x + " " + S.y + " L" + (S.x + Math.sin((S.hd + 180 + boom) * RAD) * 18) + " " + (S.y - Math.cos((S.hd + 180 + boom) * RAD) * 18), "none", "#fff", 2.6);
@@ -11764,7 +11778,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
     g += P(poly(pts) + " L720 300 L40 300Z", "#1d4f7a") + P(poly(pts), "none", "#cfe7f6", 3) + P("M40 170 L720 170", "none", DIM, 1, ' stroke-dasharray="4 5"');
     g += C(160, 110, 5, O) + C(500, 110, 5, O) + C(330, 230, 5, BLUE);
     g += P("M160 92 L500 92", "none", O, 2) + P("M160 84 L160 100 M500 84 L500 100", "none", O, 2) + T(330, 84, "lunghezza d'onda: da cresta a cresta", 12.5, O, "middle", 750);
-    g += P("M600 110 L600 230", "none", YELLOW, 2) + P("M592 110 L608 110 M592 230 L608 230", "none", YELLOW, 2) + T(612, 176, "altezza: dal cavo alla cresta", 12.5, YELLOW, "start", 750);
+    g += P("M600 110 L600 230", "none", YELLOW, 2) + P("M592 110 L608 110 M592 230 L608 230", "none", YELLOW, 2) + T(612, 166, "altezza:", 12.5, YELLOW, "start", 750) + T(612, 184, "dal cavo alla cresta", 12.5, YELLOW, "start", 750);
     g += T(160, 70, "cresta", 12, K, "middle", 700) + T(330, 256, "cavo", 12, K, "middle", 700) + T(40, 320, "Il periodo è il tempo, in secondi, tra il passaggio di due creste nello stesso punto.", 12, DIM, "start");
     return { w: 760, h: 330, svg: g, alt: "Le parti di un'onda", cap: "Le misure di un'onda: altezza, lunghezza, periodo. Le previsioni danno l'altezza significativa, cioè la media del terzo più alto delle onde: una ogni tanto è molto più alta. Onde corte e ripide sono più scomode e pericolose di onde lunghe della stessa altezza." };
   };
@@ -11785,7 +11799,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
     for (i = 0; i < 180; i += 30) g += '<ellipse cx="' + cx + '" cy="' + cy + '" rx="' + Math.abs(Math.cos(i * RAD) * r).toFixed(1) + '" ry="' + r + '" fill="none" stroke="' + (i === 90 ? O : "#9fc5e8") + '" stroke-width="' + (i === 90 ? 2.4 : 1) + '"/>';
     var lat = 42, px = cx + 60, py = cy - Math.sin(lat * RAD) * r;
     g += P("M" + cx + " " + cy + " L" + px + " " + py, "none", "#fff", 1.4, ' stroke-dasharray="3 3"') + C(px, py, 6, RED) + T(px + 10, py - 6, "un punto", 12, "#fff", "start", 800);
-    g += T(cx + r + 10, cy + 4, "equatore, 0°", 12, YELLOW, "start", 700) + T(cx, cy - r - 10, "Polo Nord", 12, K, "middle", 700) + T(cx - 18, cy + r + 22, "meridiano di Greenwich", 12, O, "middle", 700);
+    g += T(cx + r * 0.5, cy + 42, "equatore, 0°", 12, YELLOW, "middle", 700) + T(cx, cy - r - 10, "Polo Nord", 12, K, "middle", 700) + T(cx - 18, cy + r + 22, "meridiano di Greenwich", 12, O, "middle", 700);
     g += panel(420, 30, 320, 300, "Due numeri per ogni punto");
     g += T(440, 80, "Latitudine", 15, YELLOW, "start", 800) + T(440, 102, "quanto sei a nord o a sud dell'equatore", 12, K, "start") + T(440, 122, "da 0° a 90°, N o S", 12, DIM, "start");
     g += T(440, 166, "Longitudine", 15, O, "start", 800) + T(440, 188, "quanto sei a est o a ovest di Greenwich", 12, K, "start") + T(440, 208, "da 0° a 180°, E o W", 12, DIM, "start");
@@ -11862,7 +11876,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
     var g = R(0, 0, 760, 360, BG), o = [260, 320], L = 280, d = 8, de = 6, pr = 50;
     function ray(a, col, lab, w) { var p = vec(o[0], o[1], L, a); return P("M" + o[0] + " " + o[1] + " L" + p[0].toFixed(1) + " " + p[1].toFixed(1), "none", col, w || 2.4) + T(p[0], p[1] - 8, lab, 13.5, col, "middle", 800); }
     g += ray(0, "#9fc5e8", "Nv") + ray(d, "#8ff0b8", "Nm") + ray(d + de, YELLOW, "Nb");
-    var q = vec(o[0], o[1], L * 0.9, pr); g += arrow(o[0], o[1], q[0], q[1], O, 3.4) + T(q[0] + 10, q[1], "prora", 13.5, O, "start", 800);
+    var q = vec(o[0], o[1], L * 0.74, pr); g += arrow(o[0], o[1], q[0], q[1], O, 3.4) + T(q[0] + 10, q[1], "prora", 13.5, O, "start", 800);
     function arc(r, a0, a1, col, lab) { var p0 = vec(o[0], o[1], r, a0), p1 = vec(o[0], o[1], r, a1), m = vec(o[0], o[1], r + 16, (a0 + a1) / 2); return P("M" + p0[0].toFixed(1) + " " + p0[1].toFixed(1) + " A" + r + " " + r + " 0 0 1 " + p1[0].toFixed(1) + " " + p1[1].toFixed(1), "none", col, 2.4) + T(m[0], m[1], lab, 12.5, col, "middle", 800); }
     g += arc(220, 0, d, "#8ff0b8", "d") + arc(190, d, d + de, YELLOW, "δ") + arc(110, 0, pr, "#9fc5e8", "Pv") + arc(140, d + de, pr, YELLOW, "Pb");
     g += R(470, 40, 270, 270, "#0f2233", 12, LINE, 1) + T(490, 70, "Nv nord vero, della carta", 12.5, "#9fc5e8", "start", 700) + T(490, 94, "Nm nord magnetico", 12.5, "#8ff0b8", "start", 700) + T(490, 118, "Nb nord della bussola di bordo", 12.5, YELLOW, "start", 700);
@@ -11930,13 +11944,13 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
     return { w: 760, h: 260, svg: g, alt: "Persone trasportabili sui natanti senza marcatura CE", cap: "Quante persone possono stare su un natante senza marcatura CE, secondo la lunghezza. Con la marcatura CE vale il numero della targhetta del costruttore; sulle imbarcazioni quello della licenza di navigazione." };
   };
   F.fasce = function () {
-    var g = "<defs>" + A.grad("fsea", [[0, "#3f9bd0"], [1, "#0d2b47"]], 1, 0) + "</defs>" + R(0, 0, 760, 330, "url(#fsea)") + R(0, 0, 70, 330, "#d8c38a") + P("M0 0 L44 0 Q60 80 40 160 Q60 250 44 330 L0 330Z", "#6c8a72");
+    var g = "<defs>" + A.grad("fsea", [[0, "#3f9bd0"], [1, "#0d2b47"]], 1, 0) + "</defs>" + R(0, 0, 760, 368, "url(#fsea)") + R(0, 0, 70, 368, "#d8c38a") + P("M0 0 L44 0 Q60 80 40 160 Q60 250 44 368 L0 368Z", "#6c8a72");
     var zones = [[70, 110, "#ffd24a", "200 m", "zona dei bagnanti: si entra solo nei corridoi"], [110, 190, "#fe8b3c", "1000 m", "velocità massima 10 nodi, in dislocamento"], [190, 300, "#35d07f", "1 miglio", "fin qui moto d'acqua, pattini, piccole derive"], [300, 470, "#6db7ff", "6 miglia", "fin qui senza patente, e i natanti senza marcatura CE"], [470, 740, "#c9a2ff", "12 miglia", "fin qui la patente entro 12 miglia e i natanti CE"]];
-    zones.forEach(function (z, i) { g += R(z[0], 20, z[1] - z[0], 230, z[2], 0).replace("/>", ' opacity="0.13"/>') + P("M" + z[1] + " 20 L" + z[1] + " 250", "none", z[2], 2, ' stroke-dasharray="5 5"') + T(z[1] - 4, 40, z[3], 12, z[2], "end", 800); });
-    zones.forEach(function (z, i) { var y = 270 + Math.floor(i / 2) * 20, x = 90 + (i % 2) * 340; g += R(x, y - 10, 10, 10, z[2], 2) + T(x + 16, y, z[3] + ": " + z[4], 11.5, K, "start", 650); });
+    zones.forEach(function (z, i) { g += R(z[0], 20, z[1] - z[0], 230, z[2], 0).replace("/>", ' opacity="0.13"/>') + P("M" + z[1] + " 20 L" + z[1] + " 250", "none", z[2], 2, ' stroke-dasharray="5 5"') + R(z[1] - 10 - z[3].length * 7, 28, z[3].length * 7 + 8, 17, "#0d2b47", 4) + T(z[1] - 6, 40, z[3], 12, z[2], "end", 800); });
+    zones.forEach(function (z, i) { var y = 274 + i * 19, x = 90; g += R(x, y - 10, 10, 10, z[2], 2) + T(x + 16, y, z[3] + ": " + z[4], 11.5, K, "start", 650); });
     for (var x = 78; x < 108; x += 12) for (var y = 30; y < 250; y += 30) g += C(x + (y % 60 ? 4 : 0), y, 3, "#ff9d4a");
     g += P("M150 20 L150 250 M175 20 L175 250", "none", "#ffd24a", 1, ' opacity="0.5"');
-    return { w: 760, h: 330, svg: g, alt: "Le fasce di distanza dalla costa", cap: "Le fasce dalla costa, non in scala. Le prime due, 200 metri e 1000 metri, le fissano le ordinanze locali e possono cambiare da posto a posto; le altre sono i limiti del Codice per le unità e per la patente." };
+    return { w: 760, h: 368, svg: g, alt: "Le fasce di distanza dalla costa", cap: "Le fasce dalla costa, non in scala. Le prime due, 200 metri e 1000 metri, le fissano le ordinanze locali e possono cambiare da posto a posto; le altre sono i limiti del Codice per le unità e per la patente." };
   };
   F.posidoniafig = function () {
     var g = "<defs>" + A.grad("uw", [[0, "#3f9bd0"], [1, "#0d3a57"]]) + "</defs>" + R(0, 0, 760, 330, "url(#uw)") + P("M0 270 Q200 250 380 262 Q560 274 760 256 L760 330 L0 330Z", "#d8c38a");
@@ -11955,8 +11969,8 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
 
   // ---------------------------------------------------------------- 11 sailing
   F.rosaandature = function () {
-    var g = R(0, 0, 760, 400, BG), cx = 380, cy = 215, r = 150;
-    g += X.sector(cx, cy, r + 20, -40, 40, "#ff5a5f", 0.18) + T(cx, cy - r - 30, "angolo morto", 13, "#ffb4ae", "middle", 800);
+    var g = R(0, 0, 760, 424, BG), cx = 380, cy = 215, r = 150;
+    g += X.sector(cx, cy, r + 20, -40, 40, "#ff5a5f", 0.18) + T(cx, cy - r + 44, "angolo morto", 13, "#ffb4ae", "middle", 800);
     for (var i = 0; i < 4; i++) g += arrow(cx - 30 + i * 20, 14, cx - 30 + i * 20, 40, BLUE, 2.4);
     var list = [[45, "bolina"], [65, "bolina larga"], [90, "traverso"], [120, "lasco"], [150, "gran lasco"], [180, "poppa"]];
     list.forEach(function (a) {
@@ -11967,10 +11981,10 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
       });
     });
     g += T(cx + 210, cy + 170, "mure a sinistra", 12, DIM, "middle") + T(cx - 210, cy + 170, "mure a dritta", 12, DIM, "middle") + C(cx, cy, 4, DIM);
-    return { w: 760, h: 400, svg: g, alt: "La rosa delle andature", cap: "Le andature, per ogni direzione della barca rispetto al vento che arriva dall'alto. A destra le barche hanno il vento da sinistra, quindi le mure a sinistra e il boma a dritta; a sinistra il contrario. Dentro l'angolo morto non si naviga." };
+    return { w: 760, h: 424, svg: g, alt: "La rosa delle andature", cap: "Le andature, per ogni direzione della barca rispetto al vento che arriva dall'alto. A destra le barche hanno il vento da sinistra, quindi le mure a sinistra e il boma a dritta; a sinistra il contrario. Dentro l'angolo morto non si naviga." };
   };
   F.forzevela = function () {
-    var g = R(0, 0, 760, 360, BG), o = [300, 210], hd = 45;
+    var g = R(0, 0, 760, 392, BG), o = [300, 210], hd = 45;
     for (var i = 0; i < 4; i++) g += arrow(150 + i * 26, 20, 150 + i * 26, 60, BLUE, 2.4);
     g += T(190, 80, "vento", 13, BLUE, "middle", 800);
     g += boat(o[0], o[1], hd, 130, "#f5f7fa", "#33465a");
@@ -11982,7 +11996,7 @@ window.PN_PLAN=[{"title":"Settimana 1 · Capire l'esame e la barca","note":"Prim
     var k0 = vec(o[0], o[1], 46, hd + 180), k1 = vec(k0[0], k0[1], 80, hd + 270);
     g += arrow(k0[0], k0[1], k1[0], k1[1], "#9fc5e8", 3) + T(k1[0] - 8, k1[1] + 4, "la chiglia si oppone", 12.5, "#9fc5e8", "end", 800);
     g += R(500, 40, 240, 120, "#0f2233", 12, LINE, 1) + T(516, 68, "Di bolina", 14, "#fff", "start", 800) + T(516, 92, "la forza della vela è quasi", 12, K, "start") + T(516, 110, "tutta di lato: solo una piccola", 12, K, "start") + T(516, 128, "parte fa avanzare la barca.", 12, K, "start");
-    return { w: 760, h: 360, svg: g, alt: "Le forze su una vela di bolina", cap: "Di bolina la vela lavora come un'ala: la forza che nasce è diretta quasi di lato. Solo una piccola parte spinge in avanti. La chiglia si oppone alla parte laterale; quello che resta fa camminare la barca, con un po' di scarroccio." };
+    return { w: 760, h: 392, svg: g, alt: "Le forze su una vela di bolina", cap: "Di bolina la vela lavora come un'ala: la forza che nasce è diretta quasi di lato. Solo una piccola parte spinge in avanti. La chiglia si oppone alla parte laterale; quello che resta fa camminare la barca, con un po' di scarroccio." };
   };
   F.viraabbatte = function () {
     var g = R(0, 0, 760, 340, BG);

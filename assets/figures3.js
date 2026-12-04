@@ -80,7 +80,7 @@
     g += P(poly(pts) + " L720 300 L40 300Z", "#1d4f7a") + P(poly(pts), "none", "#cfe7f6", 3) + P("M40 170 L720 170", "none", DIM, 1, ' stroke-dasharray="4 5"');
     g += C(160, 110, 5, O) + C(500, 110, 5, O) + C(330, 230, 5, BLUE);
     g += P("M160 92 L500 92", "none", O, 2) + P("M160 84 L160 100 M500 84 L500 100", "none", O, 2) + T(330, 84, "lunghezza d'onda: da cresta a cresta", 12.5, O, "middle", 750);
-    g += P("M600 110 L600 230", "none", YELLOW, 2) + P("M592 110 L608 110 M592 230 L608 230", "none", YELLOW, 2) + T(612, 176, "altezza: dal cavo alla cresta", 12.5, YELLOW, "start", 750);
+    g += P("M600 110 L600 230", "none", YELLOW, 2) + P("M592 110 L608 110 M592 230 L608 230", "none", YELLOW, 2) + T(612, 166, "altezza:", 12.5, YELLOW, "start", 750) + T(612, 184, "dal cavo alla cresta", 12.5, YELLOW, "start", 750);
     g += T(160, 70, "cresta", 12, K, "middle", 700) + T(330, 256, "cavo", 12, K, "middle", 700) + T(40, 320, "Il periodo è il tempo, in secondi, tra il passaggio di due creste nello stesso punto.", 12, DIM, "start");
     return { w: 760, h: 330, svg: g, alt: "Le parti di un'onda", cap: "Le misure di un'onda: altezza, lunghezza, periodo. Le previsioni danno l'altezza significativa, cioè la media del terzo più alto delle onde: una ogni tanto è molto più alta. Onde corte e ripide sono più scomode e pericolose di onde lunghe della stessa altezza." };
   };
@@ -101,7 +101,7 @@
     for (i = 0; i < 180; i += 30) g += '<ellipse cx="' + cx + '" cy="' + cy + '" rx="' + Math.abs(Math.cos(i * RAD) * r).toFixed(1) + '" ry="' + r + '" fill="none" stroke="' + (i === 90 ? O : "#9fc5e8") + '" stroke-width="' + (i === 90 ? 2.4 : 1) + '"/>';
     var lat = 42, px = cx + 60, py = cy - Math.sin(lat * RAD) * r;
     g += P("M" + cx + " " + cy + " L" + px + " " + py, "none", "#fff", 1.4, ' stroke-dasharray="3 3"') + C(px, py, 6, RED) + T(px + 10, py - 6, "un punto", 12, "#fff", "start", 800);
-    g += T(cx + r + 10, cy + 4, "equatore, 0°", 12, YELLOW, "start", 700) + T(cx, cy - r - 10, "Polo Nord", 12, K, "middle", 700) + T(cx - 18, cy + r + 22, "meridiano di Greenwich", 12, O, "middle", 700);
+    g += T(cx + r * 0.5, cy + 42, "equatore, 0°", 12, YELLOW, "middle", 700) + T(cx, cy - r - 10, "Polo Nord", 12, K, "middle", 700) + T(cx - 18, cy + r + 22, "meridiano di Greenwich", 12, O, "middle", 700);
     g += panel(420, 30, 320, 300, "Due numeri per ogni punto");
     g += T(440, 80, "Latitudine", 15, YELLOW, "start", 800) + T(440, 102, "quanto sei a nord o a sud dell'equatore", 12, K, "start") + T(440, 122, "da 0° a 90°, N o S", 12, DIM, "start");
     g += T(440, 166, "Longitudine", 15, O, "start", 800) + T(440, 188, "quanto sei a est o a ovest di Greenwich", 12, K, "start") + T(440, 208, "da 0° a 180°, E o W", 12, DIM, "start");
@@ -178,7 +178,7 @@
     var g = R(0, 0, 760, 360, BG), o = [260, 320], L = 280, d = 8, de = 6, pr = 50;
     function ray(a, col, lab, w) { var p = vec(o[0], o[1], L, a); return P("M" + o[0] + " " + o[1] + " L" + p[0].toFixed(1) + " " + p[1].toFixed(1), "none", col, w || 2.4) + T(p[0], p[1] - 8, lab, 13.5, col, "middle", 800); }
     g += ray(0, "#9fc5e8", "Nv") + ray(d, "#8ff0b8", "Nm") + ray(d + de, YELLOW, "Nb");
-    var q = vec(o[0], o[1], L * 0.9, pr); g += arrow(o[0], o[1], q[0], q[1], O, 3.4) + T(q[0] + 10, q[1], "prora", 13.5, O, "start", 800);
+    var q = vec(o[0], o[1], L * 0.74, pr); g += arrow(o[0], o[1], q[0], q[1], O, 3.4) + T(q[0] + 10, q[1], "prora", 13.5, O, "start", 800);
     function arc(r, a0, a1, col, lab) { var p0 = vec(o[0], o[1], r, a0), p1 = vec(o[0], o[1], r, a1), m = vec(o[0], o[1], r + 16, (a0 + a1) / 2); return P("M" + p0[0].toFixed(1) + " " + p0[1].toFixed(1) + " A" + r + " " + r + " 0 0 1 " + p1[0].toFixed(1) + " " + p1[1].toFixed(1), "none", col, 2.4) + T(m[0], m[1], lab, 12.5, col, "middle", 800); }
     g += arc(220, 0, d, "#8ff0b8", "d") + arc(190, d, d + de, YELLOW, "δ") + arc(110, 0, pr, "#9fc5e8", "Pv") + arc(140, d + de, pr, YELLOW, "Pb");
     g += R(470, 40, 270, 270, "#0f2233", 12, LINE, 1) + T(490, 70, "Nv nord vero, della carta", 12.5, "#9fc5e8", "start", 700) + T(490, 94, "Nm nord magnetico", 12.5, "#8ff0b8", "start", 700) + T(490, 118, "Nb nord della bussola di bordo", 12.5, YELLOW, "start", 700);

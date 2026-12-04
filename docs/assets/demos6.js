@@ -51,7 +51,7 @@
     var t = 0;
     h.onDraw(function (s) {
       tau = s.tau / 100; btn.textContent = play ? "Pausa" : "Riparti";
-      var W = 700, H = 340, HY = 190, off = 450 + tau * 1030, g = A.scene(W, 240, HY, tau > 0.15 && tau < 0.8 ? "storm" : "day", t, { nosun: tau > 0.1 && tau < 0.85 });
+      var W = 700, H = 356, HY = 190, off = 450 + tau * 1030, g = A.scene(W, 240, HY, tau > 0.15 && tau < 0.8 ? "storm" : "day", t, { nosun: tau > 0.1 && tau < 0.85 });
       function wx(x) { return x + off - 260; }
       g += P("M" + wx(-400) + " " + (HY - 20) + " L" + wx(60) + " 40 L" + wx(60) + " " + HY + "Z", "#9aa6b3", null, 0, ' opacity="0.35"');
       g += P("M" + wx(-560) + " " + HY + " L" + wx(-530) + " 30 L" + wx(-480) + " 40 L" + wx(-470) + " " + HY + "Z", "#4a525c", null, 0, ' opacity="0.8"');
@@ -65,7 +65,7 @@
       var pts = []; for (var q = 0; q <= tau; q += 0.005) pts.push([20 + q * 400, 330 - (pres(q) - 998) * 3.6]);
       g += R(20, 268, 400, 66, "#0f2233", 6) + (pts.length > 1 ? P(poly(pts), "none", O, 2.5) : "") + T(430, 300, Math.round(pres(tau)) + " hPa", 18, "#fff", "start", 800) + T(430, 320, tau < 0.6 ? "in discesa" : tau < 0.66 ? "minimo" : "in risalita", 12, tau < 0.6 ? "#ffb4ae" : "#bfe8cf", "start", 700);
       var wv = X.vec(630, 296, 30, wdir), wt = X.vec(630, 296, -30, wdir);
-      g += C(630, 296, 36, "#0f2233", LINE, 1) + arrow(wv[0], wv[1], wt[0], wt[1], BLUE, 3) + T(630, 254, "vento " + Math.round(wkn) + " kn", 12, K, "middle", 700) + T(630, 342, "da " + X.windName(wdir), 11, DIM, "middle");
+      g += C(630, 296, 36, "#0f2233", LINE, 1) + arrow(wv[0], wv[1], wt[0], wt[1], BLUE, 3) + T(630, 254, "vento " + Math.round(wkn) + " kn", 12, K, "middle", 700) + T(630, 348, "da " + X.windName(wdir), 11, DIM, "middle");
       h.svg(W, H, g, "Passaggio di una perturbazione");
       h.readout(tau < 0.15 ? "Cirri che avanzano da ovest e si infittiscono: il barometro comincia a scendere piano. Il fronte caldo è ancora a centinaia di chilometri." :
         tau < 0.42 ? "Il cielo si chiude, le nubi si abbassano, comincia una pioggia fine e continua. Il vento rinforza da sud-est e da sud, il barometro scende con regolarità." :
@@ -258,7 +258,7 @@
       });
       g += T(L, 250, "Declinazione sulla carta: 1°50' E nel 2016, +7' all'anno → " + num(decl) + "° E oggi", 12, K, "start", 650);
       g += T(L, 276, compass ? "Dalla bussola alla carta si somma: Pv = Pb + δ + d" : "Dalla carta alla bussola si sottrae: Pb = Pv − d − δ", 13, O, "start", 800);
-      g += T(L, 300, compass ? "La deviazione si prende in tabella con la prora bussola." : "Qui si entra in tabella con la prora magnetica, perché la bussola è quella che cerchi.", 12, DIM, "start");
+      g += T(L, 300, compass ? "La deviazione si prende in tabella con la prora bussola." : "Qui si entra in tabella con la prora magnetica:", 12, DIM, "start") + (compass ? "" : T(L, 316, "la prora bussola è proprio quella che cerchi.", 12, DIM, "start"));
       h.svg(W, H, g, "Tabella delle deviazioni e correzione della bussola");
       h.readout("");
     });

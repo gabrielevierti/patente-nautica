@@ -407,7 +407,7 @@
     return g;
   }
   D.iala = function (h) {
-    var W = 640, H = 330, t = 0;
+    var W = 640, H = 352, t = 0;
     h.select("m", "Segnale", MARKS.map(function (m, n) { return [n, m[0]]; }), "4");
     h.check("night", "Luce accesa", true);
     h.caption("Il sistema IALA regione A, quello usato in Italia e in Europa. Scegli un segnale: colori e miraglio lo riconosci di giorno, il ritmo della luce di notte.");
@@ -416,7 +416,8 @@
       g += buoy(m, 150, 240, 1.7, s.night, t);
       g += pth("M40 240 q15 -7 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0", s.night ? "#12324f" : "#2f6f9f", 2);
       var ink = s.night ? K : "#10222f", sub = s.night ? DIM : "#33506b";
-      g += tx(300, 50, m[0], "start", ink, 21, 750) + tx(300, 76, "Luce: " + m[6], "start", s.night ? O : "#a84a06", 13.5, 600);
+      g += tx(300, 46, m[0], "start", ink, 21, 750);
+      wrap("Luce: " + m[6], 40).slice(0, 2).forEach(function (l, i) { g += tx(300, 68 + i * 15, l, "start", s.night ? O : "#a84a06", 13, 600); });   // long lights on two lines
       if (m[4] !== "alt") g += strip(RH[m[5]], 300, 96, 300, 20, m[4] === WHITE ? "#fff6d6" : m[4], t);
       var n = +s.m;
       if (n >= 4 && n <= 7) {                      // the four cardinals around their danger
@@ -425,7 +426,7 @@
         [[0, -62, 4, "N"], [62, 0, 5, "E"], [0, 62, 6, "S"], [-62, 0, 7, "O"]].forEach(function (c) {
           g += '<g opacity="' + (c[2] === n ? 1 : 0.45) + '">' + buoy(MARKS[c[2]], cx + c[0], cy + c[1] + 22, 0.42, false, 0) + "</g>" + tx(cx + c[0] * 1.42, cy + c[1] * 1.3 + 5, c[3], "middle", c[2] === n ? O : sub, 13, 700);
         });
-        g += tx(cx, 148, "il pericolo è al centro: passa dal lato della boa", "middle", sub, 11);
+        g += tx(cx, 344, "il pericolo è al centro: passa dal lato della boa", "middle", sub, 11);
       } else if (n < 4) {                          // a channel seen from above, entering from the sea
         var x0 = 330;
         g += tx(x0, 150, "entrando dal mare", "start", sub, 11) + arrow(x0, 232, x0 + 250, 232, s.night ? "#35506e" : "#2f6f9f", 2);
@@ -446,6 +447,11 @@
     ["Q", "Sc.", "Scintillante", "Lampi brevissimi e continui, circa uno al secondo."], ["VQ", "Sc.r.", "Scintillante rapida", "Come la scintillante ma al doppio del ritmo, circa due al secondo."],
     ["MoA", "Mo.(A)", "Morse A", "Punto e linea: la lettera A in codice Morse."]
   ];
+  function wrap(text, max) {                       // splits a sentence into lines of at most max characters
+    var out = [""];
+    text.split(" ").forEach(function (w) { var l = out[out.length - 1]; if (l && (l + " " + w).length > max) out.push(w); else out[out.length - 1] = l ? l + " " + w : w; });
+    return out;
+  }
   D.luci = function (h) {
     var W = 640, H = 250, t = 0;
     h.select("c", "Caratteristica", CHARS.map(function (c) { return [c[0], c[2] + " · " + c[1]]; }), "Fl3");
@@ -455,7 +461,8 @@
       var c = CHARS.filter(function (x) { return x[0] === s.c; })[0], r = RH[s.c], g = rect(0, 0, W, H, "#061322") + rect(0, 196, W, H - 196, "#0a2036");
       g += pth("M96 196 L104 96 L136 96 L144 196Z", "#28405c", 1.5, "#132a40") + rect(98, 76, 44, 22, "#1a3350", "#28405c", 3) + pth("M100 76 L120 58 L140 76Z", "none", 0, "#28405c");
       if (lit(r, t)) g += glow(120, 86, s.col, 7) + pth("M134 86 L330 46 L330 126Z", "none", 0, s.col).replace("/>", ' opacity="0.13"/>');
-      g += tx(200, 150, c[1] + " " + num(period(r), period(r) % 1 ? 1 : 0) + "s", "start", K, 24, 750) + tx(200, 172, c[2] + ". " + c[3], "start", DIM, 12.5);
+      g += tx(200, 128, c[1] + " " + num(period(r), period(r) % 1 ? 1 : 0) + "s", "start", K, 24, 750);
+      wrap(c[2] + ". " + c[3], 52).forEach(function (l, i) { g += tx(200, 152 + i * 17, l, "start", DIM, 12.5); });   // long descriptions go on two lines
       g += strip(r, 200, 196, 400, 20, s.col, t);
       h.svg(W, H, g, "Un faro con luce " + c[2]);
       h.readout("Sulla carta italiana una luce si legge così: <b>Lam.(3) 15s 52m 24M</b> = tre lampi ogni 15 secondi, luce a 52 metri sul livello del mare, portata nominale 24 miglia. Se non è indicato il colore, la luce è bianca.");

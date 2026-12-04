@@ -38,13 +38,13 @@
     return { w: 760, h: 260, svg: g, alt: "Persone trasportabili sui natanti senza marcatura CE", cap: "Quante persone possono stare su un natante senza marcatura CE, secondo la lunghezza. Con la marcatura CE vale il numero della targhetta del costruttore; sulle imbarcazioni quello della licenza di navigazione." };
   };
   F.fasce = function () {
-    var g = "<defs>" + A.grad("fsea", [[0, "#3f9bd0"], [1, "#0d2b47"]], 1, 0) + "</defs>" + R(0, 0, 760, 330, "url(#fsea)") + R(0, 0, 70, 330, "#d8c38a") + P("M0 0 L44 0 Q60 80 40 160 Q60 250 44 330 L0 330Z", "#6c8a72");
+    var g = "<defs>" + A.grad("fsea", [[0, "#3f9bd0"], [1, "#0d2b47"]], 1, 0) + "</defs>" + R(0, 0, 760, 368, "url(#fsea)") + R(0, 0, 70, 368, "#d8c38a") + P("M0 0 L44 0 Q60 80 40 160 Q60 250 44 368 L0 368Z", "#6c8a72");
     var zones = [[70, 110, "#ffd24a", "200 m", "zona dei bagnanti: si entra solo nei corridoi"], [110, 190, "#fe8b3c", "1000 m", "velocità massima 10 nodi, in dislocamento"], [190, 300, "#35d07f", "1 miglio", "fin qui moto d'acqua, pattini, piccole derive"], [300, 470, "#6db7ff", "6 miglia", "fin qui senza patente, e i natanti senza marcatura CE"], [470, 740, "#c9a2ff", "12 miglia", "fin qui la patente entro 12 miglia e i natanti CE"]];
-    zones.forEach(function (z, i) { g += R(z[0], 20, z[1] - z[0], 230, z[2], 0).replace("/>", ' opacity="0.13"/>') + P("M" + z[1] + " 20 L" + z[1] + " 250", "none", z[2], 2, ' stroke-dasharray="5 5"') + T(z[1] - 4, 40, z[3], 12, z[2], "end", 800); });
-    zones.forEach(function (z, i) { var y = 270 + Math.floor(i / 2) * 20, x = 90 + (i % 2) * 340; g += R(x, y - 10, 10, 10, z[2], 2) + T(x + 16, y, z[3] + ": " + z[4], 11.5, K, "start", 650); });
+    zones.forEach(function (z, i) { g += R(z[0], 20, z[1] - z[0], 230, z[2], 0).replace("/>", ' opacity="0.13"/>') + P("M" + z[1] + " 20 L" + z[1] + " 250", "none", z[2], 2, ' stroke-dasharray="5 5"') + R(z[1] - 10 - z[3].length * 7, 28, z[3].length * 7 + 8, 17, "#0d2b47", 4) + T(z[1] - 6, 40, z[3], 12, z[2], "end", 800); });
+    zones.forEach(function (z, i) { var y = 274 + i * 19, x = 90; g += R(x, y - 10, 10, 10, z[2], 2) + T(x + 16, y, z[3] + ": " + z[4], 11.5, K, "start", 650); });
     for (var x = 78; x < 108; x += 12) for (var y = 30; y < 250; y += 30) g += C(x + (y % 60 ? 4 : 0), y, 3, "#ff9d4a");
     g += P("M150 20 L150 250 M175 20 L175 250", "none", "#ffd24a", 1, ' opacity="0.5"');
-    return { w: 760, h: 330, svg: g, alt: "Le fasce di distanza dalla costa", cap: "Le fasce dalla costa, non in scala. Le prime due, 200 metri e 1000 metri, le fissano le ordinanze locali e possono cambiare da posto a posto; le altre sono i limiti del Codice per le unità e per la patente." };
+    return { w: 760, h: 368, svg: g, alt: "Le fasce di distanza dalla costa", cap: "Le fasce dalla costa, non in scala. Le prime due, 200 metri e 1000 metri, le fissano le ordinanze locali e possono cambiare da posto a posto; le altre sono i limiti del Codice per le unità e per la patente." };
   };
   F.posidoniafig = function () {
     var g = "<defs>" + A.grad("uw", [[0, "#3f9bd0"], [1, "#0d3a57"]]) + "</defs>" + R(0, 0, 760, 330, "url(#uw)") + P("M0 270 Q200 250 380 262 Q560 274 760 256 L760 330 L0 330Z", "#d8c38a");
@@ -63,8 +63,8 @@
 
   // ---------------------------------------------------------------- 11 sailing
   F.rosaandature = function () {
-    var g = R(0, 0, 760, 400, BG), cx = 380, cy = 215, r = 150;
-    g += X.sector(cx, cy, r + 20, -40, 40, "#ff5a5f", 0.18) + T(cx, cy - r - 30, "angolo morto", 13, "#ffb4ae", "middle", 800);
+    var g = R(0, 0, 760, 424, BG), cx = 380, cy = 215, r = 150;
+    g += X.sector(cx, cy, r + 20, -40, 40, "#ff5a5f", 0.18) + T(cx, cy - r + 44, "angolo morto", 13, "#ffb4ae", "middle", 800);
     for (var i = 0; i < 4; i++) g += arrow(cx - 30 + i * 20, 14, cx - 30 + i * 20, 40, BLUE, 2.4);
     var list = [[45, "bolina"], [65, "bolina larga"], [90, "traverso"], [120, "lasco"], [150, "gran lasco"], [180, "poppa"]];
     list.forEach(function (a) {
@@ -75,10 +75,10 @@
       });
     });
     g += T(cx + 210, cy + 170, "mure a sinistra", 12, DIM, "middle") + T(cx - 210, cy + 170, "mure a dritta", 12, DIM, "middle") + C(cx, cy, 4, DIM);
-    return { w: 760, h: 400, svg: g, alt: "La rosa delle andature", cap: "Le andature, per ogni direzione della barca rispetto al vento che arriva dall'alto. A destra le barche hanno il vento da sinistra, quindi le mure a sinistra e il boma a dritta; a sinistra il contrario. Dentro l'angolo morto non si naviga." };
+    return { w: 760, h: 424, svg: g, alt: "La rosa delle andature", cap: "Le andature, per ogni direzione della barca rispetto al vento che arriva dall'alto. A destra le barche hanno il vento da sinistra, quindi le mure a sinistra e il boma a dritta; a sinistra il contrario. Dentro l'angolo morto non si naviga." };
   };
   F.forzevela = function () {
-    var g = R(0, 0, 760, 360, BG), o = [300, 210], hd = 45;
+    var g = R(0, 0, 760, 392, BG), o = [300, 210], hd = 45;
     for (var i = 0; i < 4; i++) g += arrow(150 + i * 26, 20, 150 + i * 26, 60, BLUE, 2.4);
     g += T(190, 80, "vento", 13, BLUE, "middle", 800);
     g += boat(o[0], o[1], hd, 130, "#f5f7fa", "#33465a");
@@ -90,7 +90,7 @@
     var k0 = vec(o[0], o[1], 46, hd + 180), k1 = vec(k0[0], k0[1], 80, hd + 270);
     g += arrow(k0[0], k0[1], k1[0], k1[1], "#9fc5e8", 3) + T(k1[0] - 8, k1[1] + 4, "la chiglia si oppone", 12.5, "#9fc5e8", "end", 800);
     g += R(500, 40, 240, 120, "#0f2233", 12, LINE, 1) + T(516, 68, "Di bolina", 14, "#fff", "start", 800) + T(516, 92, "la forza della vela è quasi", 12, K, "start") + T(516, 110, "tutta di lato: solo una piccola", 12, K, "start") + T(516, 128, "parte fa avanzare la barca.", 12, K, "start");
-    return { w: 760, h: 360, svg: g, alt: "Le forze su una vela di bolina", cap: "Di bolina la vela lavora come un'ala: la forza che nasce è diretta quasi di lato. Solo una piccola parte spinge in avanti. La chiglia si oppone alla parte laterale; quello che resta fa camminare la barca, con un po' di scarroccio." };
+    return { w: 760, h: 392, svg: g, alt: "Le forze su una vela di bolina", cap: "Di bolina la vela lavora come un'ala: la forza che nasce è diretta quasi di lato. Solo una piccola parte spinge in avanti. La chiglia si oppone alla parte laterale; quello che resta fa camminare la barca, con un po' di scarroccio." };
   };
   F.viraabbatte = function () {
     var g = R(0, 0, 760, 340, BG);

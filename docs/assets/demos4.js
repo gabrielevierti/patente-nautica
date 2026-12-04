@@ -119,7 +119,7 @@
       L = narrow ? { W: 420, cols: 4, tw: 100, th: 112 } : { W: 700, cols: 9, tw: 75.5, th: 84 };
       var b = +s.b, W = L.W, H = 104 + Math.ceil(items0 / L.cols) * L.th + 6, g = R(0, 0, W, H, "#0a1826"), marks = [0, 1, 2, 3, 4, 5, 6], step = (W - 80) / 6;
       g += A.scene(W, 92, 40, "day", 0, { nosun: true }) + A.coast(0, 56, 40, 26, "#5d7a6a") + R(0, 38, 56, 4, "#d9c690");
-      marks.forEach(function (m) { var x = 70 + m * step; g += P("M" + x + " 44 L" + x + " 90", "none", "#fff", 1, ' stroke-dasharray="3 4" opacity="' + (m <= b ? 0.8 : 0.3) + '"') + T(x, 86, ["300 m", "1 M", "3 M", "6 M", "12 M", "50 M", "oltre"][m], 10.5, "#fff", "middle", m === b ? 800 : 500); });
+      marks.forEach(function (m) { var x = 70 + m * step; g += P("M" + x + " 44 L" + x + " 90", "none", "#fff", 1, ' stroke-dasharray="3 4" opacity="' + (m <= b ? 0.8 : 0.3) + '"') + T(m === 6 ? x - 2 : x, 86, ["300 m", "1 M", "3 M", "6 M", "12 M", "50 M", "oltre"][m], 10.5, "#fff", m === 6 ? "end" : "middle", m === b ? 800 : 500); });
       g += A.motorboat(70 + b * step - 10, 64, 0.38, { wake: true });
       var items = GEAR.map(function (gr, i) { return { icon: GEAR_ICON[i], v: gr[b + 1], name: gr[0] }; });
       if (s.sail) items.push({ icon: ["harness", "Imbragatura"], v: b >= 4 ? (b === 4 ? 1 : 2) : "", name: "Imbragatura di sicurezza con cordone (unità a vela oltre le 6 miglia)" });

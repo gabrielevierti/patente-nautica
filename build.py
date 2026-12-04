@@ -60,7 +60,7 @@ THEMES = [("scafo", "Teoria dello scafo", 1), ("motore", "Motore", 1), ("sicurez
           ("colreg", "Colreg e segnalamento", 2), ("meteo", "Meteorologia", 2), ("navigazione", "Navigazione", 4), ("normativa", "Normativa", 3),
           ("vela", "Vela", 0), ("carteggio", "Carteggio", 0)]
 PRIVACY = """<article><p class="crumb">App e sito</p><h1>Privacy</h1>
-<p>L'app Patente Nautica e questo sito non raccolgono dati personali.</p>
+<p>L'app Bolina e questo sito non raccolgono dati personali.</p>
 <p>Non ci sono account, pubblicità, statistiche o tracciamento.</p>
 <p>I progressi (capitoli letti, risposte, simulazioni, flashcard) restano salvati solo sul tuo dispositivo e non vengono inviati a nessuno.</p>
 <p>I promemoria di studio sono notifiche locali, create dal telefono stesso: puoi spegnerli quando vuoi dalle impostazioni dell'app.</p>
@@ -81,6 +81,15 @@ PAGES = [
 LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#fe8b3c"/>'
         '<path d="M17 5v17H7.5z M19.5 10.5 25 22h-5.5z" fill="#13293d"/>'
         '<path d="M5 24.5c2.2 2 4.4 2 6.6 0s4.4-2 6.6 0 4.4 2 6.6 0" fill="none" stroke="#13293d" stroke-width="2.2" stroke-linecap="round"/></svg>')
+APP_LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="bl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffbf7a"/>'
+            '<stop offset="1" stop-color="#f06d1f"/></linearGradient></defs><rect width="32" height="32" rx="7" fill="url(#bl)"/>'
+            '<circle cx="25.4" cy="8.2" r="2.9" fill="#fff1dc"/><g transform="rotate(-10 16 22)"><path d="M15.4 6.2C14.4 10.3 12.3 16.2 9.2 21.1H15.4Z" fill="#fff"/>'
+            '<path d="M16.5 8.2C18.5 12.2 20.5 16.9 21.6 21.1H16.5Z" fill="#fff"/><rect x="15.4" y="5.6" width="0.6" height="16" fill="#13293d"/>'
+            '<path d="M7.2 21.9H24.7C24.1 23.8 22.5 24.7 20 24.7H10.3C9 24.7 7.8 23.8 7.2 21.9Z" fill="#13293d"/></g>'
+            '<path d="M0 24.1C3 22.9 6 22.9 9.4 23.8S17.5 24.8 21.9 23.8 28 22.8 32 23.9V32H0Z" fill="#1d3a55"/>'
+            '<path d="M0 26.9C3.8 25.8 7.8 26 11.9 27.3S20 28.8 24.4 27.3 30 26 32 26.9V32H0Z" fill="#13293d"/></svg>')
+CHROMES = ("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "/usr/bin/google-chrome",
+           "C:/Program Files/Google/Chrome/Application/chrome.exe")
 FAVICON = "data:image/svg+xml," + LOGO.replace("#", "%23").replace('"', "'").replace("<", "%3C").replace(">", "%3E")
 GH_ICON = ('<svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38'
            'l-.01-1.49c-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66'
@@ -398,6 +407,9 @@ def build(pdf=False):
             index_json = json.dumps(index(), ensure_ascii=False).replace("</", "<\\/")
             DIST.mkdir(exist_ok=True)
             (DIST / f"{SITE}.html").write_text(shell("Patente nautica a costo zero", "", "", "home", "".join(t)), encoding="utf-8")
+            # The iOS app (Bolina) shows the same course under its own name and logo.
+            app = (DIST / f"{SITE}.html").read_text(encoding="utf-8").replace(LOGO, APP_LOGO).replace("<span>patente<b>nautica</b></span>", "<span>Bolina</span>").replace(f" · {SITE}", " · Bolina")
+            (DIST / "app.html").write_text(app, encoding="utf-8")
             course = dict(chapters=[dict(g=c["slug"], t=c["title"], c=c["sec"]["title"]) for c in chapters], quiz=len(bank), cards=len(cards))
             (DIST / "course.json").write_text(json.dumps(course, ensure_ascii=False), encoding="utf-8")   # read by the iOS app
         else:
@@ -498,7 +510,8 @@ window.__ready=true;</script></body></html>'''
     footer = ('<div style="font:8px sans-serif;color:#667;width:100%;padding:0 14mm;display:flex;justify-content:space-between">'
               f'<span>{SITE} · Patente nautica a costo zero</span><span class="pageNumber"></span></div>')
     with sync_playwright() as p:
-        browser = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
+        chrome = next((c for c in CHROMES if Path(c).exists()), None)   # an installed Chrome, else Playwright's own Chromium
+        browser = p.chromium.launch(executable_path=chrome, args=["--no-sandbox"])
         pages = {}
         for attempt in (1, 2):
             src.write_text(page(pages), encoding="utf-8")
@@ -510,12 +523,23 @@ window.__ready=true;</script></body></html>'''
             tab.pdf(path=str(out), format="A4", print_background=True, display_header_footer=True, header_template="<span></span>", footer_template=footer,
                     margin=dict(top="16mm", bottom="18mm", left="15mm", right="15mm"), outline=True, tagged=True)
             tab.close()
-            text = subprocess.run(["pdftotext", str(out), "-"], capture_output=True, text=True).stdout.split("\f")
-            pages = {m: n for n, t in enumerate(text, 1) for m in re.findall(r"@@([a-z0-9-]+)@@", t)}
-            print(f"  pdf pass {attempt}: {len(text) - 1} pages, {len(pages)} marks")
+            text = pdf_text(out)
+            pages = {m: n for n, t in enumerate(text, 1) for m in re.findall(r"@@([a-z0-9-]+)", t)}
+            print(f"  pdf pass {attempt}: {len(text)} pages, {len(pages)} marks")
         browser.close()
     shutil.copy(out, OUT / PDF)
     print(f"{out.name}: {out.stat().st_size // 1024} KB")
+
+
+def pdf_text(path):
+    """The text of each page: pdftotext if installed, otherwise pypdf (pip install pypdf)."""
+    if shutil.which("pdftotext"):
+        return subprocess.run(["pdftotext", str(path), "-"], capture_output=True, text=True).stdout.split("\f")[:-1]
+    try:
+        from pypdf import PdfReader
+    except ImportError:
+        raise SystemExit("Per il PDF serve pypdf: pip install pypdf (oppure brew install poppler)")
+    return [p.extract_text() or "" for p in PdfReader(str(path)).pages]
 
 
 if __name__ == "__main__":

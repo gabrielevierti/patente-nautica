@@ -122,7 +122,7 @@
         g += C(fx, fy, 9, O) + R(fx - 1, fy - 34, 2.4, 30, "#ddd") + P("M" + (fx + 1) + " " + (fy - 34) + " L" + (fx + 26) + " " + (fy - 34) + " L" + (fx + 26) + " " + (fy - 16) + " L" + (fx + 1) + " " + (fy - 16) + "Z", "#e0453a") + P("M" + (fx + 1) + " " + (fy - 34) + " L" + (fx + 26) + " " + (fy - 16), "none", "#fff", 3.4);
         var dvx = fx + Math.cos(t * 0.4) * 30 * m, dvy = fy + Math.sin(t * 0.4) * 22 * m;
         for (var i = 0; i < 4; i++) g += C(dvx + Math.sin(t * 3 + i) * 3, dvy - i * 6, 2 + i * 0.6, "#fff").replace("/>", ' opacity="0.6"/>');
-        g += T(fx, fy + 50 * m + 16, "il subacqueo può essere fino a 50 m dal pallone", 11.5, "#ffe9a8", "middle", 700) + T(fx, fy - 100 * m - 6, "100 m", 12, "#ffb4ae", "middle", 800);
+        g += T(fx, fy + 50 * m + 16, "il subacqueo può essere fino a 50 m dal pallone", 11.5, "#ffe9a8", "middle", 700) + T(fx, Math.max(16, fy - 100 * m - 6), "100 m", 12, "#ffb4ae", "middle", 800);
         ok = dist >= 100; title = ok ? "A " + Math.round(dist) + " m: va bene" : "A " + Math.round(dist) + " m: troppo vicino"; sub = ok ? "Passa comunque piano e guarda bene." : "Allontanati: là sotto c'è una persona che non ti vede e non ti sente arrivare.";
         g += X.boat(bx, by, 300, 34, ok ? "#f5f7fa" : "#ffb4ae", "#33465a");
       } else {
@@ -328,7 +328,7 @@
       var W = 700, H = 340, g = "<defs>" + A.grad("gbsea", [[0, "#1d4f7a"], [1, "#0d2b47"]]) + "</defs>" + R(0, 0, W, H, "url(#gbsea)") + A.waves(0, W, 0, H, t, "day", true);
       for (var i = 0; i < 4; i++) g += arrow(40 + i * 30, 20, 40 + i * 30, 54, "#cfe3f2", 2.4);
       g += T(85, 72, "vento", 11, "#cfe3f2", "middle", 700);
-      g += C(350, 50, 9, "#ffd24a", "#8a6d12", 2) + T(366, 46, "boa", 12, "#ffe9a8", "start", 800) + C(300, 300, 7, O) + C(400, 300, 7, O) + T(350, 320, "arrivo", 11, "#ffd6b0", "middle", 800);
+      g += C(350, 50, 9, "#ffd24a", "#8a6d12", 2) + T(366, 46, "boa", 12, "#ffe9a8", "start", 800) + C(300, 300, 7, O) + C(400, 300, 7, O) + T(350, 286, "arrivo", 11, "#ffd6b0", "middle", 800);
       if (trail.length > 1) g += P("M" + trail.map(function (p) { return p[0].toFixed(1) + " " + p[1].toFixed(1); }).join(" L"), "none", "#fff", 1.2, ' opacity="0.45" stroke-dasharray="3 4"');
       var a = rel(S.hd), boom = (a >= 0 ? -1 : 1) * clamp(Math.abs(a) * 0.5, 8, 80);
       g += X.boat(S.x, S.y, S.hd, 34, "#f5f7fa", "#33465a") + P("M" + S.x + " " + S.y + " L" + (S.x + Math.sin((S.hd + 180 + boom) * RAD) * 18) + " " + (S.y - Math.cos((S.hd + 180 + boom) * RAD) * 18), "none", "#fff", 2.6);

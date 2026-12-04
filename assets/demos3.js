@@ -232,7 +232,7 @@
     [145, "Lasco", "Vento dal giardinetto, vele ben lascate. È l'andatura più veloce per molte barche."], [170, "Gran lasco", "Vento quasi da poppa: il fiocco comincia a essere coperto dalla randa."],
     [181, "Poppa", "Vento esattamente da poppa (fil di ruota): randa tutta fuori, fiocco a farfalla sul lato opposto. Attenzione alla strambata involontaria."]];
   D.andature = function (h) {
-    var W = 640, H = 360, cx = 250, cy = 195, cont = -60, target = null;
+    var W = 640, H = 384, cx = 250, cy = 198, cont = -60, target = null;
     var sl = h.slider("a", "Angolo con il vento", -180, 180, 1, cont, function (v) { return Math.abs(v) + "°"; });
     h.el.querySelector('input[type="range"]').addEventListener("input", function () { target = null; cont = h.state.a; });
     function side() { return h.state.a < 0 ? -1 : 1; }
@@ -245,7 +245,7 @@
     h.onDraw(function (s) {
       var v = ((s.a + 540) % 360) - 180, m = Math.abs(v), g = rect(0, 0, W, H, SEA) + waves(W, H), pt = POINTS.filter(function (p) { return m < p[0]; })[0];
       g += sector(cx, cy, 150, -40, 40, RED, 0.16) + tx(cx, cy - 158, "angolo morto", "middle", "#ff9d9f", 11.5);
-      [[45, "bolina"], [90, "traverso"], [135, "lasco"], [180, "poppa"]].forEach(function (p) { [1, -1].forEach(function (sg) { if (p[0] === 180 && sg < 0) return; var q = vec(cx, cy, 166, p[0] * sg); g += tx(q[0], q[1] + 4, p[1], "middle", DIM, 11); var r0 = vec(cx, cy, 140, p[0] * sg), r1 = vec(cx, cy, 150, p[0] * sg); g += ln(r0[0], r0[1], r1[0], r1[1], "#35506e", 1.5); }); });
+      [[45, "bolina"], [90, "traverso"], [135, "lasco"], [180, "poppa"]].forEach(function (p) { [1, -1].forEach(function (sg) { if (p[0] === 180 && sg < 0) return; var q = vec(cx, cy, 166 + 26 * Math.abs(Math.sin(p[0] * RAD)), p[0] * sg); g += tx(q[0], q[1] + 4, p[1], "middle", DIM, 11); var r0 = vec(cx, cy, 140, p[0] * sg), r1 = vec(cx, cy, 150, p[0] * sg); g += ln(r0[0], r0[1], r1[0], r1[1], "#35506e", 1.5); }); });
       g += circ(cx, cy, 150, "none", "#1f3550", 1.2);
       for (var i = -2; i <= 2; i++) g += arrow(cx + i * 70, 4, cx + i * 70, 30, BLUE, 2.4);
       var boom = m < 40 ? 4 : clamp((m - 20) / 2, 12, 84), side = v >= 0 ? 1 : -1, flap = m < 40 ? Math.sin(Date.now() / 90) * 10 : 0;
@@ -274,9 +274,10 @@
     h.onDraw(function (s) {
       var k = 5.2, g = rect(0, 0, W, H, SEA), tr = pol(s.tw * k, s.ta), ax = tr[0], ay = tr[1] - s.bs * k, aws = Math.hypot(s.tw * Math.sin(s.ta * RAD), s.tw * Math.cos(s.ta * RAD) + s.bs), awa = Math.atan2(s.tw * Math.sin(s.ta * RAD), s.tw * Math.cos(s.ta * RAD) + s.bs) / RAD;
       g += boat(cx, cy, 0, 70, "#28405c", "#fff") + arrow(cx, cy, cx, cy - s.bs * k - 2, "#fff", 2) + tx(cx - 10, cy - s.bs * k / 2, "moto", "end", "#fff", 11.5);
-      g += arrow(cx + tr[0], cy + tr[1], cx, cy, BLUE, 3) + tx(cx + tr[0] + 8, cy + tr[1] - 6, "vento reale " + s.tw + " kn", "start", BLUE, 12, 700);
-      if (s.bs > 0) g += arrow(cx + ax, cy + ay, cx + tr[0], cy + tr[1], YELLOW, 2.2) + tx(cx + (ax + tr[0]) / 2 + 8, cy + (ay + tr[1]) / 2, "vento di avanzamento", "start", YELLOW, 11.5);
+      g += arrow(cx + tr[0], cy + tr[1], cx, cy, BLUE, 3) + "";
+      if (s.bs > 0) g += arrow(cx + ax, cy + ay, cx + tr[0], cy + tr[1], YELLOW, 2.2) + "";
       g += arrow(cx + ax, cy + ay, cx, cy, O, 3.6) + tx(440, 60, "Vento apparente", "start", DIM, 12.5) + tx(440, 90, num(aws) + " kn", "start", O, 26, 800) + tx(440, 118, "a " + Math.round(awa) + "° dalla prua", "start", K, 14, 700);
+      g += [["vento reale " + s.tw + " kn", BLUE], ["vento di avanzamento", YELLOW], ["vento apparente", O]].map(function (l, i) { var y = 172 + i * 24; return ln(440, y - 4, 466, y - 4, l[1], 3) + tx(476, y, l[0], "start", l[1], 12.5, 700); }).join("");
       h.svg(W, H, g, "Vento reale e vento apparente");
       h.readout("Il vento apparente arriva sempre <b>più da prua</b> di quello reale: qui " + Math.round(awa) + "° invece di " + s.ta + "°. " + (s.ta < 90 ? "Di bolina è anche più forte del reale: per questo la barca sbanda e sembra che il vento sia aumentato." : s.ta > 150 ? "Con il vento in poppa è più debole del reale: sembra una giornata tranquilla, ma appena orzi ti accorgi di quanto vento c'è davvero." : "Più la barca accelera, più il vento apparente gira verso prua: bisogna cazzare le vele."));
     });
@@ -295,7 +296,7 @@
       var cl = [292, 262], off = ce[0] - cl[0];
       g += ln(ce[0], ce[1], ce[0], 308, O, 1.4, "4 4") + ln(cl[0], cl[1], cl[0], 308, "#fff", 1.4, "4 4") + circ(ce[0], ce[1], 8, O, "#fff", 2) + tx(ce[0] + 12, ce[1] - 8, "centro velico", "start", "#9c3d0c", 12.5, 800) + circ(cl[0], cl[1], 8, "#13293d", "#fff", 2) + tx(cl[0] + 14, cl[1] + 22, "centro di deriva", "start", "#fff", 12.5, 800);
       var word = off < -12 ? "orziera" : off > 12 ? "poggiera" : "equilibrata";
-      g += tx(500, 60, word, "start", "#13293d", 26, 800) + tx(500, 84, off < -12 ? "la prua va verso il vento" : off > 12 ? "la prua si allontana dal vento" : "tiene la rotta da sola", "start", "#17324a", 12.5);
+      g += tx(500, 60, word, "start", "#13293d", 26, 800) + tx(500, 84, off < -12 ? "la prua va" : off > 12 ? "la prua si allontana" : "tiene la rotta", "start", "#17324a", 12.5) + tx(500, 100, off < -12 ? "verso il vento" : off > 12 ? "dal vento" : "da sola", "start", "#17324a", 12.5);
       h.svg(W, H, g, "Centro velico e centro di deriva");
       h.readout(off < -12 ? "Il centro velico è <b>a poppavia</b> del centro di deriva: la spinta sulle vele fa ruotare la poppa sottovento e la prua verso il vento. La barca è <b>orziera</b>. Un po' orziera va bene: se molli il timone si ferma da sola con la prua al vento."
         : off > 12 ? "Il centro velico è <b>a proravia</b> del centro di deriva: la prua viene spinta sottovento. La barca è <b>poggiera</b>, una tendenza pericolosa: lasciata a sé si mette di traverso al vento e continua a correre."

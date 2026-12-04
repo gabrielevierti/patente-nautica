@@ -132,9 +132,9 @@
       var p = P(s.lat, s.lon);
       g += glow(p[0], p[1], "#fff", 4.5);
       g += tx(390, 60, "equatore", "start", O, 13, 700) + tx(390, 82, "meridiano di Greenwich", "start", GREEN, 13, 700) + tx(390, 122, "latitudine", "start", YELLOW, 13, 700) +
-        tx(390, 142, Math.abs(s.lat) + "° " + (s.lat >= 0 ? "N" : "S"), "start", K, 24, 800) + tx(390, 182, "longitudine", "start", BLUE, 13, 700) +
-        tx(390, 202, ("00" + Math.abs(s.lon)).slice(-3) + "° " + (s.lon >= 0 ? "E" : "W"), "start", K, 24, 800);
-      g += tx(390, 250, "Dall'equatore a qui: " + Math.abs(s.lat) + "° × 60 = " + Math.abs(s.lat) * 60 + " miglia", "start", DIM, 12) + tx(390, 270, "1° di latitudine = 60 primi = 60 miglia", "start", DIM, 12);
+        tx(390, 150, Math.abs(s.lat) + "° " + (s.lat >= 0 ? "N" : "S"), "start", K, 24, 800) + tx(390, 190, "longitudine", "start", BLUE, 13, 700) +
+        tx(390, 218, ("00" + Math.abs(s.lon)).slice(-3) + "° " + (s.lon >= 0 ? "E" : "W"), "start", K, 24, 800);
+      g += tx(390, 258, "Dall'equatore a qui: " + Math.abs(s.lat) + "° × 60 = " + Math.abs(s.lat) * 60 + " miglia", "start", DIM, 12) + tx(390, 278, "1° di latitudine = 60 primi = 60 miglia", "start", DIM, 12);
       h.svg(W, H, g, "La Terra con equatore, meridiano di Greenwich e un punto");
       h.readout("Si scrive prima la latitudine, poi la longitudine: <b>" + Math.abs(s.lat) + "° " + (s.lat >= 0 ? "N" : "S") + " · " + ("00" + Math.abs(s.lon)).slice(-3) + "° " + (s.lon >= 0 ? "E" : "W") +
         "</b>. Sulle carte si usano gradi, primi e decimi di primo: 42° 31',4 N.");
@@ -155,18 +155,18 @@
     });
   };
   D.bussola = function (h) {
-    var W = 640, H = 340, cx = 190, cy = 175;
+    var W = 640, H = 370, cx = 190, cy = 200;
     h.select("dir", "Calcolo", [["c", "Correzione: dalla bussola alla carta"], ["v", "Conversione: dalla carta alla bussola"]], "c");
     h.slider("p", "Prora di partenza", 0, 359, 1, 100, function (v) { return d3(v); });
     h.slider("d", "Declinazione", -12, 12, 0.5, 2.5, function (v) { return num(Math.abs(v)) + "° " + (v >= 0 ? "E" : "W"); });
     h.slider("e", "Deviazione", -8, 8, 0.5, -3, function (v) { return num(Math.abs(v)) + "° " + (v >= 0 ? "E" : "W"); });
     h.caption("Tre nord diversi: il nord vero della carta (Nv), il nord magnetico (Nm), spostato della declinazione, e il nord bussola (Nb), spostato ancora della deviazione dovuta ai ferri di bordo. Est è positivo, ovest negativo.");
     h.onDraw(function (s) {
-      var corr = s.dir === "c", pb = corr ? s.p : s.p - s.d - s.e, pm = pb + s.e, pv = pm + s.d, g = rect(0, 0, W, H, "#081828"), R = 128;
+      var corr = s.dir === "c", pb = corr ? s.p : s.p - s.d - s.e, pm = pb + s.e, pv = pm + s.d, g = rect(0, 0, W, H, "#081828"), R = 118;
       g += circ(cx, cy, R, "#0c2238", "#3a5e84", 1.5);
       for (var a = 0; a < 360; a += 10) { var p0 = pol(R, a), p1 = pol(R - (a % 30 ? 6 : 12), a); g += ln(cx + p0[0], cy + p0[1], cx + p1[0], cy + p1[1], "#3a5e84", 1); }
       function ray(deg, col, label, len) { var p = vec(cx, cy, len || R + 14, deg), q = vec(cx, cy, (len || R + 14) + 15, deg); return ln(cx, cy, p[0], p[1], col, 2.2) + tx(q[0], q[1] + 4, label, "middle", col, 13, 750); }
-      g += ray(0, "#fff", "Nv") + ray(s.d, YELLOW, "Nm") + ray(s.d + s.e, RED, "Nb");
+      g += ray(0, "#fff", "Nv", R + 4) + ray(s.d, YELLOW, "Nm", R + 22) + ray(s.d + s.e, RED, "Nb", R + 40);   // three lengths: the labels never pile up
       g += arc(cx, cy, 58, 0, pv, "#fff", 2) + arc(cx, cy, 74, s.d, pv, YELLOW, 2) + arc(cx, cy, 90, s.d + s.e, pv, RED, 2);
       var b = vec(cx, cy, R - 4, pv);
       g += arrow(cx, cy, b[0], b[1], O, 3.5) + boat(cx, cy, pv, 46, O, "#fff");
@@ -200,10 +200,16 @@
       var r = ground(s.pv, s.vp, s.wf, s.lee, s.dc, s.vc), k = 190 / Math.max(8, s.vp + s.vc), g = rect(0, 0, W, H, SEA);
       var a = vec(cx, cy, s.vp * k, s.pv), b = vec(cx, cy, s.vp * k, r.rs), c = vec(b[0], b[1], s.vc * k, s.dc), w0 = vec(cx, cy, 150, s.wf), w1 = vec(cx, cy, 96, s.wf);
       g += arrow(w0[0], w0[1], w1[0], w1[1], BLUE, 3) + tx(w0[0], w0[1] - 8, "vento", "middle", BLUE, 12);
-      g += ln(cx, cy, a[0], a[1], "#fff", 1.6, "6 6") + tx(a[0] + 8, a[1], "Pv " + d3(s.pv), "start", "#fff", 12.5, 700);
-      if (r.lsc) g += arrow(cx, cy, b[0], b[1], YELLOW, 2.4) + tx(b[0] + 8, b[1] + 16, "rotta di superficie " + d3(r.rs), "start", YELLOW, 12);
-      if (s.vc > 0) g += arrow(b[0], b[1], c[0], c[1], GREEN, 2.4) + tx((b[0] + c[0]) / 2 + 8, (b[1] + c[1]) / 2 - 6, "corrente", "start", GREEN, 12);
-      g += arrow(cx, cy, c[0], c[1], O, 3.6) + tx(c[0] + 8, c[1] - 10, "Rv " + d3(r.rv), "start", O, 13.5, 800) + boat(cx, cy, s.pv, 40, "#28405c", "#fff");
+      var labels = [[a[0] + 8, a[1], "Pv " + d3(s.pv), "#fff", 12.5, 700]];
+      g += ln(cx, cy, a[0], a[1], "#fff", 1.6, "6 6");
+      if (r.lsc) { g += arrow(cx, cy, b[0], b[1], YELLOW, 2.4); labels.push([b[0] + 8, b[1] + 16, "rotta di superficie " + d3(r.rs), YELLOW, 12, 600]); }
+      if (s.vc > 0) { g += arrow(b[0], b[1], c[0], c[1], GREEN, 2.4); labels.push([(b[0] + c[0]) / 2 + 8, (b[1] + c[1]) / 2 - 6, "corrente", GREEN, 12, 600]); }
+      g += arrow(cx, cy, c[0], c[1], O, 3.6) + boat(cx, cy, s.pv, 40, "#28405c", "#fff");
+      labels.push([c[0] + 8, c[1] - 10, "Rv " + d3(r.rv), O, 13.5, 800]);
+      labels.forEach(function (l, i) {             // a legend on the right: the arrow tips are often too close for labels
+        var y = 172 + i * 24;
+        g += ln(430, y - 4, 456, y - 4, l[3], 3, i === 0 ? "6 4" : null) + tx(466, y, l[2], "start", l[3], 12.5, 700);
+      });
       g += tx(430, 40, "Velocità effettiva", "start", DIM, 12.5) + tx(430, 68, num(r.ve) + " kn", "start", K, 24, 800) + tx(430, 100, "Rotta vera", "start", DIM, 12.5) + tx(430, 128, d3(r.rv), "start", O, 24, 800);
       h.svg(W, H, g, "Prora, scarroccio, deriva e rotta vera");
       var side = r.lsc > 0 ? "a dritta (segno +)" : r.lsc < 0 ? "a sinistra (segno −)" : "";
@@ -263,9 +269,9 @@
     h.caption("Il rilevamento polare (ρ) è l'angolo tra la prua e un oggetto. Quando un faro passa da 45° a 90° dalla prua, la strada che hai fatto nel frattempo è uguale alla tua distanza dal faro al traverso.");
     h.onDraw(function (s) {
       var off = s.d * k, y = fy + off, bx = fx + s.x * off, p45 = fx - off, rho = Math.atan2(off, fx - bx) / RAD, g = rect(0, 0, W, H, SEA);
-      g += ln(20, y, W - 20, y, "#3a5e84", 1.5, "6 6") + glow(fx, fy, WHITE, 5) + tx(fx + 12, fy + 4, "faro", "start", K, 12.5, 700);
+      g += ln(20, y, W - 20, y, "#3a5e84", 1.5, "6 6") + glow(fx, fy, WHITE, 5) + tx(fx - 12, fy + 4, "faro", "end", K, 12.5, 700);
       g += ln(p45, y, fx, fy, YELLOW, 1.4, "4 5") + ln(fx, y, fx, fy, YELLOW, 1.4, "4 5") + circ(p45, y, 4, YELLOW) + circ(fx, y, 4, YELLOW);
-      g += tx(p45, y + 24, "ρ = 45°", "middle", YELLOW, 12) + tx(fx, y + 24, "ρ = 90° (traverso)", "middle", YELLOW, 12);
+      g += (off < 120 ? tx(p45 - 8, y - 10, "ρ = 45°", "end", YELLOW, 12) : tx(p45, y + 24, "ρ = 45°", "middle", YELLOW, 12)) + tx(fx, y + 24, "ρ = 90° (traverso)", "middle", YELLOW, 12);   // close together: one label above
       g += ln(p45, y + 36, fx, y + 36, O, 3) + tx((p45 + fx) / 2, y + 54, "strada fatta = " + num(s.d) + " M", "middle", O, 12.5, 700) + ln(fx + 8, fy + 8, fx + 8, y - 8, O, 3) + tx(fx + 16, (fy + y) / 2, "distanza = " + num(s.d) + " M", "start", O, 12.5, 700);
       g += ln(bx, y, fx, fy, "#fff", 1.6) + boat(bx, y, 90, 38, O, "#fff");
       h.svg(W, H, g, "Metodo del 45 e 90 gradi");
@@ -296,7 +302,7 @@
       for (i = 0; i < H; i += 40) g += ln(0, i, W, i, "#e6dfc6", 1);
       g += ln(ax, ay, far[0], far[1], "#b3261e", 1.2, "6 5") + arrow(ax, ay, C[0], C[1], "#1f7a3d", 2.6) + arrow(C[0], C[1], B[0], B[1], "#1f5fa8", 2.6) + arrow(ax, ay, B[0], B[1], "#b3261e", 3.4);
       if (s.k === "2") g += circ(C[0], C[1], s.vp * k, "none", "#1f5fa8", 0.8).replace("/>", ' stroke-dasharray="3 5"/>');
-      g += circ(ax, ay, 5, "#111") + tx(ax - 12, ay + 18, "A", "end", "#111", 14, 800) + tx(C[0] + 8, C[1] + 16, "corrente " + d3(s.dc) + " · " + num(s.vc) + " kn", "start", "#1f7a3d", 12, 700) +
+      g += circ(ax, ay, 5, "#111") + tx(ax - 12, ay + 18, "A", "end", "#111", 14, 800) + tx(C[0] > W - 190 ? Math.min(C[0] - 8, W - 8) : Math.max(C[0] + 8, 8), clamp(C[1] > H - 30 ? C[1] - 10 : C[1] + 16, 16, H - 8), "corrente " + d3(s.dc) + " · " + num(s.vc) + " kn", C[0] > W - 190 ? "end" : "start", "#1f7a3d", 12, 700) +
         tx((C[0] + B[0]) / 2 + 10, (C[1] + B[1]) / 2, "Pv " + d3(pv) + " · " + num(s.vp) + " kn", "start", "#1f5fa8", 12, 700) + tx(B[0] + 8, B[1] - 8, "Rv " + d3(rv) + " · Ve " + num(ve) + " kn", "start", "#b3261e", 12.5, 800);
       h.svg(W, H, g, "Triangolo delle correnti");
       h.readout(!ok ? '<span class="bad">La corrente è più forte della barca: con questa velocità non puoi restare sulla rotta.</span>' : s.k === "1"
