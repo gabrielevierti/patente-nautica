@@ -18,9 +18,10 @@ Il sito pronto è nella cartella `docs/`.
 Il sito si genera dai testi con uno script Python.
 
 ```
-pip install markdown
+pip install markdown playwright pypdf
+python3 -m playwright install chromium   # una volta sola, serve per il PDF
 python3 build.py          # rigenera docs/ e dist/patentenautica.html
-python3 build.py --pdf    # rigenera anche il PDF (serve Chrome e Playwright)
+python3 build.py --pdf    # rigenera anche il PDF
 ```
 
 | Cartella | Contenuto |
