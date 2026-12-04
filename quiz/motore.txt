@@ -1,0 +1,221 @@
+Q: In un motore a benzina la miscela viene accesa:
++ dalla scintilla della candela
+- dalla sola compressione
+- dal calore dello scarico
+= Nel ciclo Otto serve la candela. Nel diesel il gasolio si accende da solo, perché l'aria compressa è caldissima.
+
+Q: Le fasi di un motore a quattro tempi, nell'ordine, sono:
++ aspirazione, compressione, espansione, scarico
+- compressione, aspirazione, scarico, espansione
+- aspirazione, espansione, compressione, scarico
+= La fase utile è l'espansione, detta anche scoppio. Le altre tre preparano e ripuliscono il cilindro.
+
+Q: Un motore a quattro tempi completa un ciclo in:
++ due giri dell'albero motore
+- un giro dell'albero motore
+- quattro giri dell'albero motore
+= Quattro corse del pistone sono due giri. Il due tempi fa tutto in un giro solo.
+
+Q: L'albero a camme serve a:
++ comandare l'apertura e la chiusura delle valvole
+- trasmettere il moto all'elica
+- far girare la pompa dell'acqua
+= Gira a metà della velocità dell'albero motore e apre le valvole al momento giusto.
+
+Q: Nel motore diesel il gasolio entra nel cilindro:
++ spruzzato dagli iniettori ad alta pressione
+- già miscelato con l'aria dal carburatore
+- per caduta dal serbatoio
+= La pompa di iniezione manda il gasolio agli iniettori, che lo polverizzano nell'aria compressa.
+
+Q: Il filtro separatore sul circuito del gasolio serve a:
++ trattenere l'acqua e le impurità prima che arrivino al motore
+- aumentare la pressione del gasolio
+- raffreddare il gasolio
+= L'acqua si deposita nella coppetta in basso, che va spurgata. Acqua e sporcizia sono la prima causa di arresto dei diesel.
+
+Q: La girante della pompa dell'acqua di mare:
++ si rovina in pochi secondi se gira a secco
+- non ha bisogno di manutenzione
+- funziona solo a motore fermo
+= È di gomma e si lubrifica con l'acqua che pompa. Per questo si apre la presa a mare prima di avviare.
+
+Q: Lo scambiatore di calore serve a:
++ cedere all'acqua di mare il calore del liquido di raffreddamento
+- scaldare il gasolio
+- produrre acqua calda per i servizi
+= È il cuore del raffreddamento indiretto: i due circuiti si toccano senza mescolarsi.
+
+Q: Il termostato del motore:
++ mantiene il motore alla temperatura corretta, regolando il passaggio del liquido di raffreddamento
+- spegne il motore quando è troppo caldo
+- misura la temperatura dell'acqua di mare
+= Un motore troppo freddo consuma e si usura di più. Il termostato resta chiuso finché il motore non è caldo.
+
+Q: L'invertitore serve a:
++ inserire la marcia avanti, il folle e la marcia indietro
+- invertire il senso di rotazione del motore
+- aumentare i giri dell'elica
+= Il motore gira sempre nello stesso senso. È l'invertitore, di solito con un riduttore, a far girare l'elica in un verso o nell'altro.
+
+Q: In una trasmissione entrofuoribordo:
++ il motore è dentro lo scafo e il piede con l'elica è fuori dallo specchio di poppa, orientabile
+- motore ed elica sono tutti fuori dallo scafo
+- l'elica è collegata al motore da un asse fisso che attraversa la carena
+= Si governa orientando il piede, come con un fuoribordo. La linea d'asse fissa è quella dell'entrobordo.
+
+Q: Il premistoppa è:
++ la tenuta nel punto in cui l'asse dell'elica attraversa lo scafo
+- il tappo del serbatoio dell'olio
+- la valvola della presa a mare
+= Nei modelli tradizionali deve gocciolare appena, a motore in moto. Se perde molto va serrato o rifatto.
+
+Q: Il trim di un fuoribordo regola:
++ l'inclinazione del piede rispetto allo specchio di poppa, e quindi l'assetto della barca
+- la quantità di benzina che arriva al motore
+- la tensione della cinghia
+= Trim negativo, con il piede verso lo scafo, per partire e con mare formato. Trim positivo per alzare la prua in planata con mare calmo.
+
+Q: Fumo bianco dallo scarico di un diesel caldo indica di solito:
++ acqua che entra nei cilindri o gasolio che non brucia bene
+- un filtro dell'aria sporco
+- un motore in condizioni perfette
+= Bianco: acqua o combustione incompleta. Nero: troppo gasolio o poca aria. Azzurro: il motore brucia olio.
+
+Q: Fumo azzurro dallo scarico indica che il motore:
++ sta bruciando olio
+- sta bruciando troppo gasolio
+- è freddo
+= Fasce elastiche o guide delle valvole consumate lasciano passare l'olio nei cilindri.
+
+Q: Qual è la causa più frequente di surriscaldamento di un motore marino?
++ La presa a mare ostruita o la girante danneggiata
+- Il carburante di cattiva qualità
+- La batteria scarica
+= Se l'acqua di mare non circola, il motore non si raffredda. Si controllano presa a mare, filtro e girante.
+
+Q: L'alternatore serve a:
++ ricaricare le batterie quando il motore è in moto
+- avviare il motore
+- trasformare la corrente a 220 volt
+= Ad avviare il motore pensa il motorino di avviamento, che prende corrente dalla batteria.
+
+Q: A motore in moto si accende la spia della carica della batteria. Vuol dire che:
++ l'alternatore non sta ricaricando
+- la batteria è completamente carica
+- il motore è freddo
+= Spesso è la cinghia rotta o lenta. Se la stessa cinghia muove la pompa dell'acqua, il motore va fermato.
+
+Q: Collegando due batterie da 12 volt in parallelo si ottengono:
++ 12 volt e una capacità doppia
+- 24 volt e la stessa capacità
+- 24 volt e una capacità doppia
+= In parallelo si sommano le capacità, in serie si sommano le tensioni.
+
+Q: Prima di avviare un motore entrobordo a benzina bisogna:
++ ventilare il vano motore per qualche minuto
+- chiudere la presa a mare
+- staccare la batteria
+= I vapori di benzina sono più pesanti dell'aria e ristagnano in basso. Una scintilla basta a farli esplodere.
+
+Q: Un motore diesel si spegne:
++ interrompendo l'arrivo del gasolio
+- togliendo la corrente alle candele
+- chiudendo la presa a mare
+= Il diesel non ha candele di accensione: si ferma con il comando di stop, che chiude il gasolio.
+
+Q: A quanti cavalli corrispondono 30 kW?
++ Circa 40,8 CV
+- Circa 22 CV
+- 30 CV
+= Un kW vale 1,36 CV. Trenta kilowatt è la soglia di potenza oltre la quale serve la patente.
+
+Q: Un serbatoio contiene 120 litri utilizzabili, il motore consuma 20 litri all'ora e la barca fa 15 nodi. Qual è l'autonomia, senza contare la riserva?
++ 6 ore, cioè 90 miglia
+- 4 ore, cioè 60 miglia
+- 8 ore, cioè 120 miglia
+= Autonomia in ore = 120 ÷ 20 = 6. In miglia: 6 × 15 = 90.
+
+Q: In navigazione il motore comincia a vibrare forte e perde giri. La causa più probabile è:
++ una cima o un sacchetto nell'elica, o una pala danneggiata
+- la batteria scarica
+- il serbatoio troppo pieno
+= Si mette in folle, si spegne e si controlla l'elica. Insistere può rompere la trasmissione.
+
+Q: Il livello dell'olio del motore si controlla:
++ con l'astina, a motore fermo
+- dal colore del fumo
+- a motore al massimo dei giri
+= A motore fermo l'olio è sceso in coppa e l'astina dà il livello vero.
+
+Q: L'olio sull'astina ha un colore chiaro e lattiginoso. Vuol dire che:
++ nell'olio è entrata dell'acqua
+- l'olio è nuovo
+- il motore è stato usato poco
+= È un'emulsione di olio e acqua. Il motore non va usato finché non si trova da dove entra.
+
+Q: Sul fuoribordo, il getto d'acqua che esce dalla calandra indica che:
++ il circuito di raffreddamento sta funzionando
+- il motore perde acqua
+- il serbatoio è troppo pieno
+= È la spia del raffreddamento. Se non esce, il motore va fermato subito.
+
+Q: La miscela al 2% per un motore a due tempi si prepara con:
++ un litro di olio ogni 50 litri di benzina
+- due litri di olio ogni 10 litri di benzina
+- un litro di olio ogni 20 litri di benzina
+= Due per cento vuol dire due parti di olio su cento di benzina: un litro ogni cinquanta.
+
+Q: Con un serbatoio portatile, il motore parte e dopo poco si ferma. La prima cosa da controllare è:
++ che lo sfiato sul tappo del serbatoio sia aperto
+- la pressione dell'olio
+- la tensione della cinghia
+= Se l'aria non entra nel serbatoio si crea una depressione e la benzina non arriva più.
+
+Q: Lo stacco di sicurezza dei fuoribordo, il cordino che si aggancia al polso, serve a:
++ spegnere il motore se chi conduce cade o si allontana dai comandi
+- impedire il furto del motore
+- regolare il minimo
+= Senza, una barca con il timone libero gira in cerchio intorno a chi è caduto in acqua.
+
+Q: Giri la chiave e il motorino di avviamento non gira. Che cosa controlli per primo?
++ Lo staccabatteria, la carica della batteria e che la leva sia in folle
+- Il livello del carburante
+- La girante
+= Se il motorino non gira il problema è elettrico. Molti motori non partono con la marcia inserita.
+
+Q: Il motorino di avviamento gira bene ma il motore non parte. La causa più probabile è:
++ il carburante non arriva
+- la batteria è scarica
+- l'elica è bloccata
+= Rubinetto chiuso, serbatoio vuoto, filtro intasato, aria nel circuito del gasolio.
+
+Q: Dopo l'uso in mare, un fuoribordo raffreddato direttamente ad acqua di mare va:
++ fatto girare con acqua dolce per sciacquare il circuito
+- lasciato asciugare al sole senza altro
+- riempito di olio
+= Il sale che resta nei condotti li incrosta e li corrode.
+
+Q: Rispetto al gasolio, la benzina è:
++ molto più infiammabile, e i suoi vapori sono esplosivi
+- meno infiammabile
+- ugualmente infiammabile
+= Per questo sugli entrobordo a benzina sono obbligatori la ventilazione del vano motore e molta attenzione al rifornimento.
+
+Q: Il turbocompressore:
++ usa i gas di scarico per comprimere l'aria che entra nei cilindri
+- raffredda l'olio
+- aumenta la pressione del gasolio
+= Più aria nel cilindro permette di bruciare più gasolio e di avere più potenza a parità di cilindrata.
+
+Q: A parità di barca, il consumo per miglio percorso è di solito minore:
++ a un regime di crociera intermedio
+- al massimo dei giri
+- al minimo
+= Al massimo il consumo cresce molto più della velocità. La velocità di crociera economica è di norma intorno ai due terzi o tre quarti dei giri massimi.
+
+Q: La cilindrata di un motore è:
++ il volume totale spazzato dai pistoni nei cilindri
+- la potenza massima che può erogare
+- la capacità del serbatoio
+= Si misura in centimetri cubi. Insieme alla potenza, è uno dei dati che decidono se serve la patente.

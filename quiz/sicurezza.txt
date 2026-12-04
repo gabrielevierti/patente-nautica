@@ -1,0 +1,233 @@
+Q: Navighi a 10 miglia dalla costa. Quale mezzo collettivo di salvataggio devi avere?
++ Una zattera costiera per tutte le persone a bordo
+- Nessuno: bastano i giubbotti
+- Una zattera d'altura
+= Tra 6 e 12 miglia basta la zattera costiera. Oltre le 12 miglia serve quella d'altura.
+
+Q: Per la navigazione entro 6 miglia dalla costa i giubbotti di salvataggio devono avere una spinta di almeno:
++ 100 newton
+- 50 newton
+- 150 newton
+= Fino a 6 miglia 100 N. Oltre, 150 N con la luce ad accensione automatica.
+
+Q: Il salvagente anulare con cima è obbligatorio:
++ in ogni navigazione oltre i 300 metri dalla costa
+- solo oltre le 6 miglia
+- solo di notte
+= Uno per unità, a portata di mano di chi è al timone, in tutte le fasce dal miglio in su.
+
+Q: Navighi entro 300 metri dalla costa, di giorno e con tempo buono. Quali dotazioni di sicurezza sono obbligatorie?
++ Nessuna
+- Un giubbotto per persona e un salvagente
+- Due fuochi a mano
+= Entro 300 metri l'allegato non prevede dotazioni. Resta la responsabilità del comandante di navigare in sicurezza.
+
+Q: A che cosa serve la boetta luminosa collegata al salvagente anulare?
++ A rendere visibile di notte il punto in cui è il salvagente, e quindi la persona
+- A illuminare la coperta
+- A segnalare l'ancoraggio
+= Si accende da sola quando finisce in acqua. È obbligatoria dalla navigazione entro 6 miglia in su.
+
+Q: Navigando entro 3 miglia dalla costa, quanti fuochi a mano a luce rossa devi avere?
++ Due
+- Nessuno
+- Quattro
+= Due fuochi a mano e una boetta fumogena. I razzi a paracadute servono dalle 6 miglia.
+
+Q: Per la navigazione entro 6 miglia, quanti razzi a paracadute a luce rossa sono obbligatori?
++ Due
+- Nessuno
+- Sei
+= Due razzi, due fuochi a mano e due boette fumogene.
+
+Q: La boetta fumogena arancione si usa:
++ di giorno, per farsi localizzare
+- di notte, per farsi localizzare
+- per segnalare un uomo in mare nella nebbia
+= Di notte il fumo non si vede. Di giorno si vede da lontano e dall'alto, e mostra anche la direzione del vento a un elicottero.
+
+Q: Come si impugna un fuoco a mano acceso?
++ Con il braccio teso fuori bordo, sottovento
+- Sopra la testa, al centro del pozzetto
+- Rivolto verso il basso, dentro la barca
+= Brucia a temperatura altissima e gocciola scorie incandescenti: va tenuto lontano dal corpo, dalla barca e dalla zattera.
+
+Q: L'EPIRB è:
++ un trasmettitore che, attivato, invia via satellite la posizione dell'unità in pericolo
+- una radio per parlare con il porto
+- un fanale di emergenza
+= È obbligatorio per la navigazione senza limiti. Si attiva a mano o da solo quando finisce in acqua.
+
+Q: Da quale distanza dalla costa è obbligatorio avere a bordo un VHF?
++ Oltre le 6 miglia
+- Oltre un miglio
+- Solo oltre le 50 miglia
+= Dalla fascia delle 12 miglia in su servono VHF, bussola e orologio.
+
+Q: Un fuoco di classe B è un incendio di:
++ liquidi infiammabili, come benzina e gasolio
+- materiali solidi, come legno e tessuti
+- gas
+= Classe A solidi, classe B liquidi, classe C gas.
+
+Q: Quale estintore è adatto a quasi tutti gli incendi che possono scoppiare su una barca?
++ L'estintore a polvere
+- Un secchio d'acqua
+- Nessuno: bisogna abbandonare la barca
+= La polvere va bene per solidi, liquidi e gas, e anche su impianti elettrici. L'acqua mai su liquidi infiammabili e su parti in tensione.
+
+Q: Il getto dell'estintore va diretto:
++ alla base delle fiamme
+- sulla punta delle fiamme
+- sul fumo
+= Il fuoco si spegne dove nasce. Ci si mette sopravvento e si avanza a ventaglio.
+
+Q: Scoppia un incendio nel vano motore. Che cosa fai subito?
++ Fermo il motore, chiudo il carburante e tolgo corrente
+- Apro tutto il cofano per vedere meglio
+- Accelero per tornare in porto
+= Aprire il cofano dà ossigeno al fuoco. Si scarica l'estintore dall'apposito foro o da uno spiraglio.
+
+Q: Il gas della cucina di bordo è pericoloso perché:
++ è più pesante dell'aria e ristagna in sentina
+- è più leggero dell'aria e si accumula sotto il soffitto
+- spegne le fiamme
+= Una perdita riempie la parte bassa della barca. Dopo l'uso si chiude il rubinetto alla bombola.
+
+Q: Come si tampona una falla?
++ Dall'interno, con tappi, cunei, stracci o cuscini, e intanto si aziona la pompa
+- Solo dall'esterno, tuffandosi
+- Non si può: si abbandona la barca
+= Qualsiasi cosa riduca l'ingresso dell'acqua dà tempo. Poi si dirige verso il porto o il bassofondo più vicino.
+
+Q: A che cosa servono i tappi conici di legno tenuti vicino alle prese a mare?
++ A chiudere il foro se un tubo si sfila o una valvola si rompe
+- A proteggere le valvole dal sale
+- A fissare i tubi
+= Si piantano nel foro con un colpo. Costano pochi euro e possono salvare la barca.
+
+Q: Dopo una collisione con un'altra barca, che cosa fai per prima cosa?
++ Controllo che nessuno sia ferito e che non ci siano falle, su entrambe le unità
+- Mi allontano per non intralciare
+- Discuto di chi è la colpa
+= Prima le persone, poi le barche. Poi ci si scambiano i dati e si fa la denuncia.
+
+Q: Per disincagliare una barca si può:
++ alleggerirla, sbandarla e tirarsi su un'ancora portata verso l'acqua profonda
+- dare tutto motore avanti
+- aspettare la notte
+= Tirarsi su un'ancora si dice tonneggiare. Prima si controlla sempre che lo scafo non abbia falle.
+
+Q: Durante un rimorchio la velocità deve essere:
++ moderata e costante, senza strappi
+- la massima possibile, per fare presto
+- variabile, per tenere tesa la cima
+= Gli strappi rompono cime e bitte. La cima di rimorchio deve essere lunga ed elastica.
+
+Q: Hai recuperato una persona rimasta a lungo in acqua fredda. Che cosa fai?
++ Le tolgo i vestiti bagnati, la copro e la riscaldo gradualmente
+- Le do da bere un superalcolico
+- La friziono energicamente
+= L'alcol e i massaggi portano il sangue freddo dalla periferia al cuore. Bevande calde zuccherate solo se è cosciente.
+
+Q: Sei caduto in acqua fredda con il giubbotto e nessuno può recuperarti subito. Conviene:
++ restare raccolto e fermo, per conservare il calore
+- nuotare continuamente per scaldarti
+- togliere i vestiti
+= Muoversi fa perdere calore più in fretta. I vestiti, anche bagnati, isolano.
+
+Q: Prima di lanciare in mare la zattera di salvataggio bisogna:
++ assicurare alla barca la cima che ne comanda il gonfiaggio
+- gonfiarla a bordo
+- toglierla dal contenitore
+= La zattera si lancia chiusa. Tirando a fondo la cima si apre la bombola e si gonfia in acqua.
+
+Q: Una volta saliti tutti sulla zattera, che cosa si fa?
++ Si taglia la cima, ci si allontana dalla barca e si fila l'ancora galleggiante
+- Si resta legati alla barca finché affonda
+- Si beve subito tutta l'acqua disponibile
+= L'ancora galleggiante frena la deriva e tiene la zattera vicino al punto comunicato ai soccorsi.
+
+Q: In zattera, in attesa dei soccorsi, l'acqua di mare:
++ non va mai bevuta
+- si può bere a piccoli sorsi
+- si può bere se filtrata con un panno
+= Il sale disidrata e peggiora la sete. Si raziona l'acqua dolce e si raccoglie la pioggia.
+
+Q: La chiamata di soccorso a voce comincia con:
++ la parola MAYDAY ripetuta tre volte
+- la parola PAN PAN ripetuta tre volte
+- il nome della stazione costiera
+= MAYDAY è per il pericolo grave e immediato. Seguono il nome della barca, la posizione, che cosa è successo e quante persone ci sono a bordo.
+
+Q: La parola SÉCURITÉ ripetuta tre volte annuncia:
++ un messaggio di sicurezza, come un avviso di burrasca o un pericolo per la navigazione
+- una richiesta di soccorso immediato
+- la fine delle comunicazioni
+= MAYDAY soccorso, PAN PAN urgenza, SÉCURITÉ sicurezza.
+
+Q: Il canale 70 del VHF è riservato:
++ alla chiamata selettiva digitale
+- alle comunicazioni tra barche
+- al bollettino meteo
+= Sul 70 non si parla: lo usa l'apparato per inviare e ricevere gli allarmi digitali.
+
+Q: Come si invia un allarme di soccorso con un VHF dotato di chiamata selettiva digitale?
++ Tenendo premuto per alcuni secondi il tasto rosso DISTRESS
+- Chiamando la Capitaneria al telefono
+- Accendendo e spegnendo l'apparato tre volte
+= L'apparato trasmette da solo l'identità della barca e la posizione. Poi si passa a voce sul canale 16.
+
+Q: Il numero MMSI è:
++ il codice di nove cifre che identifica la stazione radio di una barca
+- il numero di matricola del motore
+- il numero di telefono della Guardia Costiera
+= Viene assegnato con la licenza dell'apparato e va programmato nel VHF.
+
+Q: Nelle comunicazioni radio, per compitare un nome si usa:
++ l'alfabeto fonetico internazionale: Alfa, Bravo, Charlie
+- i nomi delle città italiane
+- la sola lettera pronunciata lentamente
+= È uguale in tutto il mondo e si capisce anche con una ricezione disturbata.
+
+Q: Di notte una persona cade in mare. Oltre a lanciare il salvagente, che cosa aiuta a ritrovarla?
++ Premere subito il tasto MOB del GPS e tenere una persona di vedetta
+- Spegnere tutte le luci di bordo
+- Proseguire fino a trovare un'altra barca
+= Il tasto MOB memorizza il punto. Di notte una persona in acqua si perde di vista in pochi secondi.
+
+Q: Si avvicina un temporale. Quale di queste precauzioni è sbagliata?
++ Restare aggrappati alle sartie o all'albero
+- Far indossare i giubbotti
+- Ridurre la velocità e chiudere i boccaporti
+= Le parti metalliche alte sono la strada del fulmine. Si sta bassi e lontani da albero e sartie.
+
+Q: Quanti giubbotti di salvataggio devono esserci a bordo?
++ Uno per ogni persona imbarcata, della taglia adatta
+- Uno ogni due persone
+- Tanti quanti i posti letto
+= Contano le persone effettivamente a bordo. Per i bambini servono giubbotti della loro taglia.
+
+Q: L'ancora galleggiante serve a:
++ tenere la prua al mare e frenare la deriva
+- ancorare su fondali profondi
+- segnalare la posizione dell'ancora
+= È un cono di tela che lavora nell'acqua. Si usa con il cattivo tempo e sulle zattere.
+
+Q: Hai una persona ustionata a bordo. Il primo soccorso è:
++ raffreddare la parte con acqua fresca a lungo
+- coprirla con olio o burro
+- bucare le vesciche
+= L'acqua ferma il danno e calma il dolore. Poi si copre con una garza pulita e si chiede assistenza medica.
+
+Q: Per una ferita che sanguina molto, il primo gesto è:
++ comprimere con forza la ferita con un panno pulito
+- lavarla a lungo con acqua di mare
+- lasciarla scoperta all'aria
+= La compressione diretta ferma quasi tutte le emorragie. Poi si chiede assistenza via radio.
+
+Q: Hai chiesto soccorso e i mezzi stanno arrivando. Come ti fai trovare?
++ Con un fuoco a mano o una boetta fumogena quando sono in vista, e restando in ascolto sul canale 16
+- Sparando subito tutti i razzi
+- Spegnendo la radio per risparmiare la batteria
+= I razzi servono a farsi notare da lontano. Quando i soccorsi sono vicini servono i segnali a mano e la radio.

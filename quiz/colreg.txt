@@ -1,0 +1,305 @@
+Q: Il Regolamento internazionale per prevenire gli abbordi in mare si applica:
++ a tutte le navi in alto mare e nelle acque collegate navigabili dalle navi marittime
+- solo alle navi più lunghe di 20 metri
+- solo alle navi commerciali
+= Vale per ogni unità, dal gommone alla petroliera, salvo regole locali particolari.
+
+Q: Una barca a vela con le vele issate e il motore in moto è considerata:
++ una nave a motore
+- una nave a vela
+- una nave con manovrabilità limitata
+= Conta come procede: se il motore spinge, è una nave a motore e ne segue le regole.
+
+Q: Una nave ferma in mezzo al mare, non ancorata, con il motore spento è:
++ in navigazione
+- all'ancora
+- incagliata
+= In navigazione vuol dire non all'ancora, non ormeggiata e non incagliata.
+
+Q: Un peschereccio che pesca alla traina con lenze trainate è considerato "nave intenta alla pesca"?
++ No, perché la traina non limita la sua manovrabilità
+- Sì, sempre
+- Sì, ma solo di notte
+= È nave intenta alla pesca solo chi usa attrezzi che le impediscono di manovrare, come reti a strascico o palangari.
+
+Q: Una nave che raggiunge un'altra è quella che arriva da una direzione:
++ più di 22,5° a poppavia del traverso dell'altra
+- esattamente di poppa
+- qualsiasi, purché sia più veloce
+= In quella posizione, di notte, vedrebbe solo il fanale di coronamento dell'altra.
+
+Q: Due navi a motore procedono a rotte opposte, prua contro prua. Che cosa fanno?
++ Accostano entrambe a dritta e si passano sinistra contro sinistra
+- Accostano entrambe a sinistra
+- Manovra solo la più piccola
+= Di notte ognuna vede i due fanali laterali dell'altra, o i due fanali di testa d'albero allineati.
+
+Q: Di notte vedi solo il fanale verde di una nave a motore che si avvicina in rotta incrociata. Chi manovra?
++ L'altra nave, perché ti vede sulla sua sinistra; tu mantieni rotta e velocità
+- Tu, perché vedi il verde
+- Nessuno dei due
+= Se tu vedi il suo verde, lei vede il tuo rosso: è lei ad avere l'altra sulla dritta.
+
+Q: Di notte vedi il fanale rosso di una nave a motore in rotta incrociata con rilevamento costante. Che cosa fai?
++ Accosto a dritta e le passo di poppa
+- Mantengo rotta e velocità
+- Accosto a sinistra e le passo di prua
+= Vedi il suo fianco sinistro: è alla tua dritta e tocca a te lasciarle libera la rotta.
+
+Q: La nave che ha il diritto di mantenere rotta e velocità può manovrare:
++ appena si accorge che l'altra non sta manovrando come dovrebbe
+- mai, in nessun caso
+- solo dopo una collisione
+= Quando la collisione non può più essere evitata dalla sola manovra dell'altra, deve manovrare.
+
+Q: Una barca a vela incontra un peschereccio intento a pescare con le reti. Chi deve manovrare?
++ La barca a vela
+- Il peschereccio
+- Chi dei due è più veloce
+= La vela cede a chi pesca, a chi non governa e a chi ha manovrabilità limitata.
+
+Q: Una barca a motore incontra una barca a vela in rotta di collisione, in mare aperto. Chi manovra?
++ La barca a motore
+- La barca a vela
+- La più piccola
+= Il motore cede alla vela, tranne quando è la vela a raggiungerlo.
+
+Q: Due barche a vela hanno le mure a dritta. Quale manovra?
++ Quella sopravvento
+- Quella sottovento
+- Quella più grande
+= Con le stesse mure, chi è sopravvento si tiene lontano da chi è sottovento.
+
+Q: In un canale stretto una barca a vela di 9 metri incontra una nave che può navigare solo dentro il canale. La barca a vela:
++ non deve intralciare il passaggio della nave
+- ha la precedenza perché va a vela
+- deve fermarsi in mezzo al canale
+= Nei canali stretti le unità sotto i 20 metri e le vele non devono ostacolare le navi vincolate al canale.
+
+Q: Uno schema di separazione del traffico si attraversa:
++ con la prua il più possibile perpendicolare alla direzione del traffico
+- seguendo il traffico per un tratto
+- in diagonale, per fare prima
+= Attraversare ad angolo retto riduce il tempo passato nella corsia.
+
+Q: Con visibilità ridotta, una nave a motore sente un segnale da nebbia apparentemente a proravia del traverso. Che cosa fa?
++ Riduce la velocità al minimo per governare, e se necessario si ferma
+- Accosta subito a sinistra
+- Aumenta la velocità per allontanarsi
+= Finché non sa dov'è l'altra nave, procede con estrema cautela.
+
+Q: Il fanale di testa d'albero è un fanale:
++ bianco, visibile su un arco di 225° verso prua
+- bianco, visibile su 360°
+- giallo, visibile verso poppa
+= Va da prua fino a 22,5° a poppavia del traverso su ciascun lato.
+
+Q: Il fanale di coronamento è:
++ bianco, visibile su un arco di 135° verso poppa
+- rosso, verso poppa
+- bianco, verso prua
+= Copre esattamente il settore che il fanale di testa d'albero non copre.
+
+Q: Il fanale laterale di dritta è:
++ verde, visibile su 112,5° da prua verso dritta
+- rosso, visibile su 112,5° da prua verso dritta
+- verde, visibile su 360°
+= Verde a dritta, rosso a sinistra.
+
+Q: Di notte vedi una luce bianca alta, sotto di essa le luci rossa e verde insieme. Che cosa hai davanti?
++ Una nave a motore che ti viene incontro di prua
+- Una barca a vela che si allontana
+- Una nave all'ancora
+= Due laterali insieme indicano che la vedi di prua. Il bianco alto è la testa d'albero: è a motore.
+
+Q: Di notte vedi una sola luce bianca, fissa, che non cambia aspetto. Può essere:
++ una nave all'ancora, o una nave che vedi di poppa
+- una nave a motore che ti viene incontro
+- una barca a vela vista di fianco
+= Un bianco solo è il coronamento di chi si allontana, o il fanale di fonda.
+
+Q: Due luci a 360° in verticale, rossa sopra e verde sotto, in testa d'albero, indicano:
++ una nave a vela
+- un peschereccio a strascico
+- una nave pilota
+= Sono facoltative per le vele, in aggiunta ai laterali e al coronamento.
+
+Q: Un peschereccio a strascico in pesca mostra di notte:
++ due luci a 360° in verticale, verde sopra e bianca sotto
+- due luci a 360° in verticale, rossa sopra e bianca sotto
+- tre luci rosse
+= Per ricordarlo: verde su bianco è lo strascico, rosso su bianco le altre reti.
+
+Q: Tre luci rosse in verticale a 360° indicano:
++ una nave condizionata dalla sua immersione
+- una nave che non governa
+- una nave incagliata
+= Di giorno mostra un cilindro. È una nave che può navigare solo dove il fondale è sufficiente.
+
+Q: Il segnale diurno di una nave con manovrabilità limitata è:
++ pallone, bicono, pallone, in verticale
+- due palloni in verticale
+- tre palloni in verticale
+= Di notte, rosso, bianco, rosso. Due palloni sono la nave che non governa, tre l'incagliata.
+
+Q: Il segnale diurno di una nave incagliata è:
++ tre palloni neri in verticale
+- un cono con la punta in basso
+- un cilindro
+= Di notte accende i fanali di fonda più due rossi in verticale.
+
+Q: Una nave pilota in servizio mostra di notte:
++ una luce bianca sopra una rossa, visibili su 360°
+- una luce rossa sopra una bianca
+- due luci bianche
+= Bianco su rosso: il pilota. Rosso su bianco: un peschereccio non a strascico.
+
+Q: Una nave a motore di meno di 7 metri, che non supera i 7 nodi, di notte può mostrare:
++ solo una luce bianca visibile su 360°
+- solo i fanali laterali
+- nessuna luce
+= Se possibile mostra anche i laterali, ma il minimo richiesto è il bianco tutto orizzonte.
+
+Q: Una barca a vela sotto i 7 metri, che non può avere fanali fissi, deve:
++ tenere pronta una torcia a luce bianca da mostrare in tempo per evitare una collisione
+- navigare solo di giorno
+- accendere una luce rossa
+= È il minimo per le piccole vele e le barche a remi.
+
+Q: Due suoni brevi del fischio significano:
++ sto accostando a sinistra
+- sto accostando a dritta
+- sto andando a marcia indietro
+= Uno breve a dritta, due a sinistra, tre indietro.
+
+Q: Tre suoni brevi del fischio significano:
++ le mie macchine vanno indietro
+- sto accostando a sinistra
+- sono all'ancora
+= Non vuol dire per forza che la nave stia già andando indietro: le macchine sono a marcia indietro.
+
+Q: Un suono prolungato dura:
++ da 4 a 6 secondi
+- circa 1 secondo
+- 10 secondi
+= Il breve dura circa un secondo.
+
+Q: Nella nebbia senti un suono prolungato ogni due minuti. Si tratta di:
++ una nave a motore in navigazione con abbrivo
+- una nave a motore ferma
+- una nave all'ancora
+= Due prolungati ogni due minuti: nave a motore in navigazione ma ferma, senza abbrivo.
+
+Q: Nella nebbia senti una campana suonata rapidamente per circa 5 secondi ogni minuto. È:
++ una nave all'ancora
+- una barca a vela in navigazione
+- una nave che non governa
+= Tre colpi distinti prima e dopo la campana indicano invece una nave incagliata.
+
+Q: Una barca a vela in navigazione nella nebbia emette:
++ un suono prolungato seguito da due brevi, ogni due minuti
+- un suono prolungato ogni due minuti
+- tre suoni brevi ogni minuto
+= È il segnale comune a vela, pesca, non governa, manovrabilità limitata e rimorchio.
+
+Q: Una nave che vuole superarti sulla tua sinistra in un canale stretto emette:
++ due suoni prolungati e due brevi
+- due suoni prolungati e uno breve
+- cinque suoni brevi
+= Due prolungati e uno breve: a dritta. Due prolungati e due brevi: a sinistra.
+
+Q: In regione IALA A, entrando in porto dal mare, una boa conica verde si lascia:
++ a dritta
+- a sinistra
+- indifferentemente
+= Verde a dritta, rosso a sinistra di chi entra.
+
+Q: In regione IALA A, la luce di un segnale laterale di sinistra è:
++ rossa
+- verde
+- bianca
+= Colore della luce e colore del segnale coincidono.
+
+Q: Un segnale cardinale est porta come miraglio:
++ due coni neri uniti per le basi
+- due coni neri uniti per le punte
+- due coni neri con le punte in alto
+= Uniti per le basi, a forma di rombo: est. Uniti per le punte, a clessidra: ovest.
+
+Q: Un segnale cardinale sud ha i colori:
++ giallo sopra, nero sotto
+- nero sopra, giallo sotto
+- nero, giallo, nero
+= Le punte dei coni in basso indicano dove sta il nero: in basso.
+
+Q: La luce di un cardinale est fa:
++ 3 scintillii seguiti da un'eclisse
+- 6 scintillii e un lampo lungo
+- 9 scintillii
+= Come le ore sul quadrante: 3 est, 6 sud, 9 ovest. Il nord scintilla senza interruzioni.
+
+Q: Un segnale cardinale ovest indica che il pericolo:
++ è a est del segnale, e si passa a ovest
+- è a ovest del segnale
+- è proprio sotto il segnale
+= Il nome del cardinale dice da che parte sta l'acqua sicura.
+
+Q: Il segnale di pericolo isolato è:
++ nero con una o più fasce rosse orizzontali, con due sfere nere sovrapposte
+- a strisce verticali rosse e bianche
+- giallo con una X
+= Si mette sopra un pericolo piccolo con acqua navigabile tutto intorno. La luce è bianca, a due lampi.
+
+Q: Il segnale speciale è di colore:
++ giallo, con un miraglio a forma di X
+- verde, con un cono
+- blu e giallo
+= Indica zone particolari: allevamenti, cavi, aree di esercitazione, campi boe.
+
+Q: Il segnale di nuovo pericolo, non ancora riportato sulle carte, è:
++ a strisce verticali blu e gialle
+- rosso con fascia verde
+- nero e giallo
+= La luce alterna blu e giallo. Si posa per esempio su un relitto recente.
+
+Q: Una boa rossa con una larga fascia verde orizzontale, in regione A, indica:
++ un biforcamento in cui il canale principale è a dritta
+- un biforcamento in cui il canale principale è a sinistra
+- un pericolo isolato
+= È un laterale di sinistra modificato: si lascia a sinistra per seguire il canale principale.
+
+Q: Sulla carta, accanto a un faro, leggi «Lam.(3) 15s». Vuol dire:
++ gruppi di tre lampi che si ripetono ogni 15 secondi
+- tre lampi lunghi 15 secondi
+- un lampo ogni 3 secondi per 15 volte
+= Il numero tra parentesi è quanti lampi ci sono nel gruppo, i secondi sono il periodo.
+
+Q: Una luce isofase è una luce in cui:
++ la durata della luce è uguale a quella dell'eclisse
+- la luce è sempre accesa
+- la luce cambia colore
+= Luce e buio della stessa durata. Più luce che buio è intermittente, più buio che luce è lampeggiante.
+
+Q: Il periodo di una luce è:
++ il tempo dopo il quale la sequenza di lampi ed eclissi si ripete
+- la durata di un singolo lampo
+- il tempo in cui il faro resta acceso ogni notte
+= Si misura con l'orologio dall'inizio di un gruppo all'inizio del successivo.
+
+Q: La portata nominale di un faro è:
++ la portata luminosa con una visibilità meteorologica di 10 miglia
+- la distanza dell'orizzonte vista dal faro
+- la distanza a cui si vede di giorno
+= È il valore in miglia scritto sulla carta e nell'Elenco dei fari.
+
+Q: Più è alto un faro:
++ maggiore è la sua portata geografica
+- minore è la sua portata geografica
+- più è debole la sua luce
+= La luce resta sopra l'orizzonte più a lungo. Anche l'altezza dell'occhio di chi guarda aumenta la portata.
+
+Q: Navigando di notte vedi un faro con un settore rosso. Se vedi la luce rossa:
++ probabilmente sei in un settore di pericolo e devi controllare sulla carta
+- sei sulla rotta giusta
+- il faro è guasto
+= I settori rossi coprono spesso scogli e secche: si esce dal settore verso il bianco.

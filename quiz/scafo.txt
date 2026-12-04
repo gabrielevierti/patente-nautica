@@ -1,0 +1,209 @@
+Q: L'opera morta è:
++ la parte dello scafo che sta sopra la linea di galleggiamento
+- la parte dello scafo immersa
+- l'insieme delle sovrastrutture in coperta
+= Opera morta sopra l'acqua, opera viva sotto. La linea di galleggiamento le separa.
+
+Q: La linea di galleggiamento è:
++ la linea lungo la quale la superficie dell'acqua incontra lo scafo
+- la linea che unisce la prua alla poppa lungo la coperta
+- il limite massimo di carico stampato sulla targhetta
+= Divide l'opera viva dall'opera morta e cambia con il carico.
+
+Q: Il bordo libero è:
++ la distanza verticale tra la linea di galleggiamento e il bordo della coperta
+- la distanza tra la chiglia e il fondo del mare
+- la larghezza del passavanti
+= Più bordo libero vuol dire più riserva di galleggiamento. Caricando la barca diminuisce.
+
+Q: Il mascone è:
++ ciascuna delle due parti curve dello scafo vicino alla prua
+- ciascuna delle due parti curve dello scafo vicino alla poppa
+- la parte centrale della murata
+= I masconi sono a prua, i giardinetti a poppa.
+
+Q: La murata è:
++ ciascuno dei due fianchi dello scafo
+- il fondo dello scafo
+- la parete che divide due locali interni
+= Murata di dritta e murata di sinistra. La parete interna si chiama paratia.
+
+Q: La chiglia è:
++ l'elemento longitudinale che corre sul fondo dello scafo da prua a poppa
+- l'elemento trasversale che sostiene la coperta
+- il bordo superiore della murata
+= È la spina dorsale dello scafo. Gli elementi trasversali che sostengono la coperta sono i bagli.
+
+Q: Le ordinate, o costole, sono:
++ gli elementi trasversali dell'ossatura dello scafo
+- le tavole che formano il fasciame
+- i rinforzi longitudinali del ponte
+= Partono dalla chiglia e danno la forma allo scafo, come le costole di un torace.
+
+Q: La sentina è:
++ la parte interna più bassa dello scafo, dove si raccoglie l'acqua
+- il locale dove si trova il timone
+- il serbatoio dell'acqua dolce
+= Va tenuta asciutta e controllata: acqua o carburante in sentina sono sempre un segnale.
+
+Q: Gli ombrinali sono:
++ le aperture che scaricano fuori bordo l'acqua dalla coperta o dal pozzetto
+- le prese d'aria del vano motore
+- i fori di passaggio dell'asse dell'elica
+= Devono restare liberi: un pozzetto che non si svuota è un pericolo con mare formato.
+
+Q: Lo specchio di poppa è:
++ la superficie che chiude lo scafo a poppa
+- il vetro della timoneria
+- la parte immersa del timone
+= Sui fuoribordo è la parete a cui si fissa il motore.
+
+Q: Il baglio massimo indica:
++ la larghezza massima dello scafo
+- la lunghezza massima dello scafo
+- l'altezza dell'albero
+= Insieme alla lunghezza fuori tutto e al pescaggio è una delle misure principali di una barca.
+
+Q: La lunghezza fuori tutto è:
++ la distanza tra le estremità di prua e di poppa dello scafo
+- la lunghezza misurata al galleggiamento
+- la lunghezza della chiglia
+= La lunghezza al galleggiamento è più corta e dipende dal carico.
+
+Q: Una carena dislocante:
++ naviga sempre immersa, spostando l'acqua, e ha una velocità massima legata alla sua lunghezza
+- si solleva sull'acqua appena supera pochi nodi
+- può navigare solo a vela
+= È la carena delle barche a vela e dei pescherecci: comoda e sicura sull'onda, ma lenta.
+
+Q: Una carena planante:
++ oltre una certa velocità si solleva e scivola sull'acqua
+- resta sempre completamente immersa
+- non risente del peso imbarcato
+= Per entrare in planata serve potenza. Un carico eccessivo o mal distribuito glielo impedisce.
+
+Q: Il rollio è l'oscillazione della barca:
++ intorno al suo asse longitudinale, da un fianco all'altro
+- intorno al suo asse trasversale, da prua a poppa
+- intorno all'asse verticale
+= Rollio da un lato all'altro, beccheggio da prua a poppa.
+
+Q: Il beccheggio è l'oscillazione della barca:
++ intorno al suo asse trasversale, con la prua che si alza e si abbassa
+- da un fianco all'altro
+- in senso verticale, senza inclinarsi
+= Si accentua navigando contro il mare.
+
+Q: La stabilità di peso si ottiene:
++ tenendo il baricentro il più basso possibile, per esempio con una zavorra in chiglia
+- allargando lo scafo
+- alzando il bordo libero
+= È tipica delle barche a vela con bulbo. La stabilità di forma dipende invece dalla larghezza della carena.
+
+Q: Il baricentro di una barca è:
++ il punto in cui si può considerare applicato tutto il suo peso
+- il centro del volume immerso
+- il punto più basso della chiglia
+= Più è basso, più la barca è stabile.
+
+Q: Il centro di carena è:
++ il punto in cui si può considerare applicata la spinta di galleggiamento
+- il punto di applicazione del peso
+- il centro della coperta
+= È il centro del volume immerso. Si sposta quando la barca sbanda, e così nasce la coppia che la raddrizza.
+
+Q: Spostando un carico pesante dalla sentina alla coperta, la stabilità:
++ diminuisce, perché il baricentro si alza
+- aumenta
+- non cambia
+= I pesi vanno in basso e al centro.
+
+Q: L'acqua libera di muoversi in sentina:
++ riduce la stabilità, perché si sposta dal lato verso cui la barca sbanda
+- aumenta la stabilità, perché abbassa il baricentro
+- non ha effetti
+= È l'effetto degli specchi liquidi liberi: vale anche per i serbatoi mezzi vuoti.
+
+Q: Secondo il principio di Archimede, un corpo immerso in un liquido riceve una spinta verso l'alto pari:
++ al peso del liquido spostato
+- al proprio peso
+- al proprio volume
+= Una barca galleggia quando questa spinta uguaglia il suo peso.
+
+Q: Passando dal mare a un lago di acqua dolce, a parità di carico il pescaggio:
++ aumenta leggermente
+- diminuisce leggermente
+- resta identico
+= L'acqua dolce è meno densa: per avere la stessa spinta lo scafo deve spostarne di più.
+
+Q: Il timone ha effetto solo se:
++ sulla pala scorre un flusso d'acqua, dato dall'abbrivo o dall'elica
+- il motore è al massimo dei giri
+- la barca è ferma
+= Senza acqua che scorre sulla pala non nasce nessuna forza. Per questo a barca ferma non si governa.
+
+Q: Con il timone a ruota, per accostare a dritta si gira la ruota:
++ a dritta
+- a sinistra
+- prima a sinistra e poi a dritta
+= La ruota si gira dalla parte in cui si vuole andare. È la barra che va portata dal lato opposto.
+
+Q: Un'elica destrorsa, vista da poppa in marcia avanti, gira:
++ in senso orario
+- in senso antiorario
+- nei due sensi, secondo il regime
+= L'elica sinistrorsa gira al contrario. Il senso di rotazione decide da che parte l'elica sposta la poppa.
+
+Q: La cavitazione dell'elica è:
++ la formazione di bolle di vapore sulle pale, con perdita di spinta
+- l'usura normale delle pale
+- la rotazione a vuoto con il motore in folle
+= Succede quando l'elica gira troppo veloce rispetto all'acqua che riceve. Alla lunga rovina le pale.
+
+Q: Con un'elica destrorsa, partendo da fermi in marcia avanti, la poppa tende a spostarsi:
++ a dritta
+- a sinistra
+- da nessuna parte
+= È l'effetto evolutivo dell'elica: a marcia avanti porta la poppa a dritta, a marcia indietro a sinistra.
+
+Q: Su una barca con due motori, mettendo un motore a marcia avanti e l'altro a marcia indietro:
++ la barca ruota quasi sul posto
+- la barca resta ferma
+- la barca avanza più veloce
+= È il modo normale di evoluire in poco spazio con un bimotore.
+
+Q: Il pagliolo è:
++ il piano di calpestio interno, sopra la sentina
+- la copertura del vano motore
+- il rivestimento esterno della carena
+= Si solleva per ispezionare la sentina.
+
+Q: Un gavone è:
++ un ripostiglio ricavato nello scafo, di solito a prua o a poppa
+- un tipo di nodo
+- l'apertura per la catena dell'ancora
+= Nel gavone di prua si tengono spesso ancora e catena.
+
+Q: Le prese a mare sono:
++ aperture nell'opera viva, con una valvola, per aspirare o scaricare acqua
+- prese elettriche stagne in coperta
+- le aperture della coperta per l'aerazione
+= Ogni presa a mare ha un rubinetto che deve funzionare: una valvola bloccata o un tubo che si sfila possono affondare la barca.
+
+Q: La pittura antivegetativa si applica:
++ sull'opera viva, per impedire la crescita di alghe e incrostazioni
+- sulla coperta, per non scivolare
+- all'interno dei serbatoi
+= Una carena sporca fa perdere velocità e aumenta i consumi.
+
+Q: Dritta e sinistra di una barca si definiscono:
++ guardando da poppa verso prua
+- guardando da prua verso poppa
+- secondo la posizione di chi parla
+= Sono lati fissi della barca: la dritta resta la dritta anche se ti giri.
+
+Q: L'osmosi è un difetto tipico degli scafi:
++ in vetroresina, con bolle che si formano sotto il gelcoat
+- in alluminio
+- in acciaio
+= L'acqua penetra lentamente nel laminato. Si previene con trattamenti protettivi e tenendo la barca in secco per alcuni periodi.

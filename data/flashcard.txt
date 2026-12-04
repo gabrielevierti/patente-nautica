@@ -1,0 +1,287 @@
+# tema | fronte | retro
+scafo | Opera viva | La parte immersa dello scafo, detta anche carena.
+scafo | Opera morta | La parte dello scafo sopra la linea di galleggiamento.
+scafo | Linea di galleggiamento | Dove la superficie dell'acqua incontra lo scafo: separa opera viva e opera morta.
+scafo | Bordo libero | Distanza verticale tra la linea di galleggiamento e la coperta.
+scafo | Pescaggio | Distanza tra la linea di galleggiamento e il punto più basso dello scafo.
+scafo | Dislocamento | Il peso della barca, uguale al peso dell'acqua che sposta.
+scafo | Baglio massimo | La larghezza massima dello scafo.
+scafo | Lunghezza fuori tutto | La distanza tra le estremità di prua e di poppa.
+scafo | Mascone | Ciascuna delle due parti curve dello scafo vicino alla prua.
+scafo | Giardinetto | Ciascuna delle due parti curve dello scafo vicino alla poppa.
+scafo | Murata | Ciascuno dei due fianchi dello scafo.
+scafo | Specchio di poppa | La superficie piatta che chiude lo scafo a poppa.
+scafo | Chiglia | L'elemento longitudinale sul fondo dello scafo, da prua a poppa.
+scafo | Ordinate | Gli elementi trasversali dell'ossatura dello scafo, come costole.
+scafo | Paratia | Una parete interna che divide lo scafo in locali.
+scafo | Sentina | La parte interna più bassa dello scafo, dove si raccoglie l'acqua.
+scafo | Ombrinali | Le aperture che scaricano fuori bordo l'acqua della coperta e del pozzetto.
+scafo | Pagliolo | Il piano di calpestio interno, sopra la sentina.
+scafo | Gavone | Un ripostiglio ricavato nello scafo, di solito a prua o a poppa.
+scafo | Carena dislocante | Naviga sempre immersa spostando acqua: sicura ma lenta.
+scafo | Carena planante | Oltre una certa velocità si solleva e scivola sull'acqua.
+scafo | Rollio | Oscillazione da un fianco all'altro, intorno all'asse longitudinale.
+scafo | Beccheggio | Oscillazione con la prua che sale e scende, intorno all'asse trasversale.
+scafo | Baricentro | Il punto in cui si considera applicato tutto il peso della barca. Più è basso, più è stabile.
+scafo | Centro di carena | Il punto in cui si considera applicata la spinta di galleggiamento.
+scafo | Effetto evolutivo dell'elica | La spinta laterale dell'elica: con elica destrorsa a marcia indietro la poppa va a sinistra.
+scafo | Elica destrorsa | Vista da poppa, in marcia avanti gira in senso orario.
+scafo | Passo dell'elica | Quanto avanzerebbe l'elica in un giro, come una vite nel legno.
+scafo | Cavitazione | Bolle di vapore sulle pale dell'elica che fanno perdere spinta.
+scafo | Dove si mettono i pesi a bordo? | In basso e al centro, per tenere basso il baricentro.
+scafo | Barra del timone: per accostare a dritta? | Si porta la barra a sinistra. La ruota invece si gira a dritta.
+motore | Ciclo a quattro tempi | Aspirazione, compressione, espansione, scarico: un ciclo ogni due giri.
+motore | Motore a due tempi | Fa un ciclo ogni giro; di solito si lubrifica con olio nella miscela.
+motore | Motore diesel | Il gasolio si accende da solo nell'aria fortemente compressa, senza candele.
+motore | Iniettore | Spruzza il gasolio polverizzato nel cilindro.
+motore | Filtro separatore | Trattiene acqua e impurità del gasolio: la coppetta si spurga.
+motore | Girante | La ruota di gomma della pompa dell'acqua di mare: si rovina in pochi secondi a secco.
+motore | Raffreddamento diretto | L'acqua di mare passa direttamente nel motore.
+motore | Raffreddamento indiretto | Un liquido in circuito chiuso raffredda il motore e cede calore al mare nello scambiatore.
+motore | Scambiatore di calore | Fa passare il calore dal liquido del motore all'acqua di mare senza mescolarli.
+motore | Anodi di zinco | Si consumano al posto delle parti metalliche immerse, proteggendole dalla corrosione.
+motore | Invertitore | Inserisce marcia avanti, folle e marcia indietro.
+motore | Entrofuoribordo | Motore dentro lo scafo, piede con l'elica fuori dallo specchio di poppa, orientabile.
+motore | Premistoppa | La tenuta dove l'asse dell'elica attraversa lo scafo.
+motore | Trim | L'inclinazione del piede del fuoribordo, che regola l'assetto della barca.
+motore | Alternatore | Ricarica le batterie quando il motore è in moto.
+motore | Stacco di sicurezza | Il cordino che spegne il fuoribordo se chi conduce cade.
+motore | Fumo nero | Troppo gasolio o poca aria: filtro dell'aria sporco, iniettori, motore sovraccarico.
+motore | Fumo bianco | Acqua nei cilindri o combustione incompleta.
+motore | Fumo azzurro | Il motore brucia olio.
+motore | Non esce acqua dallo scarico: che fai? | Fermi subito il motore e controlli presa a mare, filtro e girante.
+motore | Spia della pressione dell'olio accesa: che fai? | Fermi subito il motore e controlli il livello dell'olio.
+motore | Olio lattiginoso sull'astina | C'è acqua nell'olio: il motore non va usato.
+motore | Riserva di carburante | Si imbarca il 30% in più del consumo previsto.
+motore | Consumo in un'ora | Consumo orario per ore di navigazione: 20 l/h per 1,5 h fa 30 litri, 39 con la riserva.
+motore | 1 kW in cavalli | 1,36 CV. 30 kW sono circa 40,8 CV.
+motore | Prima di avviare un entrobordo a benzina | Si ventila il vano motore per alcuni minuti.
+motore | Spurgo del circuito del gasolio | Si fa uscire l'aria dal circuito dopo essere rimasti a secco, prima di riavviare un diesel.
+sicurezza | Da che cosa dipendono le dotazioni? | Dalla distanza dalla costa della navigazione che stai facendo.
+sicurezza | Dotazioni entro 300 metri | Nessuna, di giorno e con tempo buono.
+sicurezza | Giubbotto entro 6 miglia | 100 newton, uno per persona.
+sicurezza | Giubbotto oltre 6 miglia | 150 newton, con luce ad accensione automatica.
+sicurezza | Zattera costiera | Obbligatoria tra 6 e 12 miglia, per tutte le persone a bordo.
+sicurezza | Zattera d'altura | Obbligatoria oltre le 12 miglia.
+sicurezza | Razzo a paracadute | Sale a circa 300 metri con una luce rossa: si usa per farsi notare da lontano.
+sicurezza | Fuoco a mano | Luce rossa tenuta fuori bordo, sottovento, quando i soccorsi sono in vista.
+sicurezza | Boetta fumogena | Fumo arancione, di giorno, per farsi trovare.
+sicurezza | EPIRB | Trasmettitore satellitare di soccorso: obbligatorio senza limiti.
+sicurezza | Triangolo del fuoco | Combustibile, comburente (ossigeno) e calore: togline uno e il fuoco si spegne.
+sicurezza | Classi di fuoco | A solidi, B liquidi infiammabili, C gas.
+sicurezza | Estintore a polvere | Va bene su solidi, liquidi, gas e impianti elettrici.
+sicurezza | Dove si dirige l'estintore? | Alla base delle fiamme, stando sopravvento.
+sicurezza | Incendio a poppa: come orienti la barca? | Con la poppa sottovento, così le fiamme vanno fuori bordo.
+sicurezza | Falla | Si tampona dall'interno con tappi, cunei, cuscini, e si pompa.
+sicurezza | Uomo a mare: le prime tre cose | Gridare il lato, lanciare il salvagente, non perdere di vista la persona.
+sicurezza | Uomo a mare: da che parte accosti? | Dalla parte del caduto, per allontanare l'elica.
+sicurezza | Curva di Williamson | Accostata di 60° e poi tutta dall'altra parte: riporta la barca sulla rotta inversa.
+sicurezza | Ipotermia | Si tolgono i vestiti bagnati e si riscalda la persona gradualmente. Niente alcol.
+sicurezza | Quando si abbandona la barca? | Solo quando sta affondando o bruciando senza rimedio: si sale sulla zattera, non si nuota.
+sicurezza | MAYDAY | Chiamata di soccorso: pericolo grave e immediato per persone o unità.
+sicurezza | PAN PAN | Chiamata di urgenza: serve aiuto ma non c'è pericolo immediato.
+sicurezza | SÉCURITÉ | Messaggio di sicurezza: avvisi di burrasca, pericoli per la navigazione.
+sicurezza | Canale 16 | Soccorso, urgenza e chiamata a voce. Da tenere sempre in ascolto.
+sicurezza | Canale 70 | Chiamata selettiva digitale: non si parla.
+sicurezza | Numero blu | 1530, la Guardia Costiera. Oppure 112.
+sicurezza | MMSI | Il codice di nove cifre che identifica la radio di bordo.
+sicurezza | Contenuto di un MAYDAY | Nome dell'unità, posizione, che cosa succede, aiuto richiesto, persone a bordo.
+sicurezza | Mare formato: come si prende? | Al mascone, a 30–45° dalla prua, a velocità ridotta.
+sicurezza | Ridosso | Un tratto di mare riparato dal vento e dalle onde da una costa.
+sicurezza | Ancora galleggiante | Cono di tela che frena la deriva e tiene la prua al mare.
+manovre | Abbrivo | Il moto che la barca conserva per inerzia dopo che il motore smette di spingere.
+manovre | Calumo | La lunghezza di catena o cima filata in acqua per l'ancoraggio.
+manovre | Quanto calumo? | Con la catena da 3 a 5 volte il fondale, di più con la cima o con vento.
+manovre | Brandeggio | Il movimento della barca all'ancora che gira intorno all'ancora con il vento.
+manovre | Arare | L'ancora che si trascina sul fondo senza tenere.
+manovre | Grippia | Cima legata al diamante dell'ancora, con un galleggiante, per recuperarla se si incastra.
+manovre | Ancore afforcate | Due ancore a prua aperte a V verso il vento.
+manovre | Corpo morto | Peso sul fondo a cui è collegato un ormeggio fisso.
+manovre | Spring | Cime di ormeggio in diagonale che impediscono alla barca di scorrere avanti e indietro.
+manovre | Traversino | Cima di ormeggio quasi perpendicolare alla banchina.
+manovre | Cima a doppino | Gira intorno alla bitta di terra e torna a bordo: si molla restando a bordo.
+manovre | Dare volta | Fissare una cima a una bitta o a una galloccia.
+manovre | Tonneggiare | Spostare la barca tirandosi su una cima o sull'ancora.
+manovre | Addugliare | Raccogliere una cima in spire ordinate.
+manovre | Mezzo marinaio | Asta con gancio per prendere cime e gavitelli.
+manovre | Gassa d'amante | Nodo che forma un anello fisso che non si stringe.
+manovre | Parlato | Nodo per legare una cima a un palo, a una draglia, a un parabordo.
+manovre | Nodo Savoia | Nodo d'arresto, a forma di otto, che impedisce a una cima di sfilarsi dal bozzello.
+manovre | Nodo bandiera | Unisce due cime di diametro diverso.
+manovre | Nodo di bozza | Prende il carico di una cima in tensione per poterla liberare.
+manovre | Come ci si avvicina a una boa o a un ormeggio? | Controvento o controcorrente, piano: fanno da freno.
+manovre | Velocità in porto | La minima per governare, di solito non oltre 3 nodi.
+manovre | Velocità di sicurezza | Quella che permette di evitare un abbordo e fermarsi in tempo.
+manovre | Pallone nero a prua | Di giorno: nave all'ancora.
+colreg | Colreg | Il regolamento internazionale per prevenire gli abbordi in mare, del 1972.
+colreg | Rischio di collisione | C'è quando il rilevamento di una nave che si avvicina non cambia.
+colreg | Due navi a motore in rotta incrociata | Manovra chi vede l'altra sulla propria dritta, passandole di poppa.
+colreg | Due navi a motore prua contro prua | Accostano entrambe a dritta.
+colreg | Sorpasso | Chi raggiunge si tiene lontano, anche se è una vela.
+colreg | Due vele con mure diverse | Manovra chi ha le mure a sinistra.
+colreg | Due vele con le stesse mure | Manovra chi è sopravvento.
+colreg | Gerarchia | Motore cede a vela, vela a pesca, pesca a non governa e manovrabilità limitata.
+colreg | Canale stretto | Si tiene la dritta. Sotto i 20 metri non si intralciano le navi vincolate al canale.
+colreg | Fanale di testa d'albero | Bianco, 225° verso prua.
+colreg | Fanali laterali | Verde a dritta, rosso a sinistra, 112,5° ciascuno.
+colreg | Fanale di coronamento | Bianco, 135° verso poppa.
+colreg | Fanale tricolore | Rosso, verde e bianco in testa d'albero: per vele sotto i 20 metri.
+colreg | Verde su bianco | Peschereccio a strascico.
+colreg | Rosso su bianco | Peschereccio non a strascico.
+colreg | Bianco su rosso | Nave pilota.
+colreg | Due rossi in verticale | Nave che non governa.
+colreg | Rosso, bianco, rosso | Nave con manovrabilità limitata.
+colreg | Tre rossi in verticale | Nave condizionata dall'immersione.
+colreg | Cono con la punta in basso | Barca a vela che procede anche a motore.
+colreg | Due coni uniti per i vertici | Nave intenta alla pesca.
+colreg | Tre palloni | Nave incagliata.
+colreg | Un suono breve | Accosto a dritta.
+colreg | Due suoni brevi | Accosto a sinistra.
+colreg | Tre suoni brevi | Macchine indietro.
+colreg | Cinque o più suoni brevi | Dubbio sulle intenzioni dell'altra nave.
+colreg | Nebbia: un prolungato ogni 2 minuti | Nave a motore con abbrivo.
+colreg | Nebbia: due prolungati ogni 2 minuti | Nave a motore ferma.
+colreg | Nebbia: un prolungato e due brevi | Vela, pesca, non governa, manovrabilità limitata, rimorchio.
+colreg | Nebbia: campana per 5 secondi ogni minuto | Nave all'ancora.
+colreg | Regione IALA A | Entrando in porto: rosso a sinistra, verde a dritta.
+colreg | Cardinale nord | Coni con le punte in alto, nero sopra giallo. Si passa a nord.
+colreg | Cardinale sud | Coni con le punte in basso, giallo sopra nero. 6 scintillii e un lampo lungo.
+colreg | Cardinale est | Coni uniti per le basi, nero-giallo-nero. 3 scintillii.
+colreg | Cardinale ovest | Coni uniti per le punte, giallo-nero-giallo. 9 scintillii.
+colreg | Pericolo isolato | Nero con fasce rosse, due sfere nere. Luce bianca a 2 lampi.
+colreg | Acque sicure | Strisce verticali rosse e bianche, sfera rossa.
+colreg | Segnale speciale | Giallo, miraglio a X, luce gialla.
+colreg | Nuovo pericolo | Strisce verticali blu e gialle, luce blu e gialla.
+colreg | Luce lampeggiante | Più buio che luce.
+colreg | Luce intermittente | Più luce che buio.
+colreg | Luce isofase | Luce e buio di uguale durata.
+colreg | Periodo di una luce | Il tempo dopo cui la sequenza si ripete.
+colreg | Portata nominale | La portata luminosa con visibilità di 10 miglia: è quella scritta sulla carta.
+colreg | Portata geografica | Fin dove la luce è sopra l'orizzonte: dipende dall'altezza del faro e dell'osservatore.
+meteo | Pressione media | 1013 hPa al livello del mare.
+meteo | Isobare | Linee che uniscono punti con la stessa pressione. Fitte vuol dire vento forte.
+meteo | Anticiclone | Alta pressione: tempo stabile, vento debole, giro orario.
+meteo | Depressione | Bassa pressione: nubi, pioggia, vento, giro antiorario.
+meteo | Legge di Buys Ballot | Con le spalle al vento la bassa è a sinistra, un po' avanti.
+meteo | Barometro che scende in fretta | Vento forte in arrivo, presto.
+meteo | Anemometro | Misura la velocità del vento.
+meteo | Igrometro | Misura l'umidità dell'aria.
+meteo | Tramontana | Da nord.
+meteo | Grecale | Da nord-est.
+meteo | Levante | Da est.
+meteo | Scirocco | Da sud-est: caldo e umido.
+meteo | Ostro | Da sud.
+meteo | Libeccio | Da sud-ovest.
+meteo | Ponente | Da ovest.
+meteo | Maestrale | Da nord-ovest: forte e secco.
+meteo | Vento regnante | Il più frequente in una zona.
+meteo | Vento dominante | Il più forte in una zona.
+meteo | Scala Beaufort | Misura la forza del vento, da 0 a 12.
+meteo | Scala Douglas | Misura lo stato del mare, da 0 a 9.
+meteo | Forza 7 | Vento forte, 28–33 nodi: da qui l'avviso di burrasca.
+meteo | Brezza di mare | Di giorno, dal mare verso terra.
+meteo | Brezza di terra | Di notte, dalla terra verso il mare.
+meteo | Fetch | Il tratto di mare libero su cui soffia il vento.
+meteo | Mare lungo | Onde lunghe e regolari da un vento lontano o finito.
+meteo | Mare vivo | Onde corte e ripide del vento che soffia ora.
+meteo | Maree sizigiali | Maree ampie, con luna nuova e luna piena.
+meteo | Punto di rugiada | Temperatura a cui il vapore condensa.
+meteo | Cumulonembo | Nube del temporale, con la cima a incudine.
+meteo | Nembostrato | Strato scuro con pioggia continua.
+meteo | Fronte caldo | Cirri, cielo che si chiude, pioggia lunga e debole.
+meteo | Fronte freddo | Temporali, raffiche, salto di vento; poi aria limpida e pressione in salita.
+meteo | Nebbia da avvezione | Aria calda e umida su mare freddo: può durare giorni.
+meteo | Nebbia da irraggiamento | Notti serene e calme: si scioglie al mattino.
+meteo | Meteomar | Bollettino ufficiale dei mari italiani, sul canale 68 del VHF.
+navigazione | Latitudine | Distanza angolare dall'equatore, da 0° a 90° N o S.
+navigazione | Longitudine | Distanza angolare da Greenwich, da 0° a 180° E o W.
+navigazione | Miglio nautico | 1852 metri, un primo di latitudine.
+navigazione | Nodo | Un miglio all'ora.
+navigazione | Proiezione di Mercatore | Conserva gli angoli: la rotta a prora costante è una retta.
+navigazione | Lossodromia | Linea che taglia i meridiani con lo stesso angolo.
+navigazione | Ortodromia | Arco di cerchio massimo: la via più breve.
+navigazione | Dove si misurano le distanze sulla carta? | Sulla scala delle latitudini, all'altezza del tratto.
+navigazione | Isobate | Linee che uniscono punti con lo stesso fondale.
+navigazione | Declinazione magnetica | Angolo tra nord vero e nord magnetico: si legge sulla carta.
+navigazione | Deviazione | Angolo tra nord magnetico e nord bussola: cambia con la prora.
+navigazione | Variazione magnetica | Declinazione più deviazione.
+navigazione | Dalla bussola al vero | Pv = Pb + δ + d. Si somma.
+navigazione | Dal vero alla bussola | Pb = Pv − d − δ. Si sottrae.
+navigazione | Prora | Direzione in cui punta la prua.
+navigazione | Rotta | Direzione in cui la barca si muove sul fondo.
+navigazione | Scarroccio | Spostamento laterale dovuto al vento.
+navigazione | Deriva | Spostamento dovuto alla corrente.
+navigazione | Velocità propria | Velocità rispetto all'acqua: la dà il solcometro.
+navigazione | Velocità effettiva | Velocità rispetto al fondo: la dà il GPS.
+navigazione | Rilevamento polare | Angolo tra la prua e un oggetto, a dritta o a sinistra.
+navigazione | Rilevamento vero | Pv più il polare se a dritta, meno se a sinistra.
+navigazione | Spazio, tempo, velocità | S = V × T. T = S ÷ V. V = S ÷ T.
+navigazione | Punto stimato | Posizione calcolata da rotta, velocità e tempo, partendo da un punto noto.
+navigazione | Punto nave | Incrocio di almeno due luoghi di posizione presi insieme.
+navigazione | Luogo di posizione | Linea su cui si trova la barca: retta, cerchio, batimetrica.
+navigazione | Allineamento | Due oggetti visti uno dietro l'altro: retta senza errori di bussola.
+navigazione | Metodo 45° e 90° | La distanza al traverso è uguale alla strada fatta tra i due rilevamenti.
+navigazione | Portolano | Descrive coste, porti, ancoraggi e pericoli.
+navigazione | Elenco dei fari | Descrive tutte le luci e i segnali da nebbia.
+navigazione | Carta 1111 | Simboli e abbreviazioni delle carte nautiche.
+navigazione | Avvisi ai naviganti | Correzioni a carte e pubblicazioni, pericoli temporanei.
+navigazione | AIS | Sistema con cui le navi trasmettono identità, posizione e rotta.
+navigazione | Waypoint | Un punto di coordinate note memorizzato nel GPS.
+normativa | Natante | Unità da diporto fino a 10 metri, e tutte le unità a remi.
+normativa | Imbarcazione | Unità da diporto da 10 a 24 metri.
+normativa | Nave da diporto | Unità da diporto oltre 24 metri.
+normativa | Moto d'acqua | Sotto i 4 metri, a idrogetto: patente sempre obbligatoria, entro 1 miglio.
+normativa | Licenza di navigazione | Documento dell'imbarcazione: dati, navigazione consentita, persone trasportabili.
+normativa | Certificato di sicurezza | Attesta che l'imbarcazione è in regola: si rinnova ogni 5 anni.
+normativa | Categoria di progettazione | A oltre forza 8, B fino a 8, C fino a 6, D fino a 4.
+normativa | Quando serve la patente? | Oltre 6 miglia, oltre 30 kW o le soglie di cilindrata, moto d'acqua, sci nautico.
+normativa | Durata della patente | 10 anni, 5 dopo i sessant'anni.
+normativa | Locazione | Prendi la barca e la conduci tu: sei il comandante.
+normativa | Noleggio | La barca ti viene data con l'equipaggio: il comandante non sei tu.
+normativa | Limite di alcol | 0,5 g/l. Zero sotto i 21 anni e nell'uso commerciale.
+normativa | Denuncia di evento straordinario | Entro 3 giorni dall'arrivo, 24 ore se ci sono persone o ambiente coinvolti.
+normativa | Natante senza marcatura CE | Entro 6 miglia dalla costa.
+normativa | Natante con marcatura CE | Entro 12 miglia, nei limiti della categoria.
+normativa | Zona dei bagnanti | Di solito 200 metri dalle spiagge e 100 dalle coste a picco.
+normativa | Corridoi di lancio | Passaggi segnalati per raggiungere la riva, a velocità minima.
+normativa | Sci nautico | Patente, seconda persona esperta nel nuoto, cavo di almeno 12 metri, solo di giorno.
+normativa | Segnale del subacqueo | Bandiera rossa con striscia diagonale bianca: si passa ad almeno 100 metri.
+normativa | Pesca sportiva | Massimo 5 chili al giorno a testa, mai vendere il pescato.
+normativa | Pesca subacquea | Solo in apnea, solo di giorno, a 500 metri dalle spiagge frequentate.
+normativa | Area marina protetta, zona A | Riserva integrale: vietati accesso, ancoraggio, pesca.
+normativa | Posidonia | Pianta marina protetta: non si ancora sulle sue praterie.
+normativa | Ordinanza | Regola locale della Capitaneria: velocità, zone, divieti.
+vela | Strallo | Sostiene l'albero verso prua.
+vela | Paterazzo | Sostiene l'albero verso poppa.
+vela | Sartie | Sostengono l'albero sui lati.
+vela | Drizza | Issa una vela.
+vela | Scotta | Regola l'angolo della vela rispetto al vento.
+vela | Vang | Tiene basso il boma.
+vela | Amantiglio | Sostiene il boma con la randa ammainata.
+vela | Borosa | Porta a boma la bugna dei terzaroli.
+vela | Penna | Angolo alto della vela.
+vela | Mura | Angolo basso di prua della vela. E il lato da cui arriva il vento.
+vela | Bugna | Angolo basso di poppa, dove si attacca la scotta.
+vela | Inferitura | Lato della vela lungo l'albero o lo strallo.
+vela | Balumina | Lato libero di poppa della vela.
+vela | Cazzare | Tirare una cima.
+vela | Lascare | Allentare una cima.
+vela | Orzare | Portare la prua verso il vento.
+vela | Poggiare | Allontanare la prua dal vento.
+vela | Bolina | Andatura stretta, a circa 45° dal vento.
+vela | Traverso | Vento a 90° dalla prua.
+vela | Lasco | Vento a circa 120° dalla prua.
+vela | Gran lasco | Vento a circa 150° dalla prua.
+vela | Angolo morto | Circa 45° per lato intorno al vento: la barca non ci naviga.
+vela | Fileggiare | La vela che sbatte perché non prende vento.
+vela | Mure a dritta | Vento da dritta, boma a sinistra.
+vela | Vento apparente | Il vento sentito a bordo: reale più quello del moto.
+vela | Barca orziera | Lasciata libera va con la prua al vento.
+vela | Barca poggera | Lasciata libera si allontana dal vento: pericolosa.
+vela | Virata | Cambio di mure passando con la prua nel vento.
+vela | Abbattuta | Cambio di mure passando con la poppa nel vento: attenzione al boma.
+vela | Cappa | Fiocco a collo, randa lascata, timone all'orza: barca quasi ferma.
+vela | Terzaroli | Riduzione della randa abbassandola e legandola sul boma.
+vela | Tormentina | Piccolo fiocco robusto per il vento forte.
+vela | Straorzata | Orzata incontrollata per raffica o sbandamento: si lasca la randa.
+vela | Sloop | Un albero, randa e fiocco.

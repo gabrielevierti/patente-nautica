@@ -1,0 +1,305 @@
+Q: I paralleli sono:
++ cerchi paralleli all'equatore
+- semicerchi che uniscono i poli
+- linee che uniscono i punti con lo stesso fondale
+= Diminuiscono di lunghezza andando verso i poli. I semicerchi tra i poli sono i meridiani.
+
+Q: Il meridiano di riferimento per la longitudine passa per:
++ Greenwich
+- Roma
+- l'equatore
+= È il meridiano zero, o fondamentale.
+
+Q: La longitudine si conta:
++ da 0° a 180° verso est o verso ovest
+- da 0° a 90° verso nord o verso sud
+- da 0° a 360° verso est
+= La latitudine va da 0° a 90°, la longitudine da 0° a 180°.
+
+Q: Un grado di latitudine corrisponde a:
++ 60 miglia nautiche
+- 1 miglio nautico
+- 100 chilometri esatti
+= Un grado ha 60 primi e ogni primo di latitudine è un miglio.
+
+Q: Un nodo è:
++ una velocità di un miglio nautico all'ora
+- una distanza di un miglio
+- una velocità di un chilometro all'ora
+= 10 nodi sono 10 miglia all'ora, cioè circa 18,5 chilometri all'ora.
+
+Q: Un primo di longitudine, alle latitudini italiane, è lungo:
++ meno di un miglio
+- esattamente un miglio
+- più di un miglio
+= I meridiani si avvicinano verso i poli. Alle nostre latitudini un primo di longitudine vale circa 0,75 miglia.
+
+Q: Due punti hanno latitudine 43° 10' N e 42° 40' N. La differenza di latitudine è:
++ 30 primi
+- 1° 50'
+- 50 primi
+= 43° 10' − 42° 40' = 30'. Sullo stesso meridiano sarebbero 30 miglia.
+
+Q: Una velocità di 20 nodi corrisponde a circa:
++ 37 chilometri all'ora
+- 20 chilometri all'ora
+- 32 chilometri all'ora
+= 20 × 1,852 = 37 km/h.
+
+Q: Nella carta di Mercatore i meridiani sono:
++ rette parallele tra loro
+- linee curve che convergono ai poli
+- cerchi concentrici
+= Sono perpendicolari ai paralleli. Per compensare, la distanza tra i paralleli cresce verso i poli.
+
+Q: La lossodromia è:
++ la linea che taglia tutti i meridiani con lo stesso angolo
+- la rotta più breve tra due punti
+- la linea che unisce i punti con la stessa declinazione
+= Sulla carta di Mercatore è una retta. La più breve è l'ortodromia.
+
+Q: Su una carta in scala 1:100.000, un centimetro corrisponde a:
++ un chilometro
+- un miglio
+- cento metri
+= 100.000 centimetri sono mille metri.
+
+Q: Una carta a grande scala mostra:
++ una zona piccola con molti dettagli
+- una zona grande con pochi dettagli
+- solo l'altimetria della costa
+= I piani nautici sono a grande scala, le carte generali a piccola scala.
+
+Q: Le isobate sono linee che uniscono i punti:
++ con lo stesso fondale
+- con la stessa pressione
+- con la stessa declinazione magnetica
+= Aiutano a capire dove il fondale cala e a fare il punto con l'ecoscandaglio.
+
+Q: Sulla carta nautica, accanto a un fondale, la lettera S indica:
++ un fondo di sabbia
+- un fondo di scogli
+- un fondo sporco
+= S sabbia, M fango, R roccia. Utile per scegliere dove ancorare.
+
+Q: La declinazione magnetica si legge:
++ sulla rosa della carta nautica, con il valore di un certo anno e la variazione annua
+- sulla tabella delle deviazioni di bordo
+- sulla bussola
+= Va aggiornata all'anno in cui si naviga.
+
+Q: La tabella delle deviazioni è propria:
++ di ciascuna barca e della sua bussola
+- di ciascuna zona di mare
+- di ciascun anno
+= Si ricava con i giri di bussola e va rifatta se cambiano le masse metalliche vicino alla bussola.
+
+Q: Declinazione e deviazione sono considerate positive quando sono:
++ verso est
+- verso ovest
+- maggiori di 10°
+= Est positivo, ovest negativo.
+
+Q: La variazione magnetica è:
++ la somma algebrica di declinazione e deviazione
+- la variazione annua della declinazione
+- la differenza tra prora e rotta
+= Unisce in un solo valore le due correzioni della bussola.
+
+Q: Con la prora bussola 040°, deviazione −3° e declinazione +2°, la prora vera è:
++ 039°
+- 041°
+- 045°
+= Pv = 040° − 3° + 2° = 039°.
+
+Q: Vuoi seguire una prora vera di 180°. La declinazione è 2° W e la deviazione 1° E. Che prora bussola tieni?
++ 181°
+- 179°
+- 183°
+= Pb = Pv − d − δ = 180° − (−2°) − (+1°) = 181°.
+
+Q: Rilevi un faro con la bussola per 100°. Con prora bussola 270° la deviazione è −4°, la declinazione +3°. Il rilevamento vero è:
++ 099°
+- 101°
+- 107°
+= Si usa la deviazione della prora: 100° − 4° + 3° = 099°.
+
+Q: La linea di fede della bussola indica:
++ la direzione della prua
+- il nord magnetico
+- il nord vero
+= La prora si legge sulla rosa in corrispondenza della linea di fede.
+
+Q: La sospensione cardanica serve a:
++ tenere la bussola orizzontale anche quando la barca rolla e beccheggia
+- correggere la deviazione
+- illuminare la rosa di notte
+= Una rosa inclinata si blocca o dà letture sbagliate.
+
+Q: Un oggetto metallico appoggiato vicino alla bussola:
++ può causare una deviazione di diversi gradi
+- non ha alcun effetto
+- migliora la precisione
+= Telefoni, attrezzi, casse acustiche e radio vanno tenuti lontani.
+
+Q: La rotta vera è l'angolo tra il nord vero e:
++ la direzione in cui la barca si muove effettivamente sul fondo
+- l'asse longitudinale della barca
+- la direzione del vento
+= L'asse della barca dà la prora. La rotta tiene conto di vento e corrente.
+
+Q: Navighi con prora vera 300° e vento che proviene da dritta. Lo scarroccio di 5° porta la rotta di superficie a:
++ 295°
+- 305°
+- 300°
+= Il vento da dritta spinge la barca a sinistra: scarroccio negativo, 300° − 5°.
+
+Q: La velocità propria è la velocità:
++ della barca rispetto all'acqua
+- della barca rispetto al fondo
+- della corrente
+= La misura il solcometro. Quella rispetto al fondo è la velocità effettiva.
+
+Q: Con una corrente a favore di 2 nodi e una velocità propria di 6 nodi, sulla stessa direzione, la velocità effettiva è:
++ 8 nodi
+- 4 nodi
+- 6 nodi
+= Con corrente in poppa le velocità si sommano, con corrente in prua si sottraggono.
+
+Q: Un oggetto è al traverso a sinistra quando il suo rilevamento polare è:
++ 90° a sinistra
+- 45° a sinistra
+- 180°
+= Al traverso significa perpendicolare all'asse della barca.
+
+Q: Navighi con prora vera 200° e rilevi un campanile a 30° a sinistra. Il rilevamento vero del campanile è:
++ 170°
+- 230°
+- 030°
+= A sinistra il rilevamento polare si sottrae: 200° − 30°.
+
+Q: Navighi a 7 nodi per 2 ore e 24 minuti. Quante miglia percorri?
++ 16,8 miglia
+- 15,4 miglia
+- 17,4 miglia
+= 2 ore e 24 minuti sono 2,4 ore. 7 × 2,4 = 16,8.
+
+Q: Devi percorrere 25 miglia e vuoi arrivare in 2 ore e mezza. A che velocità navighi?
++ 10 nodi
+- 12,5 nodi
+- 8 nodi
+= V = 25 ÷ 2,5 = 10 nodi.
+
+Q: 1,3 ore corrispondono a:
++ un'ora e 18 minuti
+- un'ora e 30 minuti
+- un'ora e 3 minuti
+= 0,3 × 60 = 18 minuti.
+
+Q: 50 minuti corrispondono a circa:
++ 0,83 ore
+- 0,50 ore
+- 0,80 ore
+= 50 ÷ 60 = 0,833.
+
+Q: Rilevi un faro per 045° vero. Sulla carta, da quale direzione tracci la retta passante per il faro?
++ Dal faro verso 225°
+- Dal faro verso 045°
+- Dalla barca verso 135°
+= Si traccia il rilevamento opposto, perché la barca vede il faro per 045° e quindi il faro vede la barca per 225°.
+
+Q: Due punti cospicui visti uno dietro l'altro formano:
++ un allineamento, cioè una retta su cui si trova la barca
+- un punto nave
+- un cerchio di posizione
+= È un luogo di posizione preciso, che non risente degli errori della bussola.
+
+Q: La distanza da un faro, misurata con il radar, dà come luogo di posizione:
++ un cerchio con centro nel faro
+- una retta passante per il faro
+- un punto
+= Con un rilevamento dello stesso faro si ottiene il punto nave.
+
+Q: Con il metodo dei 45° e 90°, la distanza dall'oggetto al momento del traverso è:
++ uguale alla strada percorsa tra le due osservazioni
+- il doppio della strada percorsa
+- la metà della strada percorsa
+= Il triangolo che si forma è rettangolo e isoscele.
+
+Q: Il punto nave ottenuto con tre rilevamenti forma un triangolo molto grande. Che cosa fai?
++ Rifaccio i rilevamenti e controllo i calcoli e i punti scelti
+- Prendo il vertice più lontano dalla costa
+- Prendo il centro, senza altre verifiche
+= Un triangolo grande segnala un errore: un punto sbagliato, una correzione dimenticata, una lettura imprecisa.
+
+Q: Il sistema di riferimento delle coordinate del GPS è:
++ il WGS 84
+- quello di Mercatore
+- la rosa dei venti
+= Se la carta usa un sistema diverso, riporta le correzioni da applicare.
+
+Q: La rotta sul fondo indicata dal GPS (COG) tiene conto:
++ di vento e corrente, perché misura lo spostamento reale
+- solo della prora
+- solo della corrente
+= Confrontata con la prora bussola mostra quanto vento e corrente spostano la barca.
+
+Q: L'AIS è:
++ un sistema che trasmette identità, posizione, rotta e velocità delle navi
+- un radar ad alta potenza
+- un tipo di bussola elettronica
+= Le navi commerciali sono obbligate. Molte barche da diporto non lo hanno.
+
+Q: Il radar misura:
++ distanza e rilevamento degli oggetti che riflettono le onde radio
+- la profondità del fondale
+- la velocità dell'acqua sotto lo scafo
+= Funziona anche di notte e nella nebbia.
+
+Q: L'ecoscandaglio misura:
++ la profondità del fondale
+- la velocità della barca
+- la distanza dalla costa
+= Calcola il tempo che un impulso sonoro impiega ad andare al fondo e tornare.
+
+Q: Il solcometro misura:
++ la velocità della barca rispetto all'acqua e la distanza percorsa sull'acqua
+- la velocità rispetto al fondo
+- la direzione della corrente
+= Spesso usa una piccola elica o un sensore a ultrasuoni sotto lo scafo.
+
+Q: Su un chartplotter, con lo zoom ridotto, alcuni scogli isolati:
++ possono non essere mostrati
+- sono sempre mostrati più grandi
+- lampeggiano in rosso
+= Per controllare una rotta la si esamina tutta con lo zoom adeguato.
+
+Q: Il Portolano contiene:
++ la descrizione delle coste, dei porti, degli ancoraggi e dei pericoli
+- le caratteristiche di tutti i fari
+- i simboli delle carte nautiche
+= I fari sono nell'Elenco dei fari, i simboli nella carta 1111.
+
+Q: Le carte nautiche ufficiali italiane sono pubblicate:
++ dall'Istituto Idrografico della Marina
+- dalla Guardia Costiera
+- dal Ministero dei trasporti
+= Ha sede a Genova e pubblica anche Portolano, Elenco dei fari e Avvisi ai naviganti.
+
+Q: Il punto stimato è affetto da errori che:
++ aumentano con il tempo trascorso dall'ultimo punto certo
+- diminuiscono con il tempo
+- restano costanti
+= Errori di rotta, velocità, vento e corrente si accumulano.
+
+Q: Una rotta si indica sempre con:
++ tre cifre, da 000° a 359°
+- un numero da 0 a 90 seguito da N o S
+- il nome di un vento
+= 5° si scrive 005°: non ci si può sbagliare leggendo.
+
+Q: La rotta 270° è diretta verso:
++ ovest
+- est
+- sud
+= 000° nord, 090° est, 180° sud, 270° ovest.

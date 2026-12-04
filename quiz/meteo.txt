@@ -1,0 +1,293 @@
+Q: Il valore medio della pressione atmosferica al livello del mare è:
++ circa 1013 ettopascal
+- circa 760 ettopascal
+- circa 1100 ettopascal
+= 1013 hPa corrispondono a 760 millimetri di mercurio.
+
+Q: Un ettopascal corrisponde a:
++ un millibar
+- un millimetro di mercurio
+- un'atmosfera
+= Sono la stessa unità con due nomi.
+
+Q: Le isobare sono linee che uniscono i punti con la stessa:
++ pressione atmosferica
+- temperatura
+- profondità
+= Le isobate uniscono i punti con lo stesso fondale, le isoterme quelli con la stessa temperatura.
+
+Q: Nell'emisfero nord il vento intorno a un'alta pressione gira:
++ in senso orario
+- in senso antiorario
+- verso il centro dell'alta
+= E esce leggermente verso l'esterno. Intorno alle basse gira in senso antiorario, convergendo.
+
+Q: Un anticiclone porta in genere:
++ tempo stabile e venti deboli
+- vento forte e pioggia
+- temporali continui
+= L'aria scende, si riscalda e non forma nubi.
+
+Q: Con le spalle al vento, nel nostro emisfero, la bassa pressione si trova:
++ a sinistra, un po' in avanti
+- a destra, un po' indietro
+- proprio davanti
+= È la legge di Buys Ballot.
+
+Q: La pressione scende lentamente e con regolarità per molte ore. Ti aspetti:
++ l'arrivo di una perturbazione
+- un miglioramento rapido
+- nebbia di irraggiamento
+= Più la discesa è lenta e lunga, più la perturbazione è estesa. Una discesa rapida annuncia vento forte e vicino.
+
+Q: Il gradiente barico è:
++ la variazione di pressione in rapporto alla distanza
+- la pressione massima del giorno
+- la differenza tra pressione e temperatura
+= Più è elevato, cioè più le isobare sono fitte, più forte è il vento.
+
+Q: L'anemometro misura:
++ la velocità del vento
+- la pressione
+- l'umidità
+= La direzione la dà l'anemoscopio, o segnavento.
+
+Q: Lo psicrometro misura:
++ l'umidità relativa dell'aria
+- la velocità del vento
+- la temperatura del mare
+= Confronta un termometro asciutto con uno a bulbo bagnato.
+
+Q: Il Maestrale proviene da:
++ nord-ovest
+- nord-est
+- sud-ovest
+= Maestrale NW, Grecale NE, Scirocco SE, Libeccio SW.
+
+Q: Lo Scirocco è un vento:
++ caldo e umido, da sud-est
+- freddo e secco, da nord
+- fresco, da ovest
+= Arriva dall'Africa caricandosi di umidità sul mare: porta foschia, cielo coperto e mare lungo.
+
+Q: La Tramontana proviene da:
++ nord
+- sud
+- est
+= È un vento freddo e asciutto che rende il cielo limpido.
+
+Q: La Bora è un vento tipico:
++ dell'Adriatico settentrionale, da nord-est, freddo e a raffiche violente
+- del Tirreno, da sud
+- del Canale di Sicilia, da ovest
+= Scende dalle montagne verso il mare con raffiche che superano spesso i 50 nodi.
+
+Q: Il Levante proviene da:
++ est
+- ovest
+- nord
+= Sul Tirreno porta spesso nuvolosità e mare mosso.
+
+Q: Un vento di forza 4 Beaufort corrisponde a circa:
++ 11–16 nodi
+- 4–6 nodi
+- 28–33 nodi
+= Vento moderato, con onde piccole e frequenti creste bianche.
+
+Q: Con vento forza 6 il mare si presenta:
++ con onde grandi, creste bianche diffuse e spruzzi
+- liscio come l'olio
+- con piccole increspature senza creste
+= Forza 6, vento fresco: 22–27 nodi. Per molte piccole barche è già troppo.
+
+Q: Una raffica è:
++ un aumento improvviso e breve della velocità del vento
+- un vento costante e forte
+- un cambio lento della direzione del vento
+= Le raffiche si notano sull'acqua come chiazze più scure che avanzano.
+
+Q: La brezza di terra soffia:
++ di notte, dalla terra verso il mare
+- di giorno, dalla terra verso il mare
+- di notte, dal mare verso la terra
+= Di notte la terra si raffredda più del mare e il giro dell'aria si inverte.
+
+Q: La brezza di mare raggiunge di solito la massima intensità:
++ nel primo pomeriggio
+- all'alba
+- a mezzanotte
+= Segue il riscaldamento della terra. Si calma al tramonto.
+
+Q: Il vento regnante di una località è:
++ quello che vi soffia con maggiore frequenza
+- quello che vi soffia con maggiore forza
+- quello che soffia solo d'estate
+= Regnante il più frequente, dominante il più forte.
+
+Q: Il mare lungo è formato da onde:
++ lunghe e regolari, generate da un vento lontano o già cessato
+- corte e ripide, generate dal vento locale
+- provocate solo dalle navi
+= Il mare vivo è quello alzato dal vento che soffia in quel momento.
+
+Q: L'altezza delle onde dipende:
++ dalla forza del vento, dalla sua durata e dal fetch
+- solo dalla forza del vento
+- dalla profondità del mare al largo
+= A parità di vento, più è lungo il tratto di mare libero e più a lungo soffia, più le onde crescono.
+
+Q: Uno stato del mare "agitato" corrisponde a onde alte circa:
++ da 2,5 a 4 metri
+- da 0,5 a 1,25 metri
+- oltre 9 metri
+= Scala Douglas grado 5. "Mosso" è il grado 3, tra mezzo metro e un metro e un quarto.
+
+Q: Uno stato del mare "molto mosso" corrisponde al grado Douglas:
++ 4
+- 2
+- 6
+= Onde da 1,25 a 2,50 metri.
+
+Q: Le onde diventano più ripide e frangono:
++ dove il fondale diminuisce
+- solo in mare aperto
+- solo di notte
+= Rallentando sul basso fondale, le onde si comprimono e si alzano. Secche e imboccature dei fiumi sono pericolose.
+
+Q: Con vento contrario alla corrente, il mare:
++ diventa più corto e ripido
+- si calma
+- non cambia
+= Succede negli stretti e all'imboccatura dei porti con corrente di marea.
+
+Q: Nel Mediterraneo l'ampiezza delle maree è in genere:
++ di pochi decimetri, salvo l'alto Adriatico
+- di molti metri
+- nulla ovunque
+= In alto Adriatico arriva a circa un metro; nell'Atlantico supera spesso i 5 metri.
+
+Q: Una corrente di marea:
++ cambia direzione circa ogni sei ore
+- ha sempre la stessa direzione
+- esiste solo nei fiumi
+= Segue il salire e lo scendere della marea.
+
+Q: Il punto di rugiada è:
++ la temperatura alla quale l'aria diventa satura e il vapore condensa
+- l'ora in cui si forma la rugiada
+- la temperatura massima del giorno
+= Quando la temperatura dell'aria scende fino a quel valore si formano nebbia o nubi.
+
+Q: I cirri sono nubi:
++ alte, sottili e filamentose, fatte di cristalli di ghiaccio
+- basse e grigie, che danno pioggia continua
+- a sviluppo verticale, con temporali
+= Se avanzano e si infittiscono annunciano un fronte caldo.
+
+Q: Il nembostrato è una nube che porta:
++ pioggia continua e prolungata
+- grandine e raffiche improvvise
+- bel tempo
+= È uno strato scuro e uniforme, tipico del fronte caldo.
+
+Q: I cumuli piccoli e sparsi, in una giornata estiva, sono di solito segno di:
++ bel tempo
+- temporale imminente
+- nebbia
+= Se invece crescono in altezza durante la mattina, nel pomeriggio possono dare temporali.
+
+Q: Il cumulonembo è una nube:
++ a grande sviluppo verticale, con cima a incudine, che dà temporali
+- bassa e uniforme
+- alta e sottile
+= Porta rovesci, grandine, fulmini e raffiche violente, anche da direzioni inattese.
+
+Q: L'arrivo di un fronte caldo è annunciato da:
++ cirri, poi cirrostrati, con nubi sempre più basse e pressione in lenta diminuzione
+- un'improvvisa fila di cumulonembi
+- un aumento rapido della pressione
+= Il cielo si chiude piano piano e poi piove a lungo.
+
+Q: Dopo il passaggio di un fronte freddo:
++ la pressione risale, l'aria è più fresca e la visibilità migliora
+- la pressione continua a scendere
+- arriva la nebbia
+= Spesso il vento gira a nord-ovest e resta sostenuto per un po'.
+
+Q: Al passaggio di un fronte freddo il vento, di solito:
++ gira bruscamente e rinforza con raffiche
+- cala del tutto
+- resta costante
+= È uno dei momenti più impegnativi: si riduce la tela o la velocità prima che arrivi.
+
+Q: La nebbia da irraggiamento si forma:
++ nelle notti serene e senza vento, per il raffreddamento della terra
+- quando aria calda scorre sul mare freddo
+- durante i temporali
+= Si dissolve di solito nella mattinata, con il sole.
+
+Q: La foschia è:
++ un'attenuazione della visibilità tra 1 e 10 chilometri
+- una nebbia con visibilità sotto 100 metri
+- una pioggia leggera
+= Sotto un chilometro si parla di nebbia.
+
+Q: Un mare lungo che arriva senza vento, in una giornata calma, può indicare:
++ una perturbazione lontana che si sta avvicinando
+- un miglioramento sicuro
+- un terremoto
+= Le onde lunghe viaggiano più veloci della perturbazione che le ha generate.
+
+Q: Il bollettino Meteomar è emesso:
++ dal Servizio meteorologico dell'Aeronautica Militare
+- dalla Protezione civile
+- dai comuni costieri
+= Viene diffuso in continuazione sul canale 68 del VHF e in rete.
+
+Q: In un bollettino leggi "Mar Ligure: W 4 in aumento 6, mare mosso tendente a molto mosso". Vuol dire:
++ vento da ovest forza 4 che aumenta a forza 6, con onde in crescita fino a 2,5 metri
+- vento verso ovest forza 4, mare calmo
+- vento da ovest forza 6 che cala a 4
+= Il vento si indica con la direzione da cui proviene.
+
+Q: Gli avvisi di burrasca sono annunciati sul canale 16 con la parola:
++ SÉCURITÉ
+- MAYDAY
+- PAN PAN
+= SÉCURITÉ introduce i messaggi di sicurezza della navigazione.
+
+Q: Il Navtex è:
++ un ricevitore che mostra automaticamente avvisi ai naviganti e bollettini meteo
+- un tipo di radar
+- un faro radio
+= Riceve i messaggi senza bisogno di stare in ascolto.
+
+Q: In una giornata estiva la brezza di mare non si alza come al solito. Può essere segno che:
++ il tempo sta per cambiare
+- il bel tempo durerà a lungo
+- arriverà la nebbia di irraggiamento
+= Quando un sistema più grande prevale, il ciclo delle brezze si interrompe.
+
+Q: Il vento tende a rinforzare:
++ tra due isole vicine e alla punta dei capi
+- sottovento a una costa alta
+- dentro una baia riparata
+= L'aria si incanala e accelera. Sotto le coste alte invece arrivano raffiche dall'alto.
+
+Q: La direzione di un vento indica:
++ da dove proviene
+- verso dove va
+- dove sta la bassa pressione
+= Il vento da sud soffia verso nord. Per le correnti vale il contrario.
+
+Q: L'umidità relativa è:
++ il rapporto tra il vapore contenuto nell'aria e quello massimo che potrebbe contenere a quella temperatura
+- la quantità di pioggia caduta
+- la temperatura dell'acqua
+= Al 100% l'aria è satura e si forma condensa.
+
+Q: Un barometro aneroide funziona grazie:
++ a una capsula metallica in cui è stato fatto il vuoto, che si deforma con la pressione
+- a una colonna di mercurio
+- a una molla che misura il peso dell'acqua
+= È il barometro tipico di bordo: robusto e senza liquidi.

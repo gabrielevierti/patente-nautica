@@ -1,0 +1,125 @@
+# Settimana 1 · Capire l'esame e la barca
+> Prima di studiare, sapere che cosa ti chiederanno. Poi le parole della barca, che servono in tutto il resto.
+- c: la-patente-in-breve
+- c: esame-in-breve
+- c: da-privatista
+- c: come-studiare
+- c: nomenclatura
+- c: galleggiamento-e-stabilita
+- c: timone-ed-elica
+- q: scafo 20
+- f: scafo
+- t: Prenota la visita medica e informati su costi e date della tua Capitaneria o Motorizzazione
+
+# Settimana 2 · Il motore
+> Come funziona, come si guasta, quanto consuma.
+- c: motori-marini
+- c: impianti-del-motore
+- c: avarie
+- c: consumi-e-autonomia
+- q: motore 25
+- f: motore
+- t: Contatta due o tre scuole nautiche e chiedi il prezzo delle sole 5 ore di manovra e della barca per l'esame
+
+# Settimana 3 · La sicurezza
+> Il tema con più domande all'esame, insieme alle manovre e alla navigazione.
+- c: dotazioni-di-sicurezza
+- c: incendio
+- c: falla-incaglio-collisione
+- c: uomo-a-mare
+- c: abbandono-e-soccorso
+- c: radio-vhf
+- c: cattivo-tempo
+- q: sicurezza 30
+- f: sicurezza
+
+# Settimana 4 · Manovre e regole per non scontrarsi
+> Come si porta la barca in porto e chi ha la precedenza in mare.
+- c: ormeggio
+- c: ancoraggio
+- c: in-porto-e-sotto-costa
+- c: condotta
+- c: nodi
+- c: regole-di-governo
+- c: fanali
+- q: manovre 30
+- q: colreg 20
+- f: manovre
+
+# Settimana 5 · Segnali e meteorologia
+> Suoni, boe, fari. Poi il vento, il mare e il bollettino.
+- c: segnali-sonori
+- c: segnalamento-iala
+- c: fari
+- c: pressione-e-vento
+- c: venti-e-brezze
+- c: mare-e-onde
+- c: nubi-e-fronti
+- c: bollettini
+- q: colreg 30
+- q: meteo 30
+- f: colreg
+- f: meteo
+
+# Settimana 6 · Navigazione
+> Coordinate, carte, bussola, rotta e punto nave: la base del carteggio.
+- c: coordinate
+- c: carte-nautiche
+- c: bussola
+- c: prora-e-rotta
+- c: navigazione-stimata
+- c: navigazione-costiera
+- c: strumenti-elettronici
+- c: pubblicazioni
+- q: navigazione 40
+- f: navigazione
+
+# Settimana 7 · Carteggio entro 12 miglia
+> Squadrette e compasso. È la prima prova dell'esame: se non passa, il resto non si fa.
+- c: strumenti-da-carteggio
+- c: carteggio-entro-12
+- c: carteggio-bussola
+- l: 12 10
+- x: c12
+- t: Rifai almeno tre tratti sulla carta 5/D vera, con matita e squadrette
+
+# Settimana 8 · Normativa, e il carteggio senza limiti
+> Le regole del diporto. Chi punta al senza limiti affronta correnti, intercettazioni e la prova da un'ora.
+- c: unita-da-diporto
+- c: documenti
+- c: comandante
+- c: limiti-di-navigazione
+- c: attivita-in-mare
+- c: ambiente
+- c: autorita-marittima
+- q: normativa 40
+- f: normativa
+- c: carteggio-correnti
+- c: carteggio-senza-limiti
+- l: sl 8
+
+# Settimana 9 · Vela e simulazioni d'esame
+> Solo per chi vuole anche la vela: le parole, le andature, le manovre. Per tutti: esami simulati fino a sbagliare al massimo una o due domande.
+- c: attrezzatura
+- c: andature
+- c: come-funziona-una-vela
+- c: manovre-a-vela
+- c: vela-sicurezza
+- q: vela 30
+- f: vela
+- x: base
+- x: base
+- x: vela
+- t: Presenta la domanda d'esame: tra domanda ed esame passano almeno 30 giorni
+
+# Settimana 10 · La prova pratica e il ripasso
+> Le cinque ore di manovra, con la teoria già in testa. E le ultime simulazioni complete.
+- c: prova-pratica
+- c: pratica-a-motore
+- c: pratica-a-vela
+- t: Fai le 5 ore di manovra con la scuola e fatti rilasciare l'attestato
+- x: c12
+- x: base
+- x: csl
+- t: Ripassa le flashcard segnate come difficili
+- t: Il giorno prima: documento, convocazione, carta 5/D, squadrette, compasso, matita, calcolatrice

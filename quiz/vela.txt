@@ -1,0 +1,299 @@
+Q: Lo strallo è:
++ il cavo che sostiene l'albero verso prua
+- il cavo che sostiene l'albero verso poppa
+- la cima che issa il fiocco
+= Su di esso è inferito il fiocco. Verso poppa c'è il paterazzo.
+
+Q: Le sartie sostengono l'albero:
++ lateralmente
+- verso prua
+- verso poppa
+= Sono le manovre fisse laterali, tese con gli arridatoi.
+
+Q: Le crocette servono a:
++ allargare l'angolo delle sartie, perché sostengano meglio l'albero
+- fissare il boma all'albero
+- issare la randa
+= Più le sartie sono angolate, più lavorano bene.
+
+Q: La scotta serve a:
++ regolare l'angolo della vela rispetto al vento
+- issare la vela
+- tenere su il boma quando la randa è ammainata
+= Si cazza per chiudere la vela, si lasca per aprirla.
+
+Q: Il vang serve a:
++ impedire al boma di sollevarsi
+- issare il fiocco
+- tenere l'albero verso poppa
+= Controlla la forma della randa, soprattutto nelle andature portanti.
+
+Q: L'amantiglio:
++ sostiene il boma quando la randa è ammainata
+- tende la base della randa
+- regola il fiocco
+= Senza amantiglio il boma cadrebbe nel pozzetto.
+
+Q: Il lato della vela che corre lungo l'albero o lo strallo si chiama:
++ inferitura
+- balumina
+- base
+= La balumina è il lato libero a poppa, la base quello inferiore.
+
+Q: La penna è:
++ l'angolo superiore della vela
+- l'angolo inferiore di prua
+- l'angolo inferiore di poppa
+= Alla penna si attacca la drizza.
+
+Q: La mura è:
++ l'angolo inferiore prodiero della vela
+- l'angolo superiore
+- il lato superiore
+= Il termine indica anche il lato da cui la barca riceve il vento.
+
+Q: A che cosa servono le stecche della randa?
++ A mantenere distesa la balumina
+- A rinforzare la base
+- A fissare la vela al boma
+= Sono lamelle inserite in tasche sulla vela.
+
+Q: Il genoa è:
++ un fiocco grande che si sovrappone alla randa
+- una vela di cappa
+- la vela poppiera dei ketch
+= Dà molta potenza con vento leggero e medio.
+
+Q: Lo spinnaker si usa:
++ nelle andature portanti
+- di bolina stretta
+- solo con vento forte
+= È la grande vela simmetrica di prua, armata con il tangone.
+
+Q: L'armo Marconi ha:
++ la randa triangolare
+- la randa a quattro lati con il picco
+- due alberi
+= Si chiama anche bermudiano. Quello con il picco è l'armo aurico.
+
+Q: Uno sloop è una barca con:
++ un albero, una randa e un fiocco
+- due alberi
+- un albero e solo la randa
+= Il cutter ha due vele di prua; ketch e yawl hanno due alberi.
+
+Q: Il winch si carica avvolgendo la cima:
++ in senso orario
+- in senso antiorario
+- indifferentemente
+= Quasi tutti i winch girano in senso orario.
+
+Q: Cazzare una vela significa:
++ tirarne la scotta, avvicinandola all'asse della barca
+- allentarne la scotta
+- ammainarla
+= Lascare è il contrario.
+
+Q: L'angolo morto è:
++ il settore intorno alla direzione del vento in cui una barca a vela non può navigare
+- l'angolo tra le due sartie
+- la zona in cui il timoniere non vede
+= È di circa 45° per lato. Le vele fileggiano.
+
+Q: Una barca naviga con il vento che arriva a circa 120° dalla prua. L'andatura è:
++ lasco
+- bolina
+- poppa
+= Bolina sotto i 90°, traverso a 90°, lasco intorno ai 120°, gran lasco intorno ai 150°.
+
+Q: Andatura in cui il vento arriva esattamente da poppa:
++ poppa, o fil di ruota
+- gran lasco
+- traverso
+= È l'andatura più instabile, con il rischio dell'abbattuta involontaria.
+
+Q: Una barca con il boma a sinistra ha:
++ le mure a dritta
+- le mure a sinistra
+- il vento in prua
+= Il boma sta sempre dalla parte opposta a quella da cui arriva il vento.
+
+Q: Poggiare significa:
++ allontanare la prua dalla direzione del vento
+- avvicinare la prua al vento
+- ammainare le vele
+= Poggiando le vele si lascano.
+
+Q: Per bordeggiare si intende:
++ risalire il vento navigando di bolina a zig-zag, con virate successive
+- navigare lungo costa
+- fermarsi in cappa
+= Ogni tratto tra due virate è un bordo.
+
+Q: Il vento apparente, rispetto al reale, di bolina è:
++ più forte e più vicino alla prua
+- più debole e più vicino alla poppa
+- uguale
+= La velocità della barca si somma al vento che arriva da prua.
+
+Q: Il segnavento in testa d'albero indica:
++ il vento apparente
+- il vento reale
+- la direzione della corrente
+= Il vento reale si calcola togliendo l'effetto della velocità della barca.
+
+Q: Una barca è poggera quando:
++ tende ad allontanare la prua dal vento se si lascia il timone
+- tende a portare la prua al vento
+- sbanda troppo
+= Il centro velico è a proravia del centro di deriva. È una condizione pericolosa.
+
+Q: Riducendo la randa e lasciando tutto il fiocco, la barca tende a diventare:
++ più poggera
+- più orziera
+- più veloce di bolina
+= Il centro velico si sposta verso prua.
+
+Q: Con vento forte la vela dovrebbe essere:
++ più piatta
+- più grassa
+- lascata al massimo di bolina
+= Una vela piatta dà meno potenza e fa sbandare meno.
+
+Q: I filetti segnavento cuciti sulla vela indicano una regolazione corretta quando:
++ volano orizzontali su entrambi i lati
+- si arricciano sul lato sopravvento
+- pendono verso il basso
+= Se quello sopravvento si agita bisogna cazzare o poggiare; se si agita quello sottovento bisogna lascare o orzare.
+
+Q: Per far fare la virata alla barca bisogna:
++ orzare con decisione, passando con la prua nel vento
+- poggiare fino a far passare la poppa nel vento
+- lascare tutte le vele e attendere
+= L'abbattuta è quella in cui passa la poppa.
+
+Q: Durante una virata, la scotta del fiocco va mollata:
++ quando il fiocco comincia a fileggiare, al passaggio della prua nel vento
+- prima di iniziare a orzare
+- dopo che la barca ha preso le nuove mure da un minuto
+= Poi si cazza subito sull'altro lato.
+
+Q: Mancare la virata significa:
++ fermarsi con la prua al vento senza riuscire a cambiare mure
+- virare dal lato sbagliato
+- abbattere per errore
+= Succede se si parte con poca velocità o si orza troppo piano.
+
+Q: Il pericolo principale dell'abbattuta è:
++ il passaggio violento del boma sopra il pozzetto
+- lo sbandamento eccessivo
+- la perdita di velocità
+= Si cazza la randa al centro prima di poggiare e si avvisa l'equipaggio.
+
+Q: Per prevenire l'abbattuta involontaria navigando in poppa si può:
++ armare una ritenuta del boma e navigare al gran lasco invece che in poppa piena
+- cazzare al massimo la randa
+- togliere il vang
+= La ritenuta tiene il boma fuori bordo anche se il vento passa dall'altra parte.
+
+Q: Mettersi in cappa a vela significa:
++ tenere il fiocco a collo, la randa lascata e il timone all'orza, per restare quasi fermi
+- navigare in poppa con tutte le vele
+- ammainare tutto e accendere il motore
+= Il fiocco a collo spinge la prua sottovento, il timone all'orza la riporta su: la barca resta in equilibrio.
+
+Q: La randa si issa con la barca:
++ prua al vento
+- con il vento al traverso
+- in poppa
+= La vela non porta e sale senza sforzo.
+
+Q: In quale ordine si issano di solito le vele?
++ Prima la randa, poi il fiocco
+- Prima il fiocco, poi la randa
+- Insieme
+= Con la randa issata la barca resta più facilmente con la prua al vento.
+
+Q: Prendere una mano di terzaroli serve a:
++ ridurre la superficie della randa con vento forte
+- aumentare la velocità
+- cambiare il fiocco
+= Si fa prima che il vento rinforzi, non quando è già forte.
+
+Q: Nella presa dei terzaroli, la borosa serve a:
++ portare l'occhiello di bugna della mano di terzaroli sul boma
+- issare la randa
+- tenere il boma alto
+= È la manovra che tende la nuova base della randa ridotta.
+
+Q: La tormentina si usa:
++ con vento molto forte, come piccola vela di prua
+- con vento leggero
+- solo in poppa
+= È robusta e di superficie ridotta.
+
+Q: Una straorzata è:
++ un'orzata improvvisa e incontrollata causata da una raffica o da troppo sbandamento
+- una virata ben riuscita
+- una manovra per fermarsi
+= Si previene riducendo la tela; si risolve lascando la randa.
+
+Q: Il recupero di un uomo a mare a vela, per tornare indietro, si fa preferibilmente con:
++ una virata
+- un'abbattuta
+- una poggiata in poppa fino a fermarsi
+= La virata è più controllata e più sicura per l'equipaggio.
+
+Q: Avvicinandosi a una persona in acqua a vela, si arriva:
++ di bolina larga o al traverso, con le vele che fileggiano, quasi fermi
+- in poppa, a vele piene
+- di bolina stretta a tutta velocità
+= Lascando le vele la barca si ferma dove si vuole.
+
+Q: La chiglia di una barca a vela serve:
++ a contrastare lo scarroccio e, con la zavorra, a dare stabilità
+- solo a proteggere lo scafo
+- a far galleggiare la barca
+= Senza chiglia o deriva una barca a vela di bolina scivolerebbe di lato.
+
+Q: Un'imbragatura di sicurezza con cordone è obbligatoria a bordo delle unità a vela che navigano:
++ oltre le 6 miglia dalla costa
+- sempre
+- solo oltre le 50 miglia
+= Serve a legarsi alla barca con mare formato, di notte e lavorando a prua.
+
+Q: Una barca a vela che naviga a motore con le vele ammainate:
++ segue le regole delle navi a motore
+- mantiene la precedenza delle vele
+- non deve mostrare fanali
+= Conta come procede, non come è fatta.
+
+Q: Con un temporale in arrivo, a vela:
++ si riduce la tela per tempo e ci si tiene lontani da albero e sartie
+- si alza tutta la tela per scappare
+- si sale sull'albero per vedere meglio
+= Prima del temporale arrivano raffiche improvvise, spesso da un'altra direzione.
+
+Q: Una barca sbanda troppo di bolina. La prima cosa da fare è:
++ lascare un po' la randa o ridurre la tela
+- cazzare di più tutte le vele
+- poggiare fino alla poppa
+= Una barca troppo sbandata va più piano, è dura al timone e scarroccia di più.
+
+Q: Il carrello della randa sul trasto serve a:
++ regolare l'angolo e la forma della randa senza cambiare la scotta
+- issare la randa
+- fissare l'albero
+= Spostandolo sottovento si apre la randa e si riduce lo sbandamento nelle raffiche.
+
+Q: La deriva mobile di una piccola barca a vela si alza:
++ nelle andature portanti e in acque basse
+- di bolina
+- sempre, per andare più veloci
+= In poppa la spinta laterale è minima e la deriva serve poco. Di bolina deve essere tutta giù.
+
+Q: La sbandata di una deriva leggera si controlla soprattutto:
++ spostando il peso dell'equipaggio sopravvento
+- con il motore
+- con l'ancora
+= Le derive non hanno zavorra: è l'equipaggio a farle da contrappeso.
